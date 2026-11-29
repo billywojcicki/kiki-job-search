@@ -4334,5 +4334,64 @@
     "url": "https://www.alamedahealthsystem.org/careers/"
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "ranAt": "2026-11-29T14:15:19+00:00",
+  "summary": "2 new openings, 2 of them strong or worth applying. 2 closed. Spring Fertility Silicon Valley posted two full-time RN jobs. Sutter's and Stanford's job sites refused the check again.",
+  "addedCount": 2,
+  "closedCount": 2,
+  "added": [
+   {
+    "id": "SPRING-4758189005",
+    "title": "IVF Nurse Coordinator (RN)",
+    "facilityName": "Spring Fertility Silicon Valley",
+    "fit": "possible"
+   },
+   {
+    "id": "SPRING-4758187005",
+    "title": "Registered Nurse (Outpatient Surgery Center)",
+    "facilityName": "Spring Fertility Silicon Valley",
+    "fit": "possible"
+   }
+  ],
+  "closed": [
+   {
+    "id": "sutter-GD-1010286041639",
+    "title": "Staff Nurse II, Pre-Registration and Learning Center",
+    "facilityName": "CPMC Van Ness"
+   },
+   {
+    "id": "sutter-IND-b1224b4f072cbb2c",
+    "title": "Staff Nurse II, PrePost FLEX Position",
+    "facilityName": "Alta Bates Summit (Summit campus)"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Stanford Health Care",
+    "covers": "20 Stanford jobs couldn't be checked, incl. 500P Pre-Post Care (strong, 11th day), Tri-Valley L&D and the seven Tri-Valley pre-op/PACU jobs (strong). Dreamwork's live Stanford list only covers the past week, so it can't confirm older postings",
+    "why": "Stanford's job site refused the check and the freehire.me mirror's Stanford lists stopped updating",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "22 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby, Eden nursery R-135664 and both CPMC pre-registration jobs (all strong)",
+    "why": "Sutter's job site refused the check, and the registerednurse.jobs mirror refused after 14 pages",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Surgery centers on job boards",
+    "covers": "25 surgery and endoscopy center jobs couldn't be re-checked (MedBridge's six, Fremont Surgery Center, Soar, East Bay Endosurgery, Vista and others). MedBridge's will age off the list on Dec 1",
+    "why": "Glassdoor, Indeed and ZipRecruiter served only October copies, and the centers' own boards block the check",
+    "url": "https://www.indeed.com/q-pre-op-pacu-rn-l-san-francisco,-ca-jobs.html"
+   },
+   {
+    "name": "Highland, Contra Costa, San Mateo",
+    "covers": "Highland's cath lab pre/post job, Contra Costa L&D/postpartum and San Mateo perioperative relief couldn't be confirmed",
+    "why": "Alameda Health's portal and governmentjobs.com refused the check",
+    "url": "https://www.alamedahealthsystem.org/careers/"
+   }
+  ]
  }
 ]
