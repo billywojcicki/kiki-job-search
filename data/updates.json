@@ -4393,5 +4393,76 @@
     "url": "https://www.alamedahealthsystem.org/careers/"
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "ranAt": "2026-11-30T14:11:38+00:00",
+  "summary": "3 new openings, 3 of them strong or worth applying. 2 closed. CCRM Menlo Park posted a per diem IVF nurse coordinator job; San Ramon Regional posted NICU and a second L&D job. Sutter's and Stanford's job sites refused the check again.",
+  "addedCount": 3,
+  "closedCount": 2,
+  "added": [
+   {
+    "id": "CCRM-550746",
+    "title": "IVF Nurse Coordinator - Per Diem",
+    "facilityName": "CCRM Fertility Menlo Park",
+    "fit": "strong"
+   },
+   {
+    "id": "TENET-2603028492",
+    "title": "Registered Nurse (RN) - NICU",
+    "facilityName": "San Ramon Regional Medical Center",
+    "fit": "possible"
+   },
+   {
+    "id": "TENET-2603028493",
+    "title": "Registered Nurse (RN) - L&D",
+    "facilityName": "San Ramon Regional Medical Center",
+    "fit": "possible"
+   }
+  ],
+  "closed": [
+   {
+    "id": "NCOSC-IN-0b9edba025e89023",
+    "title": "Pre-Op/PACU RN - Part Time (NorCal Orthopedic Surgery Center)",
+    "facilityName": "NorCal Orthopedic Surgery Center"
+   },
+   {
+    "id": "VISTA-IN-a2f83059d04e8b04",
+    "title": "Registered Nurse - Post-Anesthesia Care Unit (PACU) (Vista Surgery Center)",
+    "facilityName": "Vista Surgery Center"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Stanford Health Care",
+    "covers": "16 Stanford jobs couldn't be checked, incl. 500P Pre-Post Care (strong, 12th day), Tri-Valley L&D and the seven Tri-Valley pre-op/PACU jobs (strong); they'll start aging off around Dec 6 unless a copy turns up",
+    "why": "Stanford's job site refused the check and the freehire.me mirror's Stanford pages are frozen in early November",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "23 Sutter jobs couldn't be checked, incl. Eden nursery R-135664 (off the registerednurse.jobs mirror since Nov 26, likely closed) and San Carlos GI; CPMC Mom and Baby and full-time CPMC pre-registration rest only on undated board cards",
+    "why": "Sutter's job site refused the check, and registerednurse.jobs refused after 14 pages",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Surgery centers on job boards",
+    "covers": "25 surgery and endoscopy center jobs couldn't be re-checked (MedBridge's six, Fremont Surgery Center, Soar, East Bay Endosurgery, Vista and others). MedBridge's will age off the list on Dec 1",
+    "why": "Glassdoor, Indeed and ZipRecruiter served only October copies, and the centers' own boards block the check",
+    "url": "https://www.indeed.com/q-pre-op-pacu-rn-l-san-francisco,-ca-jobs.html"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "9 fertility jobs couldn't be re-checked, incl. the five US Fertility jobs and Spring Fertility's postings",
+    "why": "US Fertility's UltiPro board, CCRM's ADP board and freehire.me refused the check",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "Highland, Contra Costa",
+    "covers": "Highland's cath lab pre/post job and Contra Costa L&D/nursery/postpartum couldn't be confirmed",
+    "why": "Alameda Health's portal and governmentjobs.com refused the check",
+    "url": "https://www.alamedahealthsystem.org/careers/"
+   }
+  ]
  }
 ]

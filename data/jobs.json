@@ -74,7 +74,7 @@
   "url": "https://www.glassdoor.com/job-listing/cn-ii-ambulatory-procedural-nurse-alameda-health-system-JV_IC1147380_KO0,33_KE34,55.htm?jl=1009899129583",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -100,7 +100,7 @@
   "url": "https://www.glassdoor.com/job-listing/cn-ii-ambulatory-procedural-nurse-alameda-health-system-JV_IC1147380_KO0,33_KE34,55.htm?jl=1009945710895",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -238,6 +238,32 @@
   "postedBefore": false
  },
  {
+  "id": "CCRM-550746",
+  "title": "IVF Nurse Coordinator - Per Diem",
+  "system": "CCRM Fertility",
+  "facility": "ccrm-mp",
+  "facilityName": "CCRM Fertility Menlo Park",
+  "city": "Menlo Park",
+  "area": "Peninsula",
+  "drive": 38,
+  "toll": "",
+  "unit": "FERT",
+  "employment": "Per diem",
+  "fte": null,
+  "shift": "Per diem, minimum 4 shifts/month; Mon-Fri days with rotating weekends and holidays",
+  "pay": "Not listed ($4/hr weekend differential; holidays at time and a half)",
+  "posted": "2026-11-04",
+  "needs": "BSN; current unrestricted RN license; active BCLS; preferred 2+ yrs RN and 2+ yrs women's health, fertility or OB/GYN",
+  "fit": "strong",
+  "fitNote": "This per diem Menlo Park IVF nurse coordinator job (at least four shifts a month of patient teaching, medication and cycle coordination and IUIs, mostly phone and clinic work rather than procedure recovery) asks only for a BSN, an RN license and BLS, preferring 2+ years in women's health or OB/GYN, so your BSN and 4 years of high-risk postpartum clearly meet it once your California license comes through.",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbe7daa8-84e2-4a18-b126-7b6b376c7982&ccId=19000101_000001&jobId=550746",
+  "status": "open",
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "postedApprox": false,
+  "postedBefore": false
+ },
+ {
   "id": "CCRM-9201240650469",
   "title": "Surgery Center Staff Nurse",
   "system": "CCRM Fertility",
@@ -279,13 +305,13 @@
   "shift": "Days, Mon-Fri 40 hrs/wk with rotating weekends and holidays; hybrid possible after orientation",
   "pay": "$40-$75/hr",
   "posted": "2026-09-19",
-  "needs": "BSN; current unrestricted RN license; active BLS and ACLS; preferred 2+ yrs RN and 2+ yrs women's health, fertility or OB/GYN",
-  "fit": "possible",
-  "fitNote": "Requires a BSN plus BLS and ACLS and prefers 2+ yrs of women's health or OB/GYN; your 4 yrs of high-risk postpartum fits the preference, but you would need ACLS at hire.",
-  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbe7daa8-84e2-4a18-b126-7b6b376c7982&ccId=19000101_000001&jobId=9201315399176_1&lang=en_US",
+  "needs": "BSN; current unrestricted RN license; active BCLS; preferred 2+ yrs RN and 2+ yrs women's health, fertility or OB/GYN",
+  "fit": "strong",
+  "fitNote": "This full-time Menlo Park IVF nurse coordinator job (patient teaching, medication and cycle coordination, IUIs) now asks only for a BSN, an RN license and BLS, preferring 2+ years in women's health or OB/GYN, so your BSN and 4 years of high-risk postpartum clearly meet it once your California license comes through.",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbe7daa8-84e2-4a18-b126-7b6b376c7982&ccId=19000101_000001&jobId=550280",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -337,7 +363,7 @@
   "url": "https://www.governmentjobs.com/careers/contracosta/jobs/4996127/registered-nurse-emergency-perianesthesia-gi-assignments",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -363,7 +389,7 @@
   "url": "https://www.governmentjobs.com/careers/contracosta/jobs/4996178/registered-nurse-operating-room-assignment",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -389,7 +415,7 @@
   "url": "https://chinesehospital-sf.org/job/ginursepd/",
   "status": "open",
   "firstSeen": "2026-10-31",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -415,7 +441,7 @@
   "url": "https://www.indeed.com/viewjob?jk=7b610adcfaa9169a",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -441,7 +467,7 @@
   "url": "https://www.commonspirit.careers/job/redwood-city/rn-labor-and-delivery-experienced/35300/97928963264",
   "status": "open",
   "firstSeen": "2026-10-24",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -467,7 +493,7 @@
   "url": "https://www.commonspirit.careers/job/redwood-city/rn-surgery/35300/103261584688",
   "status": "open",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -573,7 +599,7 @@
   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/mountain-view-ca/clinical-nurse-ii---ft---days---operating-room---2a-east---mv_r00018110",
   "status": "open",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -599,7 +625,7 @@
   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/mountain-view-ca/clinical-nurse-ii---ft---days---operating-room---2a-east---mv_r00017981-1",
   "status": "open",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -625,7 +651,7 @@
   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/mountain-view-ca/clinical-nurse-ii---08---nights---mother-baby-unit---mv_r00018085",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -651,7 +677,7 @@
   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/mountain-view-ca/clinical-nurse-ii---08---eves---mother-baby-unit---mv_r00018084",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -677,7 +703,7 @@
   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/mountain-view-ca/clinical-nurse-ii---08---days---mother-baby-unit---mv_r00018083-1",
   "status": "open",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -703,7 +729,7 @@
   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/mountain-view-ca/clinical-nurse-ii---08---nights---mother-baby-unit---mv_r00018081",
   "status": "open",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -729,7 +755,7 @@
   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/mountain-view-ca/clinical-nurse-ii---08---eves---mother-baby-unit---mv_r00018080",
   "status": "open",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -755,7 +781,7 @@
   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/mountain-view-ca/clinical-nurse-ii---08---days---mother-baby-unit---mv_r00018079",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -835,7 +861,7 @@
   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/mountain-view-ca/clinical-nurse-ii---08---days---labor---delivery---mv_r00018160",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": true,
   "postedBefore": false
  },
@@ -968,7 +994,7 @@
   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8802c141-7774-4099-8662-5e95ce71ab54&ccId=19000101_000001&jobId=9201582378771_1&lang=en_US",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -1313,7 +1339,7 @@
   "url": "https://careers.stanfordchildrens.org/job/palo-alto/clinical-nurse-ii-labor-and-delivery/47520/103123611200",
   "status": "open",
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -1657,7 +1683,7 @@
   "url": "https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers/job/Greenbrae-CA/Clinical-RN-II--NICU--Part-Time--36-Hour-Week---Days_JR102427",
   "status": "open",
   "firstSeen": "2026-10-29",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -1683,7 +1709,7 @@
   "url": "https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers/job/Greenbrae-CA/Clinical-RN-II--NICU--Part-Time---36-hour-week---Nights_JR102426",
   "status": "open",
   "firstSeen": "2026-10-29",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -1709,7 +1735,7 @@
   "url": "https://mymarinhealth.wd5.myworkdayjobs.com/mhcareers/job/greenbrae-ca/clinical-rn-ii--ldrp--part-time--36hr-week---night_jr102507",
   "status": "open",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -1735,7 +1761,7 @@
   "url": "https://mymarinhealth.wd5.myworkdayjobs.com/mhcareers/job/greenbrae-ca/clinical-rn-ii--ldrp--part-time--36hr-week---night_jr102508",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -1761,7 +1787,7 @@
   "url": "https://mymarinhealth.wd5.myworkdayjobs.com/mhcareers/job/greenbrae-ca/clinical-rn-ii--ldrp--part-time--36hr-week---day_jr102506",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -1841,7 +1867,7 @@
   "url": "https://mymarinhealth.wd5.myworkdayjobs.com/en-US/MHCareers/job/Greenbrae-CA/Clinical-RN-II--Surgery-and-Procedures-Pre-Op--Full-Time--Days_JR102324",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -1943,11 +1969,12 @@
   "fit": "possible",
   "fitNote": "This part-time pre-op/PACU job at an orthopedic surgery center in San Ramon didn't show its experience requirements, and ortho surgery centers usually want some PACU or surgical experience plus ACLS, so it's worth asking whether your C-section and gyn recovery work counts.",
   "url": "https://www.indeed.com/viewjob?jk=0b9edba025e89023",
-  "status": "unconfirmed",
+  "status": "closed",
   "firstSeen": "2026-10-24",
   "lastSeen": "2026-11-16",
   "postedApprox": false,
-  "postedBefore": false
+  "postedBefore": false,
+  "closedAt": "2026-11-30"
  },
  {
   "id": "NORTHBAY-GD1010105082225",
@@ -2475,7 +2502,7 @@
   "url": "https://stanfordmedicine.wd115.myworkdayjobs.com/SHC_External_Career_Site/job/500P-Hospital---JKLM-Patient---PALO-ALTO/Clinical-Nurse-Scrub-Nurse--RN----CVOR--090-FTE--12-Hour-Rotating-Shifts--On-Call-Required----300P-Activation_R2661056",
   "status": "open",
   "firstSeen": "2026-10-19",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -2501,7 +2528,7 @@
   "url": "https://stanfordmedicine.wd115.myworkdayjobs.com/SHC_External_Career_Site/job/Palo-Alto/Clinical-Nurse--RN----Operating-Room--10-FTE-Full-Time--10-Hour-Rotating-Shifts--Scrub---Circulate-Call-Required-_R2661077",
   "status": "unconfirmed",
   "firstSeen": "2026-11-01",
-  "lastSeen": "2026-11-28",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -2527,7 +2554,7 @@
   "url": "https://stanfordmedicine.wd115.myworkdayjobs.com/SHC_External_Career_Site/job/300-Pasteur-Dr-E-Pod-Roof--Site---PALO-ALTO/Clinical-Nurse--RN----300P-Pre-Post--09-FTE--12-Hour-Rotating-Shifts--On-Call-Required-_R2661394",
   "status": "unconfirmed",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-11-28",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -2553,7 +2580,7 @@
   "url": "https://stanfordmedicine.wd115.myworkdayjobs.com/SHC_External_Career_Site/job/500P-Hospital---JKLM-Patient---PALO-ALTO/Clinical-Nurse--RN----Operating-Room--Ortho-Neuro--Full-Time-10-FTE--10-Hour-Rotating-Shifts--Call-Scrub-Required-_R2661542",
   "status": "unconfirmed",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -2577,38 +2604,11 @@
   "fit": "stretch",
   "fitNote": "This full-time day OR job at Tri-Valley's Pleasanton hospital requires at least a year of inpatient operating room nursing, which you don't have, so it is a long shot.",
   "url": "https://freehire.me/jobs/ft-operating-room-nurse-stanfordmedicine-64uovbb7",
-  "status": "open",
+  "status": "unconfirmed",
   "firstSeen": "2026-11-27",
   "lastSeen": "2026-11-27",
   "postedApprox": false,
   "postedBefore": false
- },
- {
-  "id": "SHCTV-IN-98312518a575432e",
-  "title": "Registered Nurse Postpartum Full Time Nights",
-  "system": "Stanford Health Care",
-  "facility": "shc-tv",
-  "facilityName": "Stanford Health Care Tri-Valley",
-  "city": "Pleasanton",
-  "area": "East Bay",
-  "drive": 50,
-  "toll": "Bay Bridge",
-  "unit": "PP",
-  "employment": "Full-time",
-  "fte": null,
-  "shift": "Nights, 12h (assumed from title)",
-  "pay": "$77.69-$95.52/hr",
-  "posted": null,
-  "needs": "Not seen (Tri-Valley RN postings usually ask 1-2 yrs acute care RN + BLS)",
-  "fit": "strong",
-  "fitNote": "A full-time postpartum staff role at Tri-Valley would match your four years of high-risk mother-baby work almost exactly, but confirm it is still open on Stanford's Tri-Valley careers site before applying.",
-  "url": "https://www.indeed.com/viewjob?jk=98312518a575432e",
-  "status": "closed",
-  "firstSeen": "2026-10-21",
-  "lastSeen": "2026-10-22",
-  "postedApprox": false,
-  "postedBefore": false,
-  "closedAt": "2026-10-30"
  },
  {
   "id": "SHCTV-R2659828",
@@ -2866,7 +2866,7 @@
   "url": "https://stanfordmedicine.wd115.myworkdayjobs.com/SHC_Tri-Valley_External_Careers/job/5555-W-Las-Positas-Blvd---PLEASANTON/Registered-Nurse-II--NICU-FT-Days_R2660970",
   "status": "unconfirmed",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-11-28",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -2916,9 +2916,9 @@
   "fit": "stretch",
   "fitNote": "This relief pool asks for 2+ years of acute OR or PACU experience plus PALS for PACU shifts, so your C-section and gyn surgery recovery work is adjacent but short of what they want.",
   "url": "https://www.governmentjobs.com/careers/sanmateo/jobs/5071603",
-  "status": "unconfirmed",
+  "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-28",
+  "lastSeen": "2026-11-30",
   "postedApprox": true,
   "postedBefore": false
  },
@@ -2944,9 +2944,9 @@
   "url": "https://job-boards.greenhouse.io/springfertility/jobs/4745714005",
   "status": "open",
   "firstSeen": "2026-10-21",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": true,
-  "postedBefore": true
+  "postedBefore": false
  },
  {
   "id": "SPRING-4758187005",
@@ -2970,7 +2970,7 @@
   "url": "https://job-boards.greenhouse.io/springfertility/jobs/4758187005",
   "status": "open",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -2989,15 +2989,15 @@
   "fte": 1.0,
   "shift": "Days, 8-hr days (40 hrs/wk) with early hours and rotating weekends and holidays; onsite",
   "pay": "$50-$60/hr",
-  "posted": null,
+  "posted": "2026-11-25",
   "needs": "Bachelor's degree; California RN license (RN/BSN); current ACLS (application asks for it); no minimum years or prior fertility experience stated",
   "fit": "possible",
   "fitNote": "This full-time IVF nurse coordinator job at Spring's Sunnyvale clinic (case-managing a large caseload of egg-freezing, IUI, IVF and egg-donor patients and ordering their time-sensitive medications, so mostly coordination and patient teaching rather than procedure recovery) asks only for a BSN, a California RN license and current ACLS with no set years, so you meet it once your CA license comes through except for ACLS, which you would need at hire, and it sits at the edge of your 55-minute drive.",
   "url": "https://job-boards.greenhouse.io/springfertility/jobs/4758189005",
   "status": "open",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-11-29",
-  "postedApprox": false,
+  "lastSeen": "2026-11-30",
+  "postedApprox": true,
   "postedBefore": false
  },
  {
@@ -3022,7 +3022,7 @@
   "url": "https://job-boards.greenhouse.io/surgerypartners/jobs/4487547009",
   "status": "open",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -3129,7 +3129,7 @@
   "url": "https://jobs.tenethealth.com/job/san-ramon/registered-nurse-rn-ambulatory-surgery/1127/103145930928",
   "status": "open",
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -3155,7 +3155,59 @@
   "url": "https://jobs.tenethealth.com/job/san-ramon/registered-nurse-rn-operating-room/1127/103145931184",
   "status": "open",
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
+  "postedApprox": false,
+  "postedBefore": false
+ },
+ {
+  "id": "TENET-2603028492",
+  "title": "Registered Nurse (RN) - NICU",
+  "system": "Tenet Healthcare",
+  "facility": "sanramon",
+  "facilityName": "San Ramon Regional Medical Center",
+  "city": "San Ramon",
+  "area": "East Bay",
+  "drive": 45,
+  "toll": "Bay Bridge",
+  "unit": "NICU",
+  "employment": "Full-time",
+  "fte": null,
+  "shift": "Nights",
+  "pay": "$84.24-$102.50/hr",
+  "posted": "2026-11-30",
+  "needs": "1 yr recent acute-care NICU experience required; CA RN; BLS; current NRP; S.T.A.B.L.E. within 90 days of hire; accredited nursing school (BSN preferred); Level II Special Care Nursery, with training in postpartum and well-baby care",
+  "fit": "possible",
+  "fitNote": "This full-time night job in San Ramon Regional's Level II special care nursery asks for a year of recent acute-care NICU experience, so your 20-plus Level III NICU float shifts with feeder-growers, NRP and S.T.A.B.L.E. make a reasonable case, and they cross-train you to postpartum and well-baby, which is your home unit's work.",
+  "url": "https://jobs.tenethealth.com/job/san-ramon/registered-nurse-rn-nicu/1127/103980431040",
+  "status": "open",
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "postedApprox": false,
+  "postedBefore": false
+ },
+ {
+  "id": "TENET-2603028493",
+  "title": "Registered Nurse (RN) - L&D",
+  "system": "Tenet Healthcare",
+  "facility": "sanramon",
+  "facilityName": "San Ramon Regional Medical Center",
+  "city": "San Ramon",
+  "area": "East Bay",
+  "drive": 45,
+  "toll": "Bay Bridge",
+  "unit": "LD",
+  "employment": "Part-time",
+  "fte": null,
+  "shift": "Days; on call with 30-min arrival (hours not stated)",
+  "pay": "$84.24-$102.50/hr",
+  "posted": "2026-11-30",
+  "needs": "1 yr recent (within last 3 yrs) full-time high-risk L&D incl. OB triage and circulating vaginal and C-section deliveries (will train C-section scrubbing and postpartum/well-baby); CA RN; AHA BLS; current NRP; AWHONN Intermediate Fetal Monitoring within 1 yr of hire; BSN preferred",
+  "fit": "possible",
+  "fitNote": "This second part-time day L&D opening at San Ramon Regional (a separate req from the Maternity Services one) wants a year of recent full-time high-risk L&D with triage and C-section circulating plus current NRP, so your L&D float shifts, GE EFM, NRP and hemorrhage/C-section recovery work make a reasonable case, but you haven't done a full year on L&D and its 30-minute call response is tight from SF.",
+  "url": "https://jobs.tenethealth.com/job/san-ramon/registered-nurse-rn-l-and-d/1127/103980431056",
+  "status": "open",
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -3181,7 +3233,7 @@
   "url": "https://jobs.tenethealth.com/job/san-ramon/registered-nurse-rn-l-and-d/1127/103588815616",
   "status": "open",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -3286,7 +3338,7 @@
   "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f/OpportunityDetail?opportunityId=9d72090e-1c99-41d3-8e4d-7d5c9c78c948",
   "status": "open",
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -3359,16 +3411,15 @@
   "shift": "Fri & Mon 7:00am-3:30pm, Sat & Sun 7:00am-1:00pm (2 holidays/yr)",
   "pay": "$68-$73/hr",
   "posted": "2026-09-20",
-  "needs": "Active RN license; current BLS and ACLS; 2-3 yrs clinical experience; OR/procedure room or PACU experience preferred",
+  "needs": "Active RN license; current BLS and ACLS; 2-3 yrs clinical experience in OR/procedure room or PACU (strongly preferred)",
   "fit": "possible",
-  "fitNote": "Wants 2-3 yrs of clinical experience plus BLS and ACLS, with OR/PACU preferred; your 4 yrs and C-section/gyn recovery work meet the experience bar, but ACLS is required at hire.",
+  "fitNote": "This part-time San Ramon fertility surgery-center job (Mondays, Fridays and weekend mornings) wants 2-3 years of clinical experience plus BLS and ACLS with OR/PACU preferred, so your 4 years and C-section/gyn recovery work meet the experience bar, but you would need ACLS at hire.",
   "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f/OpportunityDetail?opportunityId=afdd1ccd-645e-47a9-b5a5-1d91dfab6fd2",
-  "status": "closed",
+  "status": "unconfirmed",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-11",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
-  "postedBefore": false,
-  "closedAt": "2026-11-13"
+  "postedBefore": false
  },
  {
   "id": "USF-f5da8c9b",
@@ -3392,7 +3443,7 @@
   "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f/OpportunityDetail?opportunityId=f5da8c9b-9cf0-4796-95f8-d885e1b0bd35",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -3418,7 +3469,7 @@
   "url": "https://careers.uspi.com/job/san-ramon/pre-anesthesia-testing-rn/35934/100363516496",
   "status": "open",
   "firstSeen": "2026-10-19",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -3471,7 +3522,7 @@
   "url": "https://careers.uspi.com/job/castro-valley/registered-nurse/35934/102783059712",
   "status": "open",
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -3497,7 +3548,7 @@
   "url": "https://careers.uspi.com/job/pleasanton/operating-room-nurse/35934/103180377120",
   "status": "open",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -3573,11 +3624,12 @@
   "fit": "possible",
   "fitNote": "This full-time PACU job at a San Francisco surgery center pays $90-$105/hr, but its requirements couldn't be read, and most surgery-center PACU jobs ask for a year or more of PACU or critical care plus ACLS and PALS, which you'd still need.",
   "url": "https://www.indeed.com/viewjob?jk=a2f83059d04e8b04",
-  "status": "unconfirmed",
+  "status": "closed",
   "firstSeen": "2026-10-24",
   "lastSeen": "2026-11-16",
   "postedApprox": false,
-  "postedBefore": false
+  "postedBefore": false,
+  "closedAt": "2026-11-30"
  },
  {
   "id": "WHHS-oBR3AfwP",
@@ -3763,7 +3815,7 @@
   "url": "https://jobs.jobvite.com/washingtonhospital/job/ohvnAfwt",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": true,
   "postedBefore": true
  },
@@ -3948,7 +4000,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/richmond/staff-nurse-ii-operating-room/641/103398295200",
   "status": "open",
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4136,7 +4188,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/san-francisco/staff-nurse-ii-cvor-circulator/641/101460434112",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4162,7 +4214,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/san-francisco/staff-nurse-ii-cvor-circulator/641/101460434352",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4188,7 +4240,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/redwood-city/staff-nurse-ii-main-operating-room/641/102356354832",
   "status": "open",
   "firstSeen": "2026-10-24",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4214,7 +4266,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/oakland/staff-nurse-ii-l-and-d/641/101589124000",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4267,7 +4319,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/south-san-francisco/staff-nurse-main-operating-room/641/103237393024",
   "status": "open",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4347,7 +4399,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/south-san-francisco/staff-nurse-ii-main-operating-room/641/103237420976",
   "status": "open",
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4373,7 +4425,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/south-san-francisco/staff-nurse-ii-main-operating-room/641/103237421008",
   "status": "open",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4426,7 +4478,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/san-francisco/staff-nurse-ii-nicu-level-iii/641/102829152592",
   "status": "open",
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4452,7 +4504,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/san-francisco/staff-nurse-ii-cvor-circulator/641/102786867904",
   "status": "open",
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4478,7 +4530,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/san-francisco/staff-nurse-ii-cvor-circulator/641/102786867984",
   "status": "open",
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4504,7 +4556,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/san-francisco/staff-nurse-ii-cvor-circulator/641/102529318944",
   "status": "open",
   "firstSeen": "2026-10-28",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4584,7 +4636,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/redwood-city/staff-nurse-ii/641/102876924240",
   "status": "open",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4637,7 +4689,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/san-rafael/staff-nurse-ii-operating-room/641/102964282704",
   "status": "open",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4717,7 +4769,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/san-francisco/staff-nurse-ii/641/103487803136",
   "status": "open",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4743,7 +4795,7 @@
   "url": "https://www.kaiserpermanentejobs.org/job/san-francisco/staff-nurse-ii-sh/641/103487803296",
   "status": "open",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4795,7 +4847,7 @@
   "url": "https://www.registerednurse.jobs/jobs/297479324-ambulatory-services-nurse-ii-preop-pacu",
   "status": "open",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4821,7 +4873,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--PACU_R-145642-1",
   "status": "open",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -4954,7 +5006,7 @@
   "url": "https://www.indeed.com/viewjob?jk=8335fb64d15a9f11",
   "status": "unconfirmed",
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-11-17",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5061,7 +5113,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Operating-Room-Float-Pool_R-135639-1",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5087,7 +5139,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Operating-Room-Float-Pool_R-135641-1",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5188,11 +5240,11 @@
   "posted": "2026-10-05",
   "needs": "RN license and BLS; BSN preferred; prior acute-care hospital RN experience preferred; Epic and telephone triage skills",
   "fit": "strong",
-  "fitNote": "CPMC pre-registration / pre-admission nursing (phone triage) at 1625 Van Ness, Mon-Fri days; asks only an RN license and BLS with acute care preferred, which your 4 yrs cover.",
+  "fitNote": "This full-time Monday-Friday day job doing pre-admission phone screening at CPMC Van Ness asks only for an RN license and BLS, with acute-care hospital experience preferred, which your 4 years of high-risk postpartum nursing more than cover.",
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Pre-Registration---Learning-Center_R-137822-1",
   "status": "unconfirmed",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-25",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5270,7 +5322,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--ASU-PACU_R-138990-1",
   "status": "unconfirmed",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-24",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5296,7 +5348,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Castro-Valley/Staff-Nurse-II--Nursery_R-139683-1",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5322,7 +5374,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Castro-Valley/Staff-Nurse-II--Nursery_R-140111-1",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5401,7 +5453,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Gastrointestinal_R-141174-1",
   "status": "unconfirmed",
   "firstSeen": "2026-11-08",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5427,7 +5479,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Mom-and-Baby_R-141188-1",
   "status": "unconfirmed",
   "firstSeen": "2026-10-19",
-  "lastSeen": "2026-11-28",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5480,7 +5532,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Neonatal-ICU_R-141527-1",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5504,9 +5556,9 @@
   "fit": "stretch",
   "fitNote": "This part-time CPMC Van Ness NICU night job asks for 2 years of recent NICU experience, which your 20-plus NICU float shifts don't reach, so it is a stretch for you.",
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Neonatal-ICU_R-141529-1",
-  "status": "unconfirmed",
+  "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5638,7 +5690,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Berkeley/Staff-Nurse-II--NICU_R-142483-1",
   "status": "open",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5690,7 +5742,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Berkeley/Staff-Nurse-II--NICU_R-142487-1",
   "status": "open",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5768,9 +5820,9 @@
   "fit": "stretch",
   "fitNote": "This CPMC Van Ness day-shift NICU job asks for 2 years of recent NICU experience, which your 20-plus Level III NICU float shifts don't reach, so it's a stretch.",
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Neonatal-ICU_R-143319-1",
-  "status": "open",
+  "status": "unconfirmed",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5796,7 +5848,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Surgery_R-143940-1",
   "status": "open",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5822,7 +5874,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Surgery_R-144119-1",
   "status": "open",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5900,7 +5952,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--Surgery_R-145384-1",
   "status": "open",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -5978,7 +6030,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Berkeley/Staff-Nurse-II--NICU_R-146322-1",
   "status": "open",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6030,7 +6082,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Los-Altos/Ambulatory-Services-Nurse-II--Operating-Room_R-146737-1",
   "status": "open",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6161,7 +6213,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Burlingame/Staff-Nurse-II--Operating-Room_R-143404-1",
   "status": "open",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6187,7 +6239,7 @@
   "url": "https://www.registerednurse.jobs/jobs/300426645-staff-nurse-ii-or",
   "status": "open",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6213,7 +6265,7 @@
   "url": "https://www.registerednurse.jobs/jobs/300723090-staff-nurse-ii-family-care-center-postpartum",
   "status": "open",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6423,7 +6475,7 @@
   "url": "https://www.registerednurse.jobs/jobs/299736917-staff-nurse-ii-or-circulator",
   "status": "open",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6449,7 +6501,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Clinical-Nurse-II--OBGYN_R-144709-1",
   "status": "open",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6502,7 +6554,7 @@
   "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/San-Francisco/Staff-Nurse-II--NICU_R-144740-1",
   "status": "open",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6528,7 +6580,7 @@
   "url": "https://careers.ucsf.edu/careers/JobDetail/Oakland-CA-United-States/2976",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6634,7 +6686,7 @@
   "url": "https://careers.ucsf.edu/careers/JobDetail/Oakland-CA-United-States/3901",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6660,7 +6712,7 @@
   "url": "https://careers.ucsf.edu/careers/JobDetail/Oakland-CA-United-States/3908",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -6902,7 +6954,7 @@
   "url": "https://careers.ucsf.edu/careers/JobDetail/San-Francisco-CA-United-States/4587",
   "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -7007,7 +7059,7 @@
   "url": "https://careers.ucsf.edu/careers/JobDetail/San-Francisco-CA-United-States/4691",
   "status": "unconfirmed",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -7132,16 +7184,16 @@
   "unit": "OR",
   "employment": "Part-time",
   "fte": 0.8,
-  "shift": "Day, 8h (Oakland; Walnut Creek also listed)",
+  "shift": "Day, 8h (Oakland)",
   "pay": "Base not listed",
   "posted": "2026-10-13",
   "needs": "AORN Periop 101 or 5 yrs experience in a Level 3/4 acute care facility; current acute care experience; independently circulate in 3+ services; CPR, PALS",
   "fit": "stretch",
   "fitNote": "This Oakland pediatric OR job needs AORN Periop 101 or long acute-care experience plus independent circulating in 3 services and PALS, which you don't have, so it's a stretch for you.",
   "url": "https://careers.ucsf.edu/careers/JobDetail/Oakland-CA-United-States/4862",
-  "status": "unconfirmed",
+  "status": "open",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -7248,7 +7300,7 @@
   "url": "https://careers.ucsf.edu/careers/JobDetail/United-States/4888",
   "status": "unconfirmed",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -7327,7 +7379,7 @@
   "url": "https://careers.ucsf.edu/careers/JobDetail/San-Francisco-CA-United-States/4710",
   "status": "open",
   "firstSeen": "2026-10-25",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -7460,7 +7512,7 @@
   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11306",
   "status": "unconfirmed",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -7486,7 +7538,7 @@
   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11270",
   "status": "open",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -7536,9 +7588,9 @@
   "fit": "stretch",
   "fitNote": "This newly posted Oakland NICU job wants 2 recent years in a Level III ICN caring for surgical babies (ELBW, congenital heart), and your feeder-grower float shifts won't cover that, so it's a stretch for you.",
   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11080",
-  "status": "open",
+  "status": "unconfirmed",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-11-28",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -7668,7 +7720,7 @@
   "url": "https://jobs.smartrecruiters.com/cityandcountyofsanfrancisco1/3743990015109685-per-diem-registered-nurse-all-specialties-dph-p103-",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  },
@@ -7694,7 +7746,7 @@
   "url": "https://jobs.smartrecruiters.com/cityandcountyofsanfrancisco1/3743990015109716-registered-nurse-experienced-nurses-2320-citywide-h00083",
   "status": "open",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-11-30",
   "postedApprox": false,
   "postedBefore": false
  }

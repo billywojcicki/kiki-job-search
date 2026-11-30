@@ -18,7 +18,7 @@
   "area": "SF",
   "drive": 8,
   "toll": "",
-  "units": "No maternity. PACU, Same Day Surgery Unit (SDSU), endoscopy, OR. 11/29: own job pages not reachable (not on fetch allowlist / client_error); ZipRecruiter company list and Credenza facility page (3 jobs) show one target RN posting, Registered Nurse Per Diem req 12775 Same Day Surgery GI/Endoscopy; other RN post is OMTC chemotherapy (excluded)",
+  "units": "No maternity. PACU, Same Day Surgery Unit (SDSU), endoscopy, OR. 11/30: own job pages not on the fetch allowlist; Credenza job page for req 12775 (Same Day Surgery GI/Endoscopy, per diem) still shows Apply Now; Credenza facility page is a stale early-November copy",
   "careers": "https://chinesehospital-sf.org/job-opportunities/"
  },
  {
@@ -51,7 +51,7 @@
   "area": "SF",
   "drive": 12,
   "toll": "",
-  "units": "L&D, Mother-Baby, Level III NICU, Pre-op/PACU, OR, GI lab, fertility clinic. 11/29: fresh SF nursing list (11/29 9:04 AM) = 10, unchanged: IVF on-call x2 (1459612, 1459593), ANM L&D, NICU Level III 1456483, CVOR x5, lactation SH (IBCLC required, excluded); Nursing & Care Delivery SF = Gender Pathways clinical practice nurse (not tracked); no L&D, mother-baby, PACU, GI or OB/GYN clinic staff RN posting",
+  "units": "L&D, Mother-Baby, Level III NICU, Pre-op/PACU, OR, GI lab, fertility clinic. 11/30: fresh SF nursing list (11/30 8:57 AM) = 10, unchanged: IVF on-call x2 (1459612, 1459593), ANM L&D, NICU Level III 1456483, CVOR x5, lactation SH (IBCLC required, excluded); no L&D, mother-baby, PACU, GI or OB/GYN clinic staff RN posting",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -117,7 +117,7 @@
   "area": "SF",
   "drive": 18,
   "toll": "",
-  "units": "Birth Center (L&D/antepartum/postpartum/well baby), Ambulatory OB clinic, ICN (Level IV), adult and pediatric OR, EMBRACE perinatal navigator. 11/29: Ambulatory OB JobDetail 4587 (Oracle 7057), EMBRACE navigator 3768 (Oracle 7289) and adult OR eve 4710 (Oracle 8937) show active Apply links; Ped OR MB on Credenza's fresh list 3 days ago; Birth Center night (Oracle 9796) and ICN 11295 only on frozen freehire copies; older Birth Center night req 3418 (Oracle 7071) and PD IBCLC Mother Baby 3419 (Oracle 7072) load with no Apply link; NP Antepartum-Birth Center (excluded); no Birth Center day, postpartum, mother-baby or antepartum staff RN posting seen",
+  "units": "Birth Center (L&D/antepartum/postpartum/well baby), Ambulatory OB clinic, ICN (Level IV), adult and pediatric OR, EMBRACE perinatal navigator. 11/30: Ambulatory OB JobDetail 4587 (Oracle 7057) and adult OR eve 4710 (Oracle 8937) show active Apply links; Ped OR MB (Oracle 11270) on Credenza's fresh list 4 days ago; Birth Center night (Oracle 9796) only on a closure-recording freehire copy frozen since Oct 24; ICN 11295 only on a freehire variant that does not record closures; EMBRACE 3768 not reachable today; older Birth Center night req 3418 (job 7071) loads with no Apply link; no Birth Center day, postpartum, mother-baby or antepartum staff RN posting seen",
   "careers": "https://careers.ucsf.edu"
  },
  {
@@ -128,7 +128,7 @@
   "area": "SF",
   "drive": 18,
   "toll": "",
-  "units": "OR (outpatient); PACU RN posting 3500 (Oracle 6994, OP Surgery Ctr PACU Bayfront, FT day 10h) still has no Apply link on 11/29. Bayfront OR FT day (4690) not checkable 11/29",
+  "units": "OR (outpatient); PACU RN posting 3500 (Oracle 6994, OP Surgery Ctr PACU Bayfront, FT day 10h) still has no Apply link on 11/30. Bayfront OR FT day (4690) not checkable 11/29-11/30 (never surfaced in searches)",
   "careers": "https://careers.ucsf.edu"
  },
  {
@@ -139,7 +139,7 @@
   "area": "SF",
   "drive": 18,
   "toll": "",
-  "units": "All units via 2320 citywide list (H00083) and P103 per diem. 11/29: both on the live SmartRecruiters list (?search=&page=2); no unit-specific 2320 Perinatal/Birth Center/NICU/PACU posting on list pages 1-4",
+  "units": "All units via 2320 citywide list (H00083) and P103 per diem. 11/30: both on the live SmartRecruiters list (?search=&page=2, 49 jobs); no unit-specific 2320 Perinatal/Birth Center/NICU/PACU posting on it",
   "careers": "https://careers.sf.gov"
  },
  {
@@ -161,7 +161,7 @@
   "area": "Peninsula",
   "drive": 22,
   "toll": "",
-  "units": "Pre-op/PACU, OR. 11/29: fresh SSF location list (11/29 8:59 AM) Nursing Licensed = 3 = Main OR x3 (1450822, 1456354, 1456357); no pre-op or PACU RN posting",
+  "units": "Pre-op/PACU, OR. 11/30: fresh SSF location list (11/30 9:03 AM) Nursing Licensed = 3 = Main OR x3 (1450822, 1456354, 1456357); no pre-op or PACU RN posting",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -172,7 +172,7 @@
   "area": "Peninsula",
   "drive": 25,
   "toll": "",
-  "units": "No maternity (closed 2015). PACU, OR, GI lab (Surgery/GI Lab dept). 11/29: not checked (AHMC iCIMS not on the fetch allowlist; Indeed, Glassdoor and ZipRecruiter Seton lists client_error)",
+  "units": "No maternity (closed 2015). PACU, OR, GI lab (Surgery/GI Lab dept). 11/30: AHMC iCIMS not on the fetch allowlist; ZipRecruiter's 'Registered Nurse Seton Medical Center' Daly City search shows only an LVN, an ED physician (Vituity) and a Stroke/STEMI coordinator; Indeed, Glassdoor and ZipRecruiter company lists client_error",
   "careers": "https://careers-ahmchealth.icims.com"
  },
  {
@@ -183,7 +183,7 @@
   "area": "Marin",
   "drive": 25,
   "toll": "Golden Gate",
-  "units": "LDRP Birth Center, NICU, Pre-op/PACU, OR, GI lab. 11/29: Dreamwork's live MarinHealth list (13 of 13, last ~5 days) shows LDRP PT 36-hr Night x2 (JR102507, JR102508) and Day JR102506; freehire's Workday mirror job pages still show NICU PT 36-hr Days JR102427 and Nights JR102426 and Pre-Op FT Days JR102324 open (no closure notice; freehire marks MarinHealth closures); no new NICU, PACU, pre-op or OB clinic RN posting",
+  "units": "LDRP Birth Center, NICU, Pre-op/PACU, OR, GI lab. 11/30: Dreamwork's live MarinHealth list (13 of 13, last ~6 days) still shows LDRP PT 36-hr Night x2 (JR102507, JR102508) and Day (JR102506); freehire's Workday mirror job pages still show NICU PT 36-hr Days JR102427 and Nights JR102426 and Pre-Op FT Days JR102324 open; no new NICU, PACU, pre-op or OB clinic RN posting (Credenza's list still shows the NICU 24-hr variable job that closed 11/06, stale)",
   "careers": "https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers"
  },
  {
@@ -205,7 +205,7 @@
   "area": "Peninsula",
   "drive": 28,
   "toll": "",
-  "units": "Pre-op/PACU. 11/29: 'Registered Nurse- Preop/PACU' (Credenza 169788238) not on Credenza's fresh list and its page not readable; freehire lists only a POPC Sr. Surgical Technologist",
+  "units": "Pre-op/PACU. 11/30: 'Registered Nurse- Preop/PACU' (Credenza 169788238) only on Credenza's stale list copy and its page returns client_error; freehire lists only a POPC Sr. Surgical Technologist",
   "careers": "https://careers.ucsf.edu"
  },
  {
@@ -216,7 +216,7 @@
   "area": "Marin",
   "drive": 28,
   "toll": "Golden Gate",
-  "units": "Pre-op/PACU, OR. 11/29: San Rafael = 2 on the fresh 11/29 California/US lists (Med/Surg float, on-call OR 1457856; San Rafael Hospital - Operating Room-1 = 1); San Rafael Nursing & Care Delivery = 0; no pre-op or PACU RN posting",
+  "units": "Pre-op/PACU, OR. 11/30: fresh San Rafael nursing list (&p=1, 11/30 9:02 AM) = 2: Med/Surg float 1457821, on-call OR 1457856; no pre-op or PACU RN posting",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -227,7 +227,7 @@
   "area": "East Bay",
   "drive": 28,
   "toll": "Bay Bridge",
-  "units": "L&D, Mother-Baby, Level III NICU, Pre-op/PACU, OR, GI lab. 11/29: fresh Oakland nursing list (&p=1, 11/29 8:59 AM) = 16, unchanged: L&D 1449046, PICU x5 (incl. generic-titled 1447915), Pediatrics on-call 1446646 (PALS), PICU transport x3 + page-2 Pediatric Critical Care Transport 1384575 (PALS; identified today), lactation per diem (IBCLC), CNMs x2, CRNA, ED NP; no mother-baby, NICU staff, PACU or GI posting",
+  "units": "L&D, Mother-Baby, Level III NICU, Pre-op/PACU, OR, GI lab. 11/30: fresh Oakland nursing list (&r=2, 11/30 8:59 AM) = 16, ReqIDs unchanged: L&D 1449046, PICU x5 (incl. generic-titled 1447915), Pediatrics on-call 1446646 (PALS), PICU transport x4 incl. 1384575, lactation per diem (IBCLC), CNMs x2, CRNA, ED NP; no mother-baby, NICU staff, PACU or GI posting",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -238,7 +238,7 @@
   "area": "East Bay",
   "drive": 28,
   "toll": "Bay Bridge",
-  "units": "Level III NICU, pediatric PACU, pediatric OR, PICU/NICU float pool. 11/29: NICU JobDetail 2976 (Oracle 6009), PACU FT 3908 (Oracle 7600) and PACU PD 3901 (Oracle 7563) show Apply links; NICU 11089 on a freehire copy updated Nov 9; Ped OR (Oracle 10217) and float pool (Oracle 9743) only on freehire copies frozen since Oct 31; NICU 11079/11080 and PD Periop Resource Team 11492 not checkable; older JobDetails 3861 (NICU), 3909 (PACU), 4070 (Ped OR) client_error",
+  "units": "Level III NICU, pediatric PACU, pediatric OR, PICU/NICU float pool. 11/30: NICU JobDetail 2976 (Oracle 6009), PACU FT 3908 (Oracle 7600), PACU PD 3901 (Oracle 7563) and Ped OR PT 0.8 4862 (Oracle 10217) show active Apply links; NICU 11080 (posted Nov 17) on two freehire copies with no closed date; NICU 11079, 11089 and float pool 9743 only on a freehire variant that does not record closures; PD Periop Resource Team 11492 not found; float-pool req 3338 (job 6826) loads with no Apply link",
   "careers": "https://careers.ucsf.edu"
  },
  {
@@ -271,7 +271,7 @@
   "area": "East Bay",
   "drive": 28,
   "toll": "Bay Bridge",
-  "units": "Obstetrics/L&D, NICU, MCH/OB clinic procedural RN, pre/post cath lab. 11/29: both K6 'CN II - Ambulatory Procedural Nurse' postings (FQ MCH/OB Clinic K6; FT day and per diem day) active on Glassdoor (24h on the AHS Oakland list); yourcbhn mirror shows 22 open (no L&D/OB/NICU staff RN; adds nothing in target units) and still lacks the Pre/Post Cath Lab per diem; Glassdoor Oakland CN II cards opened are ICU nights; San Leandro CN II cards opened are inpatient/psych (John George) units",
+  "units": "Obstetrics/L&D, NICU, MCH/OB clinic procedural RN, pre/post cath lab. 11/30: both K6 'CN II - Ambulatory Procedural Nurse' Glassdoor job pages (FQ MCH/OB Clinic K6; FT day and per diem day) load with 'New' and no expired notice; yourcbhn mirror shows 22 open posted Nov 23-30 (new: CN II Invasive Specialist IR/cath lab FT 0.5, CN II Med/Surg 8th floor PT, SLH RN II ED PT, CN III John George psych; CNM part-time) with no L&D/OB/NICU/PACU staff RN; Pre/Post Cath Lab per diem (Nov 16) still not found",
   "careers": "https://www.alamedahealthsystem.org/careers/"
  },
  {
@@ -293,7 +293,7 @@
   "area": "East Bay",
   "drive": 32,
   "toll": "Bay Bridge",
-  "units": "OR, Pre-op/PACU. 11/29: fresh Richmond nursing list (&r=2, 11/29 8:59 AM) = 2: OR 1443287 + NP II on-call; no pre-op or PACU RN posting",
+  "units": "OR, Pre-op/PACU. 11/30: fresh Richmond nursing list (11/30 8:59 AM) = 2: OR 1443287 + NP II on-call; no pre-op or PACU RN posting",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -304,7 +304,7 @@
   "area": "Peninsula",
   "drive": 35,
   "toll": "",
-  "units": "L&D, Mother-Baby, Level II NICU, PACU, OR, outpatient OB/GYN clinic (Marshall Medical Offices). 11/29: fresh Redwood City nursing list (11/29 8:58 AM) = 4: Home Health Nurse II on-call (excluded), temporary FT O/P procedure room 1457212, main OR PT evenings 1448948, NP II; on-call OB/GYN clinic RN 1459537 not re-posted; no L&D, mother-baby, NICU or PACU posting",
+  "units": "L&D, Mother-Baby, Level II NICU, PACU, OR, outpatient OB/GYN clinic (Marshall Medical Offices). 11/30: fresh Redwood City nursing list (&p=1, 11/30 8:59 AM) = 4, unchanged: Home Health Nurse II on-call (excluded), temporary FT O/P procedure room 1457212, main OR PT evenings 1448948, NP II; on-call OB/GYN clinic RN 1459537 not re-posted; no L&D, mother-baby, NICU or PACU posting",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -315,7 +315,7 @@
   "area": "Peninsula",
   "drive": 35,
   "toll": "",
-  "units": "Family Birth Center (LDRP), Level II NICU, PACU, OR. 11/29: Redwood City staff-nurse list (stamped 11/29 8:55 AM, 3 results) shows RN L&D EXPERIENCED (nights) and RN Surgery (PRN PACU) plus an RN Cath Lab Quality Coordinator; no NICU, mother-baby or pre-op RN",
+  "units": "Family Birth Center (LDRP), Level II NICU, PACU, OR. 11/30: Redwood City staff-nurse list (stamped 11/30 8:59 AM, 3 results) shows RN L&D EXPERIENCED (nights) and RN Surgery (PRN PACU) plus an RN Cath Lab Quality Coordinator; no NICU, mother-baby or pre-op RN; Indeed's CommonSpirit Redwood City list agrees",
   "careers": "https://www.commonspirit.careers"
  },
  {
@@ -337,7 +337,7 @@
   "area": "East Bay",
   "drive": 35,
   "toll": "Bay Bridge",
-  "units": "L&D, Mother-Baby, NICU, PACU, OR. 11/29: San Leandro = 5 on the fresh California and US lists: CNMs x3, ICU PT evenings, Staff Nurse II Emergency 1460659 (excluded); no L&D, mother-baby, NICU or OR staff RN posting",
+  "units": "L&D, Mother-Baby, NICU, PACU, OR. 11/30: fresh San Leandro nursing list (11/30 9:02 AM) = 5: CNMs x3, ICU PT evenings, Staff Nurse II Emergency 1460659 (excluded); no L&D, mother-baby, NICU or OR staff RN posting",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -359,7 +359,7 @@
   "area": "East Bay",
   "drive": 40,
   "toll": "Bay Bridge",
-  "units": "L&D, Mother-Baby, Level III NICU, OR. 11/29: Walnut Creek = 3 on the fresh 11/29 lists: CRNA x2, on-call wound care (WC list copy 11/28 8:43 PM); no L&D, mother-baby, NICU or OR RN posting",
+  "units": "L&D, Mother-Baby, Level III NICU, OR. 11/30: fresh Walnut Creek location list (11/30 9:03 AM) Nursing Licensed = 3: CRNA x2, on-call wound care; no L&D, mother-baby, NICU or OR department (a Glassdoor 'Staff Nurse II - Operating Room' Walnut Creek card is not on Kaiser's own lists)",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -370,7 +370,7 @@
   "area": "East Bay",
   "drive": 40,
   "toll": "Bay Bridge",
-  "units": "L&D, Mother-Baby, Level III NICU, PACU, pre-op. 11/29: John Muir's own careers lists (Walnut Creek 27 jobs and Nursing category 7 jobs, stamped 11/28-11/29) show no target-unit RN (only Occupational Health coordinator, telephone triage supervisor, NPs); ZipRecruiter shows an 'RN - WCMC Pre-Operative Services - Part Time - 8 Hour - Days' card (jid e742ed92f28b3097) that could not be opened; TealHQ's L&D per diem card still says '1 day ago' as it has since 11/1 (stale); Workday not on the fetch allowlist",
+  "units": "L&D, Mother-Baby, Level III NICU, PACU, pre-op. 11/30: John Muir's own careers site (search-jobs 53 results, Walnut Creek 27, Nursing category 7, Clinical 25; stamped 11/29-11/30) shows no target-unit RN; ZipRecruiter's 'RN - WCMC Pre-Operative Services - Part Time - 8 Hour - Days' card (jid e742ed92f28b3097) still could not be opened; TealHQ's L&D per diem card still says '1 day ago' (stale since 11/1); Workday not on the fetch allowlist",
   "careers": "https://careers.johnmuirhealth.com"
  },
  {
@@ -381,7 +381,7 @@
   "area": "East Bay",
   "drive": 42,
   "toll": "Bay Bridge",
-  "units": "L&D, Nursery, Postpartum, PACU, GI lab, OR. 11/29: Indeed's current Martinez county-nurse list shows the ED/Perianesthesia/GI and OR RN pools; the L&D/Nursery/Postpartum pool is still in search results (governmentjobs, robots-blocked) but not on that Indeed list",
+  "units": "L&D, Nursery, Postpartum, PACU, GI lab, OR. 11/30: Indeed's current Martinez county-nurse list shows the ED/Perianesthesia/GI and OR RN pools; the L&D/Nursery/Postpartum pool has been missing from it since 11/25 (governmentjobs robots-blocked); a new county 'Registered Nurse' posting 5148338 appeared in search but could not be read",
   "careers": "https://www.governmentjobs.com/careers/contracosta"
  },
  {
@@ -392,7 +392,7 @@
   "area": "South Bay",
   "drive": 50,
   "toll": "",
-  "units": "L&D, Mother-Baby, Level IV NICU, Intermediate Care Nursery, neonatal float team, pediatric pre-op/PACU, pediatric OR. 11/27: Nursing category list (11/26 1:22 PM, 15 jobs) and HTML sitemap (11/26 8:58 AM, 122 open) show the night L&D (LP_00027282-2661510, Apply Now to SmartRecruiters) as the only in-scope staff RN posting; dreamwork's Packard list (149 roles, 50 visible) agrees; an undated dreamwork 'Clinical Nurse II, Neonatal ICU' copy could not be opened. Neonatal Float Team SmartRecruiters copy shows closed Nov 4. sitemap.xml and SmartRecruiters off the fetch allowlist.",
+  "units": "L&D, Mother-Baby, Level IV NICU, Intermediate Care Nursery, neonatal float team, pediatric pre-op/PACU, pediatric OR. 11/30: live Nursing category list (11/30 8:54 AM, 15 jobs) and the L&D job page (11/30 8:55 AM, Apply Now to SmartRecruiters 3743990016767346) show the night L&D (LP_00027282-2661510) as the only in-scope staff RN post; freehire's Packard SmartRecruiters mirror (83 jobs, 5 pages) adds only an OR Assistant Nurse Manager (excluded). sitemap.xml and the SmartRecruiters board/job pages are off the fetch allowlist.",
   "careers": "https://careers.stanfordchildrens.org"
  },
  {
@@ -403,7 +403,7 @@
   "area": "South Bay",
   "drive": 50,
   "toll": "",
-  "units": "Adult Pre-op/PACU, procedure rooms, GI lab / interventional endoscopy, OR, outpatient OB/GYN clinics. 11/27: freehire page for ortho/neuro OR R2661542 (via search) shows Apply, 'New', no closed notice; dreamwork's ~7-day list (22 roles) has a new ANM 300P Pre/Post Care post (R2662033, excluded) and no new staff RN post in scope. Pre-Post Care 500P R2660231 (ninth day), 300P Pre/Post R2661394, OR R2661077, CVOR R2661056, Pre-Post Care Intervention R2660498, ObGyn Pelvic Health R2659675 and RWC OR R2660285 not confirmed today (Workday and their freehire pages off the allowlist; Indeed/Glassdoor lists are October-era copies).",
+  "units": "Adult Pre-op/PACU, procedure rooms, GI lab / interventional endoscopy, OR, outpatient OB/GYN clinics. 11/30: CVOR R2661056 open on its Workday page (via search); freehire job pages (no closed notice, no stale label) for OR R2661077, 300P Pre/Post R2661394 and ortho/neuro OR R2661542; dreamwork's ~1-week list (23 roles) has an ANM 300P Pre/Post Care post (excluded) and no new staff RN post in scope. Pre-Post Care 500P R2660231 (twelfth day), Pre-Post Care Intervention R2660498, RWC OR R2660285, ObGyn Pelvic Health R2659675 and CVOR R2331249 not confirmed (Workday sitemaps and job URLs off the allowlist; freehire list pages are frozen copies; Indeed viewjob client_error).",
   "careers": "https://careers.stanfordhealthcare.org"
  },
  {
@@ -414,7 +414,7 @@
   "area": "East Bay",
   "drive": 50,
   "toll": "Bay Bridge",
-  "units": "L&D, Mother-Baby/Postpartum, NICU, Pre-op/PACU (outpatient pavilion, 5575 W. Las Positas), PACU (main hospital), OR, special procedures. 11/27: new FT Operating Room Nurse (days, posted Nov 23) on freehire; NICU R2660970 freehire page open with no stale label; dreamwork shows a new ANM NICU nights post (excluded); the Pre-Op/PACU reqs still frozen on freehire (R2659856 'Open 26d', no closed notice), the rest and PACU per diem R2661424 unreachable; no new Tri-Valley maternity or PACU staff RN post found.",
+  "units": "L&D, Mother-Baby/Postpartum, NICU, Pre-op/PACU (outpatient pavilion, 5575 W. Las Positas), PACU (main hospital), OR, special procedures. 11/30: NICU R2660970 freehire page open with no stale label; dreamwork shows a new ANM NICU nights post (R2662003, excluded); the six reachable Pre-Op/PACU freehire pages (R2659828/829/831/853/854/859), Special Procedure R2660778 and L&D nights R2660812 still frozen ('Open 16d'/'Open 18d', no closed notice); R2659856, PACU per diem R2661424 and the FT OR (freehire 64uovbb7) unreachable; no new Tri-Valley maternity, NICU or PACU staff RN post found.",
   "careers": "https://stanfordmedicine.wd115.myworkdayjobs.com/SHC_Tri-Valley_External_Careers"
  },
  {
@@ -425,7 +425,7 @@
   "area": "East Bay",
   "drive": 50,
   "toll": "San Mateo Bridge",
-  "units": "Birthing Center (L&D), OR/Endoscopy, PACU, Short Stay Unit (pre-op holding, pre-op testing, phase 2 recovery), cath lab, ICU/IMC, med-onc. 11/29: live Jobvite list (29 jobs) shows the Birthing Center L&D night posting (ohvnAfwt) as the only target-unit RN; the Endoscopy per diem job page (oV3eAfww) now redirects to the list; Jobvite applications close Dec 19 and a new careers site launches Dec 20, 2026",
+  "units": "Birthing Center (L&D), OR/Endoscopy, PACU, Short Stay Unit (pre-op holding, pre-op testing, phase 2 recovery), cath lab, ICU/IMC, med-onc. 11/30: live Jobvite list (28 jobs) shows the Birthing Center L&D night posting (ohvnAfwt) as the only target-unit RN; Jobvite applications close Dec 19 and a new careers site launches Dec 20, 2026",
   "careers": "https://jobs.jobvite.com/washingtonhospital/jobs"
  },
  {
@@ -436,7 +436,7 @@
   "area": "South Bay",
   "drive": 55,
   "toll": "",
-  "units": "L&D, Mother-Baby, Level III NICU, Pre-admission, Pre-op/PACU, OR. 11/29: Dreamwork's live El Camino list (22 of 22) shows all six MV Mother Baby Unit 0.8 reqs (R00018079/83-1 days, R00018080/84 eves, R00018081/85 nights) and MV L&D 0.8 days R00018160; freehire job pages still show OR FT days 2A East x2 (Nov 17, Nov 20) with Apply; a PD Pre Admission Services (PAS) RN posting is expired on Indeed; no ICN/nursery or PACU staff RN post",
+  "units": "L&D, Mother-Baby, Level III NICU, Pre-admission, Pre-op/PACU, OR. 11/30: Dreamwork's live El Camino list (22 of 22) shows all six MV Mother Baby Unit 0.8 reqs and MV L&D 0.8 days (R00018160); freehire job pages still show OR FT days 2A East x2 (Nov 17, Nov 20) with Apply; freehire ech pages 1-4 show no ICN/nursery, PACU or pre-admission staff RN post",
   "careers": "https://www.elcaminohealth.org/careers"
  },
  {
@@ -458,7 +458,7 @@
   "area": "Peninsula",
   "drive": 27,
   "toll": "",
-  "units": "County hospital. OR, PACU, Endoscopy (no L&D postings seen). 11/29: not checked (governmentjobs robots-blocked; Indeed San Mateo list not reachable)",
+  "units": "County hospital. OR, PACU, Endoscopy (no L&D postings seen). 11/30: Indeed viewjob for the Perioperative Relief Nurse (Open) shows no expired notice (governmentjobs robots-blocked; careersingovernment's copy says no longer available)",
   "careers": "https://www.governmentjobs.com/careers/sanmateo"
  },
  {
@@ -491,7 +491,7 @@
   "area": "East Bay",
   "drive": 45,
   "toll": "Bay Bridge",
-  "units": "Pre-op/PACU and Phase II recovery, endoscopy, ambulatory surgery, OR; L&D and NICU (Maternity Services). 11/29: San Ramon Regional brand list (jobs.tenethealth.com/san-ramon-regional-medical-center-jobs, 11/28 4:38:28 PM, 25 jobs; page 2 not reachable) shows on page 1 part-time day RN - L&D (2603028494), FT Operating Room (2603025923), FT Ambulatory Surgery (2603025805), plus ER FT day/rotating and ICU PRN day/night (excluded). No NICU, PACU/recovery, pre-op or endoscopy RN post; old PreOp/PACU ASC (89901030736), ICU and Observation job pages return errors",
+  "units": "Pre-op/PACU and Phase II recovery, endoscopy, ambulatory surgery, OR; L&D, postpartum/well-baby and Level II Special Care Nursery (Maternity Services). 11/30: Tenet's San Ramon Registered Nurses list (8:58 AM, 13 jobs) shows PT day L&D x2 (2603028494, new 2603028493), new FT night NICU (2603028492), FT OR (2603025923), FT Ambulatory Surgery (2603025805), plus ER, ICU, Employee Health and supervisor posts (excluded); no PACU/recovery, pre-op or endoscopy RN post",
   "careers": "https://jobs.tenethealth.com/location/san-ramon-jobs/30315/6252001-5332921-5392593/4"
  },
  {
@@ -590,7 +590,7 @@
   "area": "South Bay",
   "drive": 55,
   "toll": "",
-  "units": "Fertility / IVF clinic. 11/29: current 31-job Spring Greenhouse board copy (reached via the redirect from old job 4617839005, ?error=true) shows two new Sunnyvale RN postings, IVF Nurse Coordinator (RN) 4758189005 and Registered Nurse (Outpatient Surgery Center) 4758187005 (both tracked, full-time, ACLS required), plus Front Desk Coordinator, Medical Assistant, Patient Navigator and Embryologist",
+  "units": "Fertility / IVF clinic. 11/30: Greenhouse job pages for IVF Nurse Coordinator (RN) 4758189005 (Getro mirror says posted Nov 25) and Registered Nurse (Outpatient Surgery Center) 4758187005 both load with active application forms (tracked); the 31-job Spring board is unchanged (other Sunnyvale roles: Front Desk Coordinator, Medical Assistant, Patient Navigator, Embryologist)",
   "careers": "https://job-boards.greenhouse.io/springfertility"
  },
  {
@@ -766,7 +766,7 @@
   "area": "Peninsula",
   "drive": 38,
   "toll": "",
-  "units": "Fertility / IVF clinic with surgery center. 11/29: Indeed's live 'fertility nurse' SF and Bay Area searches show the IVF Nurse Coordinator (tracked); 'fertility clinic' Bay Area search shows a Surgery Center Medical Assistant (non-RN); the Surgery Center Staff Nurse (tracked) appears only on an October-dated ZipRecruiter copy and could not be re-checked; CCRM's ADP board is not on the fetch allowlist",
+  "units": "Fertility / IVF clinic with surgery center. 11/30: In Women's Health (Getro) mirror shows two open Menlo Park RN roles, IVF Nurse Coordinator (full-time, posted Nov 6, ADP jobId 550280; tracked as CCRM-9201315399176) and IVF Nurse Coordinator - Per Diem (posted Nov 4, ADP jobId 550746, new); Indeed's live 'fertility nurse' searches show the full-time coordinator; the Surgery Center Staff Nurse could not be re-checked; CCRM's ADP board is not on the fetch allowlist",
   "careers": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbe7daa8-84e2-4a18-b126-7b6b376c7982&ccId=19000101_000001&lang=en_US"
  },
  {
@@ -777,7 +777,7 @@
   "area": "East Bay",
   "drive": 45,
   "toll": "Bay Bridge",
-  "units": "Fertility / IVF clinic with surgery center. 11/29: freehire's full US Fertility list (82 jobs, pages 1-5) shows IVF RN Case Manager and OR/PACU RN Per Diem (Float) (both tracked), plus Medical Assistant, IVF Case Manager (LVN) San Ramon, Endocrinology/Andrology Lab Supervisor and Clinical Manager (San Ramon/Oakland) (not tracked)",
+  "units": "Fertility / IVF clinic with surgery center. 11/30: In Women's Health (Getro) mirror shows OR/PACU RN Per Diem (Float) and OR/PACU RN Part-Time (UltiPro afdd1ccd, closed in the tracker 11/13 but shown open with Apply now) as open; its 'Registered Nurse - Third Party Case Manager' listing is closed; freehire and UltiPro refused, so the IVF RN Case Manager could not be re-checked",
   "careers": "https://www.usfertility.com/careers"
  },
  {
@@ -810,7 +810,7 @@
   "area": "Peninsula",
   "drive": 38,
   "toll": "",
-  "units": "Fertility / IVF clinic with surgery center. 11/29: freehire's full US Fertility list (82 jobs, pages 1-5) shows OR/PACU RN, OR/PACU RN Part-Time and RN OR/PACU (Alternating Weekends) (all tracked) and Clinical Manager (Menlo Park/San Mateo, management)",
+  "units": "Fertility / IVF clinic with surgery center. 11/30: In Women's Health (Getro) mirror shows RN OR/PACU (Alternating Weekends) open; it lists no open Menlo Park full-time or part-time OR/PACU RN, and marks two older Menlo Park OR/PACU listings (posted Sep 14 and Sep 22) closed; freehire and UltiPro refused",
   "careers": "https://www.usfertility.com/careers"
  },
  {
@@ -854,7 +854,7 @@
   "area": "South Bay",
   "drive": 55,
   "toll": "",
-  "units": "Fertility / IVF clinic. 11/29: Packard's live Sunnyvale location list (6 jobs) shows Athletic Trainer, Supervisor - IVF Lab, two NP/PA roles (incl. OBG Fertility Services), REI Sonographer (0.8) and Patient Care Manager, REI Clinic (management); no REI clinic staff RN. freehire's page for the old Relief Clinical Nurse II - ABL, REI Clinic (SmartRecruiters 3743990016888451, closed 11/23) is still the stale 11/21 snapshot",
+  "units": "Fertility / IVF clinic. 11/30: Packard's live Sunnyvale location list (6 jobs) unchanged: Athletic Trainer, Supervisor - IVF Lab, two NP/PA roles (incl. OBG Fertility Services), REI Sonographer (0.8) and Patient Care Manager, REI Clinic (management); Packard's 15-job Nursing category list has no REI/fertility role; no REI clinic staff RN",
   "careers": "https://careers.stanfordchildrens.org/location/sunnyvale-jobs/47520/6252001-5332921-5400075/4"
  },
  {
@@ -865,7 +865,7 @@
   "area": "East Bay",
   "drive": 45,
   "toll": "Bay Bridge",
-  "units": "Fertility / IVF clinic. 11/29: no San Ramon city in the fresh 11/29 California/US nursing list city facets or the Nursing & Care Delivery city facet",
+  "units": "Fertility / IVF clinic. 11/30: no San Ramon city in the fresh 11/30 US nursing list city facet",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -876,7 +876,7 @@
   "area": "East Bay",
   "drive": 50,
   "toll": "San Mateo Bridge",
-  "units": "Fertility / IVF clinic. 11/29: Fremont = 2 on the fresh 11/29 California/US lists (NP II and house supervisor per earlier copies); no Fremont IVF/OB department in the fresh US Department facet; no IVF/fertility RN posting",
+  "units": "Fertility / IVF clinic. 11/30: Fremont = 2 on the fresh 11/30 US nursing list (Hosp Admin-Bed Control and Urgent Care-Medicine departments); no IVF/fertility RN posting",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -909,7 +909,7 @@
   "area": "East Bay",
   "drive": 50,
   "toll": "Bay Bridge",
-  "units": "Outpatient OB/GYN clinic. 11/29: no Pleasanton city in the fresh 11/29 California/US nursing list city facets or the Nursing & Care Delivery facet",
+  "units": "Outpatient OB/GYN clinic. 11/30: no Pleasanton city in the fresh 11/30 US nursing list city facet",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -942,7 +942,7 @@
   "area": "East Bay",
   "drive": 45,
   "toll": "Bay Bridge",
-  "units": "Pre-anesthesia testing, GI lab / endoscopy (outpatient). 11/29: USPI job page for Pre-Anesthesia Testing RN (94805) still shows Apply; USPI facets (11/27) San Ramon = 4 (PAT RN, Patient Access Representative, Front Desk, GI Tech)",
+  "units": "Pre-anesthesia testing, GI lab / endoscopy (outpatient). 11/30: USPI's live San Ramon list (8:57 AM) = 4 jobs (PAT RN 94805, Patient Access Representative, Front Desk, GI Tech); an older 'Registered Nurse' page (req 75463-147, 1 yr circulator) still renders but is not on the live list",
   "careers": "https://careers.uspi.com/location/san-ramon-jobs/1127/6252001-5332921-5392593/4"
  },
  {
@@ -975,7 +975,7 @@
   "area": "East Bay",
   "drive": 55,
   "toll": "Bay Bridge",
-  "units": "L&D, NICU, OR, endoscopy (inpatient hospital). 11/28: not re-checked (northbayhealthcare.jobs.net robots unreachable; Indeed, ZipRecruiter and Glassdoor NorthBay lists client_error); a Glassdoor SF search page still shows the NBMC L&D per diem card (jl 1010297268899) that closed 11/23 (stale snapshot)",
+  "units": "L&D, NICU, OR, endoscopy (inpatient hospital). 11/30: not re-checked (northbayhealthcare.jobs.net robots unreachable; Indeed, ZipRecruiter and Glassdoor search lists client_error); Glassdoor's NorthBay employer page loaded but is an ~Oct 20 snapshot (shows the L&D and NICU per diem jobs that closed 11/23 as '4d')",
   "careers": "https://www.glassdoor.com/Jobs/NorthBay-Health-Clinical-nurse-ii-Jobs-EI_IE121907.0,15_KO16,33.htm"
  },
  {
@@ -1008,7 +1008,7 @@
   "area": "East Bay",
   "drive": 25,
   "toll": "Bay Bridge",
-  "units": "GI lab / endoscopy (outpatient ASC, 300 Frank Ogawa Plaza). 11/25: a full-time 'Registered Nurse FT-RN Pre, Intra and Post procedure Care Endoscopy (Bilingual...)' appears only as a Teal (tealhq.com) search result whose page could not be read; the per diem post is only on Indeed (viewjob client_error); freehire's AMSURG pages list no California job; AmSurg's own careers site not reached",
+  "units": "GI lab / endoscopy (outpatient ASC, 300 Frank Ogawa Plaza; AmSurg). 11/30: Indeed's 'East Bay Endosurgery' company jobs tab says no open jobs (the per diem post ran under 'Oakland CA Endoscopy ASC LP'); AmSurg's UltiPro board not reachable",
   "careers": "https://www.simplyhired.com/job/yXlEyv6jaA0vZ9_91yR5BjhkJXj60YlD-451O5prHURAPRCKH9QLmA"
  },
  {
@@ -1074,7 +1074,7 @@
   "area": "East Bay",
   "drive": 45,
   "toll": "Bay Bridge",
-  "units": "Pre-op/PACU, OR (outpatient orthopedic ASC, 100 Park Place). 11/29: freehire's complete Surgery Partners Greenhouse mirror (25 pages) shows only a Surgical Technician - Orthopedic Focus in San Ramon; no RN posting",
+  "units": "Pre-op/PACU, OR (outpatient orthopedic ASC, 100 Park Place). 11/30: freehire's Surgery Partners mirror shows no San Ramon RN posting",
   "careers": "https://www.indeed.com/q-pacu-rn-l-san-francisco-bay-area,-ca-jobs.html"
  },
  {
@@ -1096,7 +1096,7 @@
   "area": "Peninsula",
   "drive": 25,
   "toll": "",
-  "units": "Outpatient OB/GYN clinic. 11/29: no San Mateo city in the fresh 11/29 California/US nursing list city facets or the Nursing & Care Delivery facet",
+  "units": "Outpatient OB/GYN clinic. 11/30: no San Mateo city in the fresh 11/30 US nursing list city facet",
   "careers": "https://www.kaiserpermanentejobs.org"
  },
  {
@@ -1107,7 +1107,7 @@
   "area": "East Bay",
   "drive": 45,
   "toll": "Bay Bridge",
-  "units": "GI lab / endoscopy, Perioperative Evaluation & Management (pre-op). 11/29: Concord location list (17 jobs, 11/23 copy) shows no Concord endoscopy or pre-op RN (only BHC psych per diem and UM nurse)",
+  "units": "GI lab / endoscopy, Perioperative Evaluation & Management (pre-op). 11/30: Concord location list (16 jobs, stamped 11/30) shows no endoscopy or pre-op RN (only BHC psych per diem RN)",
   "careers": "https://careers.johnmuirhealth.com"
  },
  {
@@ -1140,7 +1140,7 @@
   "area": "East Bay",
   "drive": 40,
   "toll": "Bay Bridge",
-  "units": "GI lab / endoscopy, pre-op/PACU. 11/29: USPI job page for FT Registered Nurse PreOp/PACU (97303) still shows Apply; facets (11/27) Castro Valley = 1",
+  "units": "GI lab / endoscopy, pre-op/PACU. 11/30: USPI job page for FT Registered Nurse PreOp/PACU (97303) shows Apply (8:29 AM copy); facets Castro Valley = 1",
   "careers": "https://careers.uspi.com/search-jobs"
  },
  {
@@ -1206,7 +1206,7 @@
   "area": "East Bay",
   "drive": 50,
   "toll": "Bay Bridge",
-  "units": "OR, endoscopy (outpatient surgery center). 11/29: USPI job page for Operating Room Nurse (97706) still shows Apply; USPI California list pages 1-2 (11/28, 11/29 copies) show only new Pleasanton tech posts (Sterile Processing Technician, Endoscopy Tech, Endoscopy Technician)",
+  "units": "OR, endoscopy (outpatient surgery center). 11/30: USPI Nursing list shows Operating Room Nurse (97706); Pleasanton nursing facet = 2 (that job and an Endoscopy Technician)",
   "careers": "https://careers.uspi.com/search-jobs"
  },
  {
@@ -1228,7 +1228,7 @@
   "area": "East Bay",
   "drive": 38,
   "toll": "Bay Bridge",
-  "units": "Ambulatory specialty clinic (OB/GYN). 11/26: per diem RN Ambulatory Clinic Specialty (JR0018065) dropped off the live Nursing category list (reported closed); Pleasant Hill location list is an 11/20 copy",
+  "units": "Ambulatory specialty clinic (OB/GYN). 11/30: Pleasant Hill location list (3 jobs, stamped 11/30) shows only PT/OT roles",
   "careers": "https://careers.johnmuirhealth.com"
  },
  {
@@ -1239,7 +1239,7 @@
   "area": "East Bay",
   "drive": 40,
   "toll": "Bay Bridge",
-  "units": "Pre-op, OR, PACU (outpatient surgery center). 11/29: freehire's Surgery Partners Greenhouse mirror (497 jobs, all 25 pages read) shows RN (PreOp, OR, PACU) Walnut Creek (Greenhouse 4487547009) open, plus Walnut Creek Receptionist, Surgical Tech and PCA (Dreamwork); other Surgery Partners Bay Area posts are a San Ramon orthopedic surgical tech and a San Francisco ophthalmology surgical tech; San Jose OR circulator is beyond range",
+  "units": "Pre-op, OR, PACU (outpatient surgery center). 11/30: freehire's Surgery Partners mirror shows RN (PreOp, OR, PACU) Walnut Creek (Greenhouse 4487547009) re-posted and open, plus a Walnut Creek surgical tech",
   "careers": "https://surgerypartners.com/careers"
  },
  {
