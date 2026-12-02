@@ -4619,5 +4619,63 @@
     "url": "https://www.alamedahealthsystem.org/careers/"
    }
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "ranAt": "2026-12-02T14:10:27+00:00",
+  "summary": "1 new openings, 0 of them strong or worth applying. 3 closed. Sutter's and Stanford's job sites refused the check again; most fertility clinic boards refused too.",
+  "addedCount": 1,
+  "closedCount": 3,
+  "added": [
+   {
+    "id": "HVSC-AZ-5602775682",
+    "title": "Registered Nurse (RN) - Circulator (Hayes Valley Surgery Center)",
+    "facilityName": "Hayes Valley Surgery Center",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "SHC-R2660231",
+    "title": "Clinical Nurse (RN) - Pre-Post Care 500P (0.9 FTE/Full-Time, 12-Hour Rotating Shifts, On-Call Required)",
+    "facilityName": "Stanford Hospital"
+   },
+   {
+    "id": "SHCTV-R2661424",
+    "title": "Registered Nurse - PACU Per-Diem",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "kp-1457856",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser San Rafael"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Stanford Health Care",
+    "covers": "16 Stanford jobs couldn't be checked, incl. 500P Pre-Post Care (strong, 14th day), Tri-Valley L&D nights and the seven Tri-Valley pre-op/PACU jobs (strong, last seen on a mirror Nov 6); they'll start aging off around Dec 6",
+    "why": "Stanford's job site refused the check and the freehire.me mirror's Stanford pages stopped updating",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "15 Sutter jobs couldn't be checked, incl. San Carlos GI and Oakland Oncology pre-op/PACU (strong)",
+    "why": "Sutter's job site refused the check and jobs.sutterhealth.org now shows every job as inactive",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "12 fertility jobs couldn't be checked, incl. Pacific Fertility Center SF (strong), CCRM's per diem IVF coordinator (strong), all three Spring Fertility jobs, Collab, Nova and three US Fertility jobs",
+    "why": "The clinics' own boards, In Women's Health, freehire.me and Greenhouse all refused the check",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "UCSF and Highland",
+    "covers": "Highland's cath lab per diem and six UCSF jobs (Bayfront OR, Walnut Creek PACU, Burlingame pre-op/PACU, OR 4710, NICU 11080, periop 11492) couldn't be confirmed",
+    "why": "UCSF's job pages and Alameda Health's portal refused the check",
+    "url": "https://careers.ucsf.edu"
+   }
+  ]
  }
 ]
