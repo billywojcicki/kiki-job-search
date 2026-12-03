@@ -4677,5 +4677,122 @@
     "url": "https://careers.ucsf.edu"
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "ranAt": "2026-12-03T14:16:11+00:00",
+  "summary": "8 new openings, 3 of them strong or worth applying. 4 closed. Pacific Fertility Center SF posted a full-time RN job; Mills-Peninsula posted LDRP and NICU jobs. Sutter's and Stanford's job sites refused the check again.",
+  "addedCount": 8,
+  "closedCount": 4,
+  "added": [
+   {
+    "id": "PFC-CZ-169936111",
+    "title": "RN - Registered Nurse - Women's Health",
+    "facilityName": "Pacific Fertility Center SF",
+    "fit": "strong"
+   },
+   {
+    "id": "sutter-FH-z6gm7hky",
+    "title": "Staff Nurse II, LDRP",
+    "facilityName": "Mills-Peninsula Medical Center",
+    "fit": "possible"
+   },
+   {
+    "id": "sutter-RNJ-300843961",
+    "title": "Ambulatory Services Nurse II, Admissions Per Diem",
+    "facilityName": "Sutter PAMF Mountain View (ambulatory surgery)",
+    "fit": "possible"
+   },
+   {
+    "id": "sutter-RNJ-300801949",
+    "title": "Ambulatory Services Nurse II, Operating Room",
+    "facilityName": "Sutter Outpatient Surgery SF (1635 Divisadero)",
+    "fit": "stretch"
+   },
+   {
+    "id": "sutter-RNJ-300801935",
+    "title": "Ambulatory Services Nurse II, Operating Room",
+    "facilityName": "Sutter Outpatient Surgery SF (1635 Divisadero)",
+    "fit": "stretch"
+   },
+   {
+    "id": "sutter-FH-kxcf5hcd",
+    "title": "Staff Nurse II, FBC-NICU",
+    "facilityName": "Mills-Peninsula Medical Center",
+    "fit": "stretch"
+   },
+   {
+    "id": "sutter-FH-yn3wf5u7",
+    "title": "Staff Nurse II, FBC-NICU",
+    "facilityName": "Mills-Peninsula Medical Center",
+    "fit": "stretch"
+   },
+   {
+    "id": "sutter-FH-h2tlvvqo",
+    "title": "Staff Nurse II, NICU",
+    "facilityName": "Mills-Peninsula Medical Center",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "LPCH-LP_00027282-2661510",
+    "title": "Clinical Nurse II, Labor and Delivery",
+    "facilityName": "Lucile Packard Children's Stanford"
+   },
+   {
+    "id": "kp-1448685",
+    "title": "Staff Nurse II - CVOR Circulator",
+    "facilityName": "Kaiser San Francisco (Geary)"
+   },
+   {
+    "id": "sutter-RNJ-300329351",
+    "title": "Ambulatory Services RN II, Preop/PACU Per Diem",
+    "facilityName": "Sutter PAMF Los Altos (outpatient pre-op/PACU)"
+   },
+   {
+    "id": "ucsf-ora11492",
+    "title": "Registered Nurse PD - Pediatric Perioperative Resource Team",
+    "facilityName": "UCSF Benioff Children's Oakland"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Sutter Health",
+    "covers": "21 Sutter jobs couldn't be checked, incl. San Carlos GI, Oakland Oncology pre-op/PACU, Eden nursery R-135664, CPMC Mom and Baby and full-time CPMC pre-registration (all strong). Alta Bates Family Care Center postpartum (strong) and San Carlos PACU admissions dropped off registerednurse.jobs and may have closed",
+    "why": "Sutter's job site refused the check",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Stanford Health Care",
+    "covers": "14 Stanford jobs couldn't be checked, incl. the seven Tri-Valley pre-op/PACU jobs (strong), unchanged on the freehire.me mirror since Oct 22; 500P Pre-Post Care (closed Dec 2) hasn't turned up anywhere",
+    "why": "Stanford's job site refused the check and the mirror's Stanford pages stopped updating",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "18 fertility jobs couldn't be checked, incl. CCRM's per diem IVF coordinator (strong), all three Spring jobs, all three Everleap jobs and all six US Fertility jobs",
+    "why": "The clinics' own boards, In Women's Health, freehire.me and Greenhouse refused the check",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "MarinHealth, Contra Costa",
+    "covers": "MarinHealth's two LDRP jobs, both NICU jobs and pre-op, and all three Contra Costa jobs couldn't be checked today",
+    "why": "MarinHealth's Workday and Dreamwork job pages and governmentjobs.com refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "UCSF, SF General, Highland",
+    "covers": "11 UCSF, SF General and Highland jobs couldn't be confirmed, incl. Highland's cath lab per diem and UCSF EMBRACE 3768 (its page now fails like removed UCSF jobs)",
+    "why": "UCSF's job pages, SF General's SmartRecruiters and Alameda Health's mirror refused the check",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Kaiser Oakland and South San Francisco",
+    "covers": "Oakland L&D and three South San Francisco OR jobs only had copies from Dec 2",
+    "why": "Kaiser refused cache-busted links and served stale lists",
+    "url": "https://www.kaiserpermanentejobs.org"
+   }
+  ]
  }
 ]
