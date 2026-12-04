@@ -4794,5 +4794,105 @@
     "url": "https://www.kaiserpermanentejobs.org"
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "ranAt": "2026-12-04T14:15:21+00:00",
+  "summary": "2 new openings, 2 of them strong or worth applying. 9 closed. CPMC re-posted a Pre-Registration nurse job. Sutter's and Stanford's job sites refused the check again.",
+  "addedCount": 2,
+  "closedCount": 9,
+  "added": [
+   {
+    "id": "sutter-RNJ-300915410",
+    "title": "Staff Nurse II, Pre-Registration & Learning Center",
+    "facilityName": "CPMC Van Ness",
+    "fit": "strong"
+   },
+   {
+    "id": "sutter-RNJ-300915402",
+    "title": "Ambulatory Services Nurse II, Admissions",
+    "facilityName": "Sutter PAMF Mountain View (ambulatory surgery)",
+    "fit": "possible"
+   }
+  ],
+  "closed": [
+   {
+    "id": "ECH-CZ-169911898",
+    "title": "Clinical Nurse II - FT - Days - Operating Room - 2A East @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "ECH-CZ-169929073",
+    "title": "Clinical Nurse II - 0.8 - Eves - Mother Baby Unit @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "MH-CZ-169837361",
+    "title": "Clinical RN II, NICU, Part Time (36 Hour Week), Days",
+    "facilityName": "MarinHealth Medical Center"
+   },
+   {
+    "id": "SHC-R2659675",
+    "title": "Clinical Nurse II (RN) - ObGyn Pelvic Health - (1.0FTE) Days",
+    "facilityName": "Stanford Redwood City Outpatient Center"
+   },
+   {
+    "id": "kp-1450822",
+    "title": "Staff Nurse - Main Operating Room",
+    "facilityName": "Kaiser South San Francisco"
+   },
+   {
+    "id": "kp-1456357",
+    "title": "Staff Nurse II - Main Operating Room",
+    "facilityName": "Kaiser South San Francisco"
+   },
+   {
+    "id": "kp-1459593",
+    "title": "Staff Nurse II (In-Vitro Fertilization, On-Call)",
+    "facilityName": "Kaiser San Francisco (Geary)"
+   },
+   {
+    "id": "ucsf-3768",
+    "title": "Perinatal RN Navigator (EMBRACE program)",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)"
+   },
+   {
+    "id": "ucsf-ora12119",
+    "title": "Registered Nurse-OBGYN-Fertility-Center for Reproductive Health (Float)",
+    "facilityName": "UCSF Center for Reproductive Health"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Stanford Health Care",
+    "covers": "15 Stanford jobs couldn't be checked, incl. the seven Tri-Valley pre-op/PACU jobs (strong) and Tri-Valley L&D nights, all frozen on the freehire.me mirror; they'll age off around Dec 6 unless a live copy turns up",
+    "why": "Stanford's job site refused the check and the mirror's Stanford pages stopped updating",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "15 Sutter jobs couldn't be checked, incl. Alta Bates Family Care Center postpartum (strong; off the registerednurse.jobs lists since Dec 2, likely closed) and Oakland Oncology pre-op/PACU (strong)",
+    "why": "Sutter's job site refused the check",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "MarinHealth, Sequoia, Chinese Hospital, San Mateo",
+    "covers": "Two of MarinHealth's three LDRP jobs, its NICU nights and pre-op jobs, Contra Costa L&D, both Sequoia jobs, Chinese Hospital and San Mateo couldn't be checked",
+    "why": "MarinHealth's Workday, CommonSpirit, Chinese Hospital's site and governmentjobs.com refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "UCSF and Highland",
+    "covers": "Highland's cath lab per diem and five UCSF/SF General jobs (Bayfront OR, OR 4710, Walnut Creek PACU, Burlingame pre-op/PACU, SF General citywide list) couldn't be confirmed",
+    "why": "UCSF's job pages, SF General's SmartRecruiters and Alameda Health's job pages refused the check",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility: Kaiser IVF, Collab, Nova",
+    "covers": "The remaining Kaiser SF IVF on-call job, Collab, Nova and Everleap's full-time RN couldn't be checked",
+    "why": "Kaiser's job pages and the clinics' own boards refused the check",
+    "url": "https://www.kaiserpermanentejobs.org"
+   }
+  ]
  }
 ]
