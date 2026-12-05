@@ -4894,5 +4894,69 @@
     "url": "https://www.kaiserpermanentejobs.org"
    }
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "ranAt": "2026-12-05T14:13:14+00:00",
+  "summary": "1 new openings, 0 of them strong or worth applying. 3 closed. The last Kaiser SF IVF on-call job and San Ramon Regional's NICU job closed. Sutter's and Stanford's job sites refused the check again.",
+  "addedCount": 1,
+  "closedCount": 3,
+  "added": [
+   {
+    "id": "ucsf-cz169945242",
+    "title": "Registered Nurse - PACU (BCH - Oakland)",
+    "facilityName": "UCSF Benioff Children's Oakland",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "TENET-2603028492",
+    "title": "Registered Nurse (RN) - NICU",
+    "facilityName": "San Ramon Regional Medical Center"
+   },
+   {
+    "id": "kp-1459612",
+    "title": "Staff Nurse II SH (In-Vitro Fertilization, On-Call)",
+    "facilityName": "Kaiser San Francisco (Geary)"
+   },
+   {
+    "id": "ucsf-3908",
+    "title": "Registered Nurse - PACU (BCH-Oakland)",
+    "facilityName": "UCSF Benioff Children's Oakland"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Sutter Health",
+    "covers": "36 Sutter jobs couldn't be checked, incl. Oakland Oncology pre-op/PACU, the new CPMC Pre-Registration job, CPMC Mom and Baby, San Carlos GI, Eden nursery R-139683 and Alta Bates Family Care Center postpartum (all strong)",
+    "why": "Sutter's job sites and the registerednurse.jobs mirror refused the check",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Stanford Health Care",
+    "covers": "15 Stanford jobs couldn't be checked, incl. the seven Tri-Valley pre-op/PACU jobs (strong) and Tri-Valley L&D nights; no live copy has turned up, so they'll age off on Dec 6",
+    "why": "Stanford's job site refused the check and the freehire.me mirror's Stanford pages stopped updating",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "MarinHealth",
+    "covers": "Two of MarinHealth's three LDRP jobs (strong), NICU nights and pre-op couldn't be checked for the second day",
+    "why": "MarinHealth's Workday refused the check and Credenza's MarinHealth list is a stale copy",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "UCSF and Highland",
+    "covers": "Highland's cath lab per diem and six UCSF jobs (Bayfront OR, Walnut Creek PACU, Burlingame pre-op/PACU, Mission Bay pediatric OR, NICU 11080 and 11089) couldn't be confirmed",
+    "why": "UCSF's job pages and Alameda Health's portal refused the check",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "CCRM's surgery center nurse, Spring Sunnyvale's surgery-center RN, Collab and Everleap's full-time RN couldn't be checked",
+    "why": "The clinics' own boards and Spring's Greenhouse board refused the check",
+    "url": "https://job-boards.greenhouse.io/springfertility"
+   }
+  ]
  }
 ]
