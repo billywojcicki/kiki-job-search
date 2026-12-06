@@ -4958,5 +4958,137 @@
     "url": "https://job-boards.greenhouse.io/springfertility"
    }
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "ranAt": "2026-12-06T14:17:23+00:00",
+  "summary": "0 new openings, 0 of them strong or worth applying. 18 closed. Alta Bates postpartum, San Carlos GI and several Sutter NICU and OR jobs dropped off Sutter's full mirror list. The seven Tri-Valley pre-op/PACU jobs aged off after two weeks unseen.",
+  "addedCount": 0,
+  "closedCount": 18,
+  "added": [],
+  "closed": [
+   {
+    "id": "SHC-R2331249",
+    "title": "Clinical Nurse (RN) - Cardiovascular Operating Room (0.9 FTE, 12-Hour Rotating Shifts, Call Required)",
+    "facilityName": "Stanford Hospital"
+   },
+   {
+    "id": "SHCTV-R2659828",
+    "title": "Registered Nurse (RN) PreOp/PACU",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "SHCTV-R2659829",
+    "title": "Registered Nurse (RN) PreOp/PACU Full Time",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "SHCTV-R2659831",
+    "title": "Registered Nurse (RN) Pre-Op/PACU Full Time",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "SHCTV-R2659853",
+    "title": "Registered Nurse (RN) Pre-Op/PACU Full Time Days",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "SHCTV-R2659854",
+    "title": "Registered Nurse (RN) PreOp/PACU Full Time Days",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "SHCTV-R2659859",
+    "title": "Registered Nurse (RN) PreOp/PACU Part Time Days",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "SHCTV-R2660778",
+    "title": "Special Procedure Nurse",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "sutter-CRZ-169894567",
+    "title": "Ambulatory Services Nurse II, Operating Room",
+    "facilityName": "Sutter PAMF Mountain View (ambulatory surgery)"
+   },
+   {
+    "id": "sutter-R-142483",
+    "title": "Staff Nurse II, NICU",
+    "facilityName": "Alta Bates (Berkeley campus)"
+   },
+   {
+    "id": "sutter-R-142487",
+    "title": "Staff Nurse II, NICU",
+    "facilityName": "Alta Bates (Berkeley campus)"
+   },
+   {
+    "id": "sutter-R-144749",
+    "title": "Registered Nurse II, Gastroenterology",
+    "facilityName": "Sutter PAMF San Carlos (Gastroenterology)"
+   },
+   {
+    "id": "sutter-R-146322",
+    "title": "Staff Nurse II, NICU",
+    "facilityName": "Alta Bates (Berkeley campus)"
+   },
+   {
+    "id": "sutter-R-146737",
+    "title": "Ambulatory Services Nurse II, Operating Room",
+    "facilityName": "Sutter PAMF Los Altos (outpatient pre-op/PACU)"
+   },
+   {
+    "id": "sutter-RNJ-300385887",
+    "title": "Ambulatory Services Nurse II, PACU Admissions Per Diem",
+    "facilityName": "Sutter PAMF San Carlos (Gastroenterology)"
+   },
+   {
+    "id": "sutter-RNJ-300723090",
+    "title": "Staff Nurse II, Family Care Center Postpartum",
+    "facilityName": "Alta Bates (Berkeley campus)"
+   },
+   {
+    "id": "sutter-RNJ-781535807",
+    "title": "Staff Nurse II, NICU",
+    "facilityName": "Alta Bates (Berkeley campus)"
+   },
+   {
+    "id": "sutter-RNJ-803221825",
+    "title": "Staff Nurse II, NICU",
+    "facilityName": "CPMC Van Ness"
+   }
+  ],
+  "issues": [
+   {
+    "name": "UCSF and Highland",
+    "covers": "20 UCSF, SF General and Highland jobs couldn't be confirmed today, incl. UCSF Ambulatory OB (strong) and both Highland K6 OB clinic jobs; recent 'open' calls on these may have rested on saved October/November copies",
+    "why": "UCSF's job pages, freehire.me, Indeed and careers.sf.gov served only old saved copies, and Alameda Health's portal refused the check",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "24 Sutter jobs couldn't be checked, incl. Oakland Oncology pre-op/PACU and CPMC Mom and Baby (strong)",
+    "why": "Sutter's job site refused the check; registerednurse.jobs served its full Sutter list but then errored",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Stanford Health Care",
+    "covers": "18 Stanford jobs couldn't be checked, incl. Tri-Valley L&D days and NICU; only old mirror snapshots load",
+    "why": "Stanford's job site refused the check and the freehire.me mirror only has old snapshots",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "10 fertility jobs couldn't be checked, incl. all three Everleap jobs, Collab, Nova, Spring Sunnyvale's surgery-center RN and four US Fertility jobs",
+    "why": "Greenhouse, freehire.me, ADP and the clinics' own boards refused the check",
+    "url": "https://job-boards.greenhouse.io/springfertility"
+   },
+   {
+    "name": "Contra Costa and San Mateo",
+    "covers": "All three Contra Costa county jobs (incl. L&D/nursery/postpartum) and San Mateo perioperative relief couldn't be checked",
+    "why": "governmentjobs.com is robots-blocked",
+    "url": "https://www.governmentjobs.com/careers/contracosta"
+   }
+  ]
  }
 ]
