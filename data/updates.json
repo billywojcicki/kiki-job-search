@@ -5090,5 +5090,73 @@
     "url": "https://www.governmentjobs.com/careers/contracosta"
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "ranAt": "2026-12-07T14:23:53+00:00",
+  "summary": "0 new openings, 0 of them strong or worth applying. 4 closed. Eden nursery R-135664 and the 36-hour CPMC Pre-Registration job dropped off Sutter's full mirror list. Stanford, most UCSF pages and several fertility boards served only old copies.",
+  "addedCount": 0,
+  "closedCount": 4,
+  "added": [],
+  "closed": [
+   {
+    "id": "sutter-R-135664",
+    "title": "Staff Nurse II, Nursery",
+    "facilityName": "Sutter Eden Medical Center"
+   },
+   {
+    "id": "sutter-R-137822",
+    "title": "Staff Nurse II, Pre-Registration & Learning Center",
+    "facilityName": "CPMC Van Ness"
+   },
+   {
+    "id": "sutter-R-138190",
+    "title": "Staff Nurse II, OR Circulator",
+    "facilityName": "Novato Community Hospital"
+   },
+   {
+    "id": "sutter-RNJ-300385915",
+    "title": "Staff Nurse II, Operating Room",
+    "facilityName": "Mills-Peninsula Medical Center"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Sutter Health",
+    "covers": "19 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby, Oakland Oncology pre-op/PACU and Alta Bates Family Care Center postpartum (all strong); they aren't on the registerednurse.jobs mirror, which was the only live Sutter source today",
+    "why": "Sutter's job site refused the check, and freehire.me, Glassdoor and Indeed served only old copies",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Stanford Health Care",
+    "covers": "All 11 Stanford jobs couldn't be checked, incl. Tri-Valley L&D full time and 300P Pre/Post (strong) and Tri-Valley NICU days; Tri-Valley PreOp/PACU R2659856 ages off tomorrow",
+    "why": "Stanford's job site refused the check and every mirror served only old copies",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "UCSF, SF General and Highland",
+    "covers": "17 jobs couldn't be confirmed, incl. both Highland K6 OB clinic jobs, Highland's cath lab per diem and both SF General RN lists",
+    "why": "Alameda Health's site, SF General's SmartRecruiters and most UCSF job pages refused the check or served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "10 fertility jobs couldn't be checked, incl. Collab's RN (strong), all three Everleap jobs, CCRM's surgery center nurse, Nova and Spring Sunnyvale's surgery-center RN",
+    "why": "Greenhouse, ADP, In Women's Health and the clinics' own boards refused the check",
+    "url": "https://job-boards.greenhouse.io/springfertility"
+   },
+   {
+    "name": "MarinHealth",
+    "covers": "Two LDRP jobs and pre-op (strong) and NICU nights show only on Credenza, so they're unverified",
+    "why": "MarinHealth's own job site refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "Contra Costa and San Mateo",
+    "covers": "All three Contra Costa county jobs (incl. L&D/nursery/postpartum) and San Mateo perioperative relief couldn't be checked",
+    "why": "governmentjobs.com is robots-blocked",
+    "url": "https://www.governmentjobs.com/careers/contracosta"
+   }
+  ]
  }
 ]
