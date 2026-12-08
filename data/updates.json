@@ -5158,5 +5158,102 @@
     "url": "https://www.governmentjobs.com/careers/contracosta"
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "ranAt": "2026-12-08T14:10:38+00:00",
+  "summary": "2 new openings, 1 of them strong or worth applying. 6 closed. Oakland Oncology pre-op/PACU and Tri-Valley PreOp/PACU aged off after two weeks unseen. Stanford served only old copies for the second day; an unreadable Paycom pre-op/PACU per diem posting may be MedBridge's.",
+  "addedCount": 2,
+  "closedCount": 6,
+  "added": [
+   {
+    "id": "ucsf-FH-pk7rulyl",
+    "title": "Registered Nurse - OBGYN/Fertility",
+    "facilityName": "UCSF Center for Reproductive Health",
+    "fit": "possible"
+   },
+   {
+    "id": "ucsf-FH-cd4cg5uy",
+    "title": "Registered Nurse - Intensive Care Nursery (BCH-Mission Bay)",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "SHCTV-R2659856",
+    "title": "Registered Nurse (RN) PreOp/PACU Full Time Days",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "sutter-R-136806",
+    "title": "Pre-Op / PACU RN - Oakland Oncology Surgery Center",
+    "facilityName": "Oakland Oncology Surgery Center"
+   },
+   {
+    "id": "sutter-R-140975",
+    "title": "Staff Nurse II, PACU",
+    "facilityName": "Mills-Peninsula Medical Center"
+   },
+   {
+    "id": "sutter-R-141714",
+    "title": "Staff Nurse II, Gastrointestinal",
+    "facilityName": "CPMC Van Ness"
+   },
+   {
+    "id": "sutter-R-142219",
+    "title": "Operating Room RN - Oakland Oncology Surgery Center",
+    "facilityName": "Oakland Oncology Surgery Center"
+   },
+   {
+    "id": "ucsf-cz169788238",
+    "title": "Registered Nurse- Preop/PACU",
+    "facilityName": "UCSF Peninsula Outpatient Surgery"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Sutter Health",
+    "covers": "21 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby and Alta Bates Family Care Center postpartum (strong); Oakland Oncology pre-op/PACU (strong) aged off today after two weeks unseen",
+    "why": "Sutter's job site refused the check, and the registerednurse.jobs mirror and other boards served only old copies",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Stanford Health Care",
+    "covers": "All 11 Stanford jobs couldn't be checked for the second day, incl. Tri-Valley L&D full time and 300P Pre/Post (strong); Tri-Valley PreOp/PACU aged off today",
+    "why": "Stanford's and Packard's job sites refused the check and every mirror served only old copies",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "UCSF, SF General and Highland",
+    "covers": "18 jobs couldn't be confirmed, incl. both Highland K6 OB clinic jobs, Highland's cath lab per diem, UCSF Birth Center nights and SF General's per diem list",
+    "why": "Most UCSF job pages, Highland's job pages and SF General's per diem page refused the check or served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "8 fertility jobs couldn't be checked, incl. Collab's RN (strong), all three Everleap jobs, Nova and three US Fertility jobs",
+    "why": "US Fertility's UltiPro board, In Women's Health searches and the clinics' own boards refused the check",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "MarinHealth",
+    "covers": "Two LDRP jobs (strong) and NICU nights show only on Credenza, and pre-op (strong) couldn't be checked",
+    "why": "MarinHealth's own job site refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "Surgery centers",
+    "covers": "Fremont Surgery Center's three jobs and Surgery Partners Walnut Creek's pre-op/OR/PACU job couldn't be checked",
+    "why": "Fremont Surgery Center's page wouldn't load and only old copies of the Surgery Partners job turned up",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "Contra Costa and San Mateo",
+    "covers": "All three Contra Costa county jobs (incl. L&D/nursery/postpartum) and San Mateo perioperative relief couldn't be checked",
+    "why": "governmentjobs.com is robots-blocked",
+    "url": "https://www.governmentjobs.com/careers/contracosta"
+   }
+  ]
  }
 ]
