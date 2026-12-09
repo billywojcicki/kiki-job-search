@@ -5255,5 +5255,104 @@
     "url": "https://www.governmentjobs.com/careers/contracosta"
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "ranAt": "2026-12-09T14:09:33+00:00",
+  "summary": "5 new openings, 2 of them strong or worth applying. 4 closed. RSC San Mateo re-posted its IVF RN Case Manager; PAMF Palo Alto posted a new full-time pre-op/PACU job. Stanford served only old copies for the third day, and UCSF Ambulatory OB's page failed the way removed UCSF jobs do.",
+  "addedCount": 5,
+  "closedCount": 4,
+  "added": [
+   {
+    "id": "USF-GD1010294403366",
+    "title": "IVF RN Case Manager",
+    "facilityName": "Reproductive Science Center San Mateo",
+    "fit": "strong"
+   },
+   {
+    "id": "sutter-FH-6edad3yj",
+    "title": "Ambulatory Services RN II, PreOp PACU",
+    "facilityName": "Sutter PAMF Palo Alto (ambulatory surgery)",
+    "fit": "possible"
+   },
+   {
+    "id": "ucsf-cz169950099",
+    "title": "Registered Nurse - Orthopaedic and ASC",
+    "facilityName": "UCSF Bayfront Outpatient Surgery",
+    "fit": "stretch"
+   },
+   {
+    "id": "ucsf-cz169950102",
+    "title": "Registered Nurse - Neonatal/Pediatric Critical Care Transport Team",
+    "facilityName": "UCSF Benioff Children's Oakland",
+    "fit": "stretch"
+   },
+   {
+    "id": "ucsf-cz169950101",
+    "title": "Registered Nurse PD - Neonatal/Pediatric Critical Care Transport Team",
+    "facilityName": "UCSF Benioff Children's Oakland",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "AHS-CBHN9df17864",
+    "title": "Clinical Nurse II - Pre/Post Cath Lab (Per Diem, Nights)",
+    "facilityName": "Highland Hospital"
+   },
+   {
+    "id": "sutter-RNJ-300801935",
+    "title": "Ambulatory Services Nurse II, Operating Room",
+    "facilityName": "Sutter Outpatient Surgery SF (1635 Divisadero)"
+   },
+   {
+    "id": "sutter-RNJ-300801949",
+    "title": "Ambulatory Services Nurse II, Operating Room",
+    "facilityName": "Sutter Outpatient Surgery SF (1635 Divisadero)"
+   },
+   {
+    "id": "sutter-RNJ-787083214",
+    "title": "Ambulatory Services Nurse II, Operating Room",
+    "facilityName": "Sutter Fremont ambulatory surgery"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Stanford Health Care",
+    "covers": "All 10 Stanford jobs couldn't be checked for the third day, incl. Tri-Valley L&D full time and 300P Pre/Post (strong); they'll start aging off around Dec 15",
+    "why": "Stanford's and Packard's job sites refused the check and every mirror served only copies from Dec 1 or earlier",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "24 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby and Alta Bates Family Care Center postpartum (strong), CPMC ASU/PACU and three PAMF pre-op/PACU jobs",
+    "why": "Sutter's job site refused the check and registerednurse.jobs refused after about half its Sutter list",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "UCSF and Highland",
+    "covers": "15 jobs couldn't be confirmed, incl. UCSF Ambulatory OB (strong; its page failed like removed UCSF jobs do, so it may have closed) and both Highland K6 OB clinic jobs",
+    "why": "UCSF's job pages and feeds and Highland's job pages refused the check or served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "8 fertility jobs couldn't be checked, incl. Collab's RN (strong), all three Everleap jobs, Nova and three US Fertility jobs",
+    "why": "US Fertility's UltiPro board and Collab's and Ivy's careers pages refused the check; other boards errored or served old copies",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "MarinHealth",
+    "covers": "Two LDRP jobs and pre-op (strong) and NICU nights couldn't be confirmed; Credenza still lists them but also lists closed MarinHealth jobs",
+    "why": "MarinHealth's own job site refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "Sequoia, San Mateo and Surgery Partners",
+    "covers": "Both Sequoia jobs, San Mateo perioperative relief and Surgery Partners Walnut Creek's pre-op/OR/PACU job couldn't be checked",
+    "why": "CommonSpirit's careers site, governmentjobs.com and Greenhouse refused the check",
+    "url": "https://www.commonspirit.careers"
+   }
+  ]
  }
 ]
