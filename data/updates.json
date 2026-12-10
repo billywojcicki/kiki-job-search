@@ -5354,5 +5354,157 @@
     "url": "https://www.commonspirit.careers"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "ranAt": "2026-12-10T14:13:37+00:00",
+  "summary": "13 new openings, 7 of them strong or worth applying. 5 closed. El Camino posted three L&D evening jobs, an ICN job and two OR jobs on Dec 9. Two surgery-center pre-op/PACU jobs (Peninsula Surgery Center, Surgery Partners SF per diem) turned up on Indeed. UCSF Ambulatory OB's page failed for the fourth day, so it's marked closed.",
+  "addedCount": 13,
+  "closedCount": 5,
+  "added": [
+   {
+    "id": "SURGPART-GD1010315877722",
+    "title": "Per Diem Preop/Pacu Nurse - Surgery Partners, San Francisco",
+    "facilityName": "Surgery Partners San Francisco (surgery center, site not named)",
+    "fit": "possible"
+   },
+   {
+    "id": "MH-CZ-169955556",
+    "title": "Clinical RN II, Neonatal Intensive Care, Part-Time, (36 Hour Week), Nights",
+    "facilityName": "MarinHealth Medical Center",
+    "fit": "possible"
+   },
+   {
+    "id": "PENSC-IN-89afd0090b07b061",
+    "title": "Registered Nurse - Preop/Post Anesthesia (PACU) (Peninsula Surgery Center)",
+    "facilityName": "Peninsula Surgery Center",
+    "fit": "possible"
+   },
+   {
+    "id": "ECH-CZ-169955465",
+    "title": "Clinical Nurse II - 0.8 - Days - Nursery - Intensive Care @ MV",
+    "facilityName": "El Camino Hospital",
+    "fit": "possible"
+   },
+   {
+    "id": "ECH-CZ-169955497",
+    "title": "Clinical Nurse II - 0.8 - Eves - Labor & Delivery @ MV",
+    "facilityName": "El Camino Hospital",
+    "fit": "possible"
+   },
+   {
+    "id": "ECH-CZ-169955499",
+    "title": "Clinical Nurse II - 0.8 - Eves - Labor & Delivery @ MV",
+    "facilityName": "El Camino Hospital",
+    "fit": "possible"
+   },
+   {
+    "id": "ECH-CZ-169955498",
+    "title": "Clinical Nurse II - PD - Eves - Labor & Delivery @ MV",
+    "facilityName": "El Camino Hospital",
+    "fit": "possible"
+   },
+   {
+    "id": "ucsf-FH-4std7v6l",
+    "title": "Registered Nurse- PACU",
+    "facilityName": "UCSF Parnassus",
+    "fit": "stretch"
+   },
+   {
+    "id": "sutter-RNJ-301208241",
+    "title": "Staff Nurse II, Operating Room",
+    "facilityName": "Sutter Eden Medical Center",
+    "fit": "stretch"
+   },
+   {
+    "id": "kp-1464354",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser Fremont",
+    "fit": "stretch"
+   },
+   {
+    "id": "kp-1464331",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser Fremont",
+    "fit": "stretch"
+   },
+   {
+    "id": "ECH-CZ-169955456",
+    "title": "Clinical Nurse - FT- Days - Operating Room - 2A East @ MV",
+    "facilityName": "El Camino Hospital",
+    "fit": "stretch"
+   },
+   {
+    "id": "ECH-CZ-169955464",
+    "title": "Clinical Nurse II - PD - Days - Operating Room - 2A East @ MV",
+    "facilityName": "El Camino Hospital",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "EVERLEAP-FHswpi6rdp",
+    "title": "Per Diem Surgical Center Nurse (RN)",
+    "facilityName": "Everleap Fertility SF (formerly RMA)"
+   },
+   {
+    "id": "EVERLEAP-GD1010286234661",
+    "title": "Temporary Surgical Center Nurse (RN)",
+    "facilityName": "Everleap Fertility SF (formerly RMA)"
+   },
+   {
+    "id": "sutter-RNJ-300915402",
+    "title": "Ambulatory Services Nurse II, Admissions",
+    "facilityName": "Sutter PAMF Mountain View (ambulatory surgery)"
+   },
+   {
+    "id": "ucsf-4587",
+    "title": "Registered Nurse - Ambulatory OB",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)"
+   },
+   {
+    "id": "ucsf-4690",
+    "title": "Registered Nurse - Bayfront Operating Room (FT, day)",
+    "facilityName": "UCSF Bayfront Outpatient Surgery"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Stanford Health Care",
+    "covers": "9 Stanford jobs couldn't be checked for the fourth day, incl. Tri-Valley L&D full time and 300P Pre/Post (strong); they'll start aging off around Dec 15",
+    "why": "Stanford's job sites refused the check and every mirror served only copies from Dec 1 or earlier; only the CVOR job page loaded live",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "18 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby and Alta Bates Family Care Center postpartum (strong), CPMC ASU/PACU and the PAMF pre-op/PACU jobs",
+    "why": "Sutter's job site refused the check and registerednurse.jobs refused after 10 pages",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "UCSF, SF General and Highland",
+    "covers": "20 jobs couldn't be confirmed, incl. both Highland K6 OB clinic jobs, UCSF Birth Center nights and both SF General RN lists",
+    "why": "UCSF's job pages, SF General's SmartRecruiters and Alameda Health's portal refused the check or served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "8 fertility jobs couldn't be checked, incl. Collab's RN (strong; ages off Dec 14), Everleap's full-time RN, Nova and US Fertility's San Ramon IVF RN Case Manager",
+    "why": "Spring's Greenhouse board, ZipRecruiter and the clinics' own boards refused the check; Collab's careers page lists no openings",
+    "url": "https://job-boards.greenhouse.io/springfertility"
+   },
+   {
+    "name": "MarinHealth and Sequoia",
+    "covers": "MarinHealth's two LDRP jobs and pre-op (strong) and older NICU nights job, plus both Sequoia jobs, couldn't be confirmed",
+    "why": "MarinHealth's Workday and CommonSpirit's careers site refused the check; Credenza is the only MarinHealth source",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "Surgery centers",
+    "covers": "Fremont Surgery Center's three jobs and Surgery Partners Walnut Creek's pre-op/OR/PACU job couldn't be checked",
+    "why": "Fremont Surgery Center's page and Greenhouse refused the check",
+    "url": "https://www.uspi.com/careers"
+   }
+  ]
  }
 ]
