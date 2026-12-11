@@ -5506,5 +5506,83 @@
     "url": "https://www.uspi.com/careers"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "ranAt": "2026-12-11T14:13:10+00:00",
+  "summary": "3 new openings, 2 of them strong or worth applying. 1 closed. A per diem PACU job at Mission Surgery Center (Fremont) and a UCSF Mount Zion OB/GYN clinic job are new. Kaiser's site was under maintenance, so Kaiser jobs were checked through a mirror. Stanford served only old copies for the fifth day.",
+  "addedCount": 3,
+  "closedCount": 1,
+  "added": [
+   {
+    "id": "MISSIONSC-IN-9adf6285329bd5e0",
+    "title": "Per Diem PACU Registered Nurse - Spine Surgery / Neurocritical Care (Mission Surgery Center)",
+    "facilityName": "Mission Surgery Center",
+    "fit": "strong"
+   },
+   {
+    "id": "ucsf-cz169958117",
+    "title": "Registered Nurse - Womens Health - OB/GYN, MIGS and UROGYN",
+    "facilityName": "UCSF Mount Zion",
+    "fit": "possible"
+   },
+   {
+    "id": "USPI-98907",
+    "title": "Operating Room Nurse - Hacienda Surgery Center (Job 98907)",
+    "facilityName": "Hacienda Surgery Center",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "EVERLEAP-ZR8aabf7a137a5a562",
+    "title": "Registered Nurse",
+    "facilityName": "Everleap Fertility SF (formerly RMA)"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Stanford Health Care",
+    "covers": "9 Stanford jobs couldn't be checked for the fifth day, incl. Tri-Valley L&D full time and 300P Pre/Post (strong); they'll start aging off Dec 15",
+    "why": "Stanford's and Packard's job sites refused the check and every mirror served only old copies; only the CVOR job page loaded live",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "22 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby and Alta Bates Family Care Center postpartum (strong); CPMC ASU/PACU and Fremont periop age off Dec 14",
+    "why": "Sutter's job site, Credenza and freehire refused the check and registerednurse.jobs refused after 7 pages",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "UCSF and Highland",
+    "covers": "15 jobs couldn't be confirmed, incl. both Highland K6 OB clinic jobs and the UCSF NICU, OR and PACU jobs",
+    "why": "UCSF's job pages, Credenza's city lists and Highland's job pages served only old copies or refused the check",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "8 fertility jobs couldn't be checked, incl. Collab's RN (strong; ages off Dec 14), Nova, US Fertility's two IVF RN Case Managers and CCRM's surgery center nurse",
+    "why": "Spring's Greenhouse board, Ivy's and other clinics' careers pages, Indeed and Glassdoor refused the check",
+    "url": "https://job-boards.greenhouse.io/springfertility"
+   },
+   {
+    "name": "MarinHealth",
+    "covers": "MarinHealth's LDRP and pre-op jobs (strong) and older NICU nights job couldn't be confirmed; only the new Dec 9 NICU nights job is confirmed",
+    "why": "MarinHealth's Workday refused the check; Credenza is the only source and still lists some closed jobs",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "Kaiser Permanente",
+    "covers": "Kaiser's own site served an old 2025 list; all 13 tracked jobs were confirmed through a mirror instead",
+    "why": "kaiserpermanentejobs.org was under maintenance",
+    "url": "https://www.kaiserpermanentejobs.org"
+   },
+   {
+    "name": "Sequoia, Chinese Hospital, Contra Costa, San Mateo",
+    "covers": "Sequoia L&D, Chinese Hospital GI, the three Contra Costa county jobs and San Mateo perioperative relief couldn't be checked",
+    "why": "commonspirit.careers, Chinese Hospital's site and the county job sites refused the check",
+    "url": "https://www.commonspirit.careers"
+   }
+  ]
  }
 ]

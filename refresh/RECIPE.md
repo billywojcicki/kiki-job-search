@@ -91,6 +91,7 @@ B) KAISER
 - Note: Kaiser labels 36 h/wk (0.9) as part-time; record fte.
 - Add a cache-buster (?v=<today digits>) to every Kaiser list, job and reqid URL; without it, copies from earlier days come back. If a cache-busted URL is refused or still stale, adding a second throwaway parameter after it (e.g. &p=1 or &r=2) has gotten today's copy through.
 - The statewide California nursing list (all pages) catches jobs the city lists miss, e.g. Pleasanton medical offices; scan it too. Exclude lactation-only roles that require IBCLC.
+- When Kaiser's site is down or serves an old list (it was under maintenance on Dec 11, 2026), nursingjobs.lww.com mirrors Kaiser's job feed: each listing's Ref is the Kaiser job URL id, and every active listing shows a close date 60 days after the mirror's last refresh, so a listing whose close date is today + 60 is current.
 
 C) UCSF + SF GENERAL + ALAMEDA HEALTH
 - UCSF RSS feeds list only open jobs, posted date included, max 20 items oldest first, paging ignored, so use narrow terms: https://ucsf.avature.net/careers/SearchJobs/feed/?search=<term> for Birth+Center, Postpartum, Antepartum, Mother+Baby, Nursery, Intensive+Care+Nursery, Registered+Nurse+NICU, Registered+Nurse+PACU, Preop, Pre-Op, Perianesthesia, Perioperative, Registered+Nurse+PD, Stanyan+PACU, Hyde+PACU, Stanyan+Registered+Nurse, Hyde+Surgery. A job has closed when its id drops out of every feed (detail pages often stay up, so they don't prove it's open).
