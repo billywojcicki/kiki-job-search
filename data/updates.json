@@ -5584,5 +5584,130 @@
     "url": "https://www.commonspirit.careers"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "ranAt": "2026-12-12T14:13:32+00:00",
+  "summary": "6 new openings, 2 of them strong or worth applying. 8 closed. El Camino's five Mother Baby jobs and L&D days dropped off its live list. Surgery Partners posted three new Walnut Creek jobs on Dec 11. MarinHealth pre-op and LDRP days were confirmed live on Indeed.",
+  "addedCount": 6,
+  "closedCount": 8,
+  "added": [
+   {
+    "id": "SURGPART-4539942009",
+    "title": "RN (PreOp, OR, PACU) FT - Shadelands (Surgery Partners, Walnut Creek)",
+    "facilityName": "Surgery Partners Walnut Creek (surgery center)",
+    "fit": "possible"
+   },
+   {
+    "id": "SURGPART-4547682009",
+    "title": "RN Pre-Op & Recovery FT - Sequoia (Surgery Partners, Walnut Creek)",
+    "facilityName": "Surgery Partners Walnut Creek (surgery center)",
+    "fit": "possible"
+   },
+   {
+    "id": "ucsf-IN-645d9b073a3668f9",
+    "title": "Registered Nurse - OR",
+    "facilityName": "UCSF Parnassus",
+    "fit": "stretch"
+   },
+   {
+    "id": "ucsf-cz169960852",
+    "title": "Registered Nurse- Operating Room Bayfront (FT, days)",
+    "facilityName": "UCSF Bayfront Outpatient Surgery",
+    "fit": "stretch"
+   },
+   {
+    "id": "sutter-RNJ-301293508",
+    "title": "Advance Life Support Nurse/Neonatal Transport Specialist",
+    "facilityName": "Alta Bates (Berkeley campus)",
+    "fit": "stretch"
+   },
+   {
+    "id": "SURGPART-4538921009",
+    "title": "PRN RN OR (Surgery Partners, Walnut Creek)",
+    "facilityName": "Surgery Partners Walnut Creek (surgery center)",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "ECH-CZ-169929069",
+    "title": "Clinical Nurse II - 0.8 - Nights - Mother Baby Unit @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "ECH-CZ-169929070",
+    "title": "Clinical Nurse II - 0.8 - Eves - Mother Baby Unit @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "ECH-CZ-169929071",
+    "title": "Clinical Nurse II - 0.8 - Days - Mother Baby Unit @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "ECH-CZ-169929072",
+    "title": "Clinical Nurse II - 0.8 - Nights - Mother Baby Unit @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "ECH-CZ-169929074",
+    "title": "Clinical Nurse II - 0.8 - Days - Mother Baby Unit @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "ECH-R00017889",
+    "title": "Clinical Nurse II - 0.8 - Days - Labor & Delivery @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "kp-1457718",
+    "title": "Staff Nurse II - General Surgery Outpatient",
+    "facilityName": "Kaiser Redwood City"
+   },
+   {
+    "id": "sutter-RNJ-300843961",
+    "title": "Ambulatory Services Nurse II, Admissions Per Diem",
+    "facilityName": "Sutter PAMF Mountain View (ambulatory surgery)"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Stanford Health Care",
+    "covers": "9 Stanford jobs couldn't be checked for the sixth day, incl. Tri-Valley L&D full time and 300P Pre/Post (strong); 500P Pre-Post ages off Dec 15 and the rest soon after",
+    "why": "Stanford's and Packard's job sites refused the check and every mirror served only old copies; only the CVOR job page loaded live",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "14 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby and Alta Bates Family Care Center postpartum (strong); CPMC ASU/PACU and Fremont periop age off Dec 14",
+    "why": "Sutter's job site refused the check, and the registerednurse.jobs mirror has never carried these jobs",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "UCSF and Highland",
+    "covers": "17 jobs couldn't be confirmed, incl. UCSF Birth Center nights, both Highland K6 OB clinic jobs and the UCSF PACU job",
+    "why": "Credenza's UCSF list served an October copy, and UCSF's and Highland's job pages refused the check or served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "6 fertility jobs couldn't be checked, incl. Collab's RN (strong; ages off Dec 14), Nova (strong) and US Fertility's San Ramon IVF RN Case Manager (strong)",
+    "why": "Indeed's job pages and the clinics' own boards refused the check",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "MarinHealth and Sequoia",
+    "covers": "MarinHealth's two LDRP night jobs (strong) rest on Credenza only; its older NICU nights job and Sequoia L&D couldn't be checked",
+    "why": "MarinHealth's Workday and CommonSpirit's careers site refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "Surgery centers",
+    "covers": "Peninsula Surgery Center's PACU job, the Hayes Valley circulator and Hacienda's older OR job couldn't be checked",
+    "why": "Indeed served only old copies and refused its job pages; Adzuna refused the check",
+    "url": "https://www.uspi.com/careers"
+   }
+  ]
  }
 ]
