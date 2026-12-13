@@ -1,14 +1,5 @@
 [
  {
-  "date": "2026-10-13",
-  "ranAt": "2026-10-14T06:40:02+00:00",
-  "summary": "First full sweep: 68 openings at 29 hospitals and surgery centers, 29 of them strong or worth applying. No full-time mother-baby roles were open anywhere in range today.",
-  "addedCount": 68,
-  "closedCount": 0,
-  "added": [],
-  "closed": []
- },
- {
   "date": "2026-10-15",
   "ranAt": "2026-10-15T20:16:27+00:00",
   "summary": "43 new openings, 22 of them strong or worth applying. 4 closed. First sweep to include GI lab and pre-op-only roles. The independent surgery and endoscopy center search was cut short, so a few small centers may be missing. Fertility clinics added later in the day: 13 openings across 30 newly tracked clinics. Many fertility roles require ACLS at hire.",
@@ -5707,6 +5698,104 @@
     "covers": "Peninsula Surgery Center's PACU job, the Hayes Valley circulator and Hacienda's older OR job couldn't be checked",
     "why": "Indeed served only old copies and refused its job pages; Adzuna refused the check",
     "url": "https://www.uspi.com/careers"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "ranAt": "2026-12-13T14:11:25+00:00",
+  "summary": "5 new openings, 3 of them strong or worth applying. 5 closed. US Fertility posted an IVF RN Case Manager in Menlo Park and closed San Mateo's. CPMC posted a per diem ASU/PACU job on Dec 12. Stanford had no live copies for the seventh day.",
+  "addedCount": 5,
+  "closedCount": 5,
+  "added": [
+   {
+    "id": "sutter-RNJ-301371349",
+    "title": "Registered Nurse II, ASU PACU",
+    "facilityName": "CPMC Davies",
+    "fit": "strong"
+   },
+   {
+    "id": "USF-fc3d0adb",
+    "title": "IVF RN Case Manager",
+    "facilityName": "Reproductive Science Center Menlo Park",
+    "fit": "strong"
+   },
+   {
+    "id": "CCRM-668315",
+    "title": "Surgery Center Staff Nurse",
+    "facilityName": "CCRM Fertility Menlo Park",
+    "fit": "possible"
+   },
+   {
+    "id": "PHPS-GD1010206353554",
+    "title": "Experienced Operating Room Nurse for Surgery Center (Pacific Heights Plastic Surgery)",
+    "facilityName": "Pacific Heights Plastic Surgery (SF Rejuvenation Center)",
+    "fit": "stretch"
+   },
+   {
+    "id": "PVSC-GD1010339994736",
+    "title": "Operating Room Registered Nurse - Outpatient Surgery Center (Pacific Vision Surgery Center)",
+    "facilityName": "Pacific Vision Surgery Center",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "SURGPART-4487547009",
+    "title": "RN (PreOp, OR, PACU) - Surgery Partners, Walnut Creek",
+    "facilityName": "Surgery Partners Walnut Creek (surgery center)"
+   },
+   {
+    "id": "USF-GD1010294403366",
+    "title": "IVF RN Case Manager",
+    "facilityName": "Reproductive Science Center San Mateo"
+   },
+   {
+    "id": "USPI-97706",
+    "title": "Operating Room Nurse - Hacienda Surgery Center",
+    "facilityName": "Hacienda Surgery Center"
+   },
+   {
+    "id": "ucsf-4862",
+    "title": "Registered Nurse - Pediatric OR (BCH-Oakland)",
+    "facilityName": "UCSF Benioff Children's Oakland"
+   },
+   {
+    "id": "ucsf-IN-738afe115b309564",
+    "title": "Registered Nurse PD - PACU (BCH-Walnut Creek)",
+    "facilityName": "UCSF Benioff Children's Walnut Creek"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Stanford Health Care",
+    "covers": "All 10 Stanford jobs couldn't be checked, the seventh day without a live copy of the priority jobs, incl. Tri-Valley L&D full time and 300P Pre/Post (strong); 500P Pre-Post ages off Dec 15 and the rest soon after",
+    "why": "Stanford's Workday, Packard's boards and every mirror refused the check or served old copies",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "14 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby and Alta Bates Family Care Center postpartum (strong); CPMC ASU/PACU and Fremont periop age off tomorrow",
+    "why": "Sutter's job site refused the check, and the registerednurse.jobs mirror has never carried these jobs",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "UCSF and Highland",
+    "covers": "20 jobs couldn't be confirmed, incl. UCSF Birth Center nights and both Highland K6 OB clinic jobs",
+    "why": "Credenza's UCSF list served an October copy, and UCSF's and Highland's job pages refused the check or served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "8 fertility jobs couldn't be checked, incl. Collab's RN (ages off tomorrow), Nova, US Fertility's San Ramon IVF RN Case Manager and both Pacific Fertility Center jobs",
+    "why": "Credenza, Indeed's job pages and the clinics' own sites refused the check",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "MarinHealth and Chinese Hospital",
+    "covers": "MarinHealth's pre-op (strong), one LDRP night job (strong) and older NICU nights job, and Chinese Hospital GI couldn't be checked",
+    "why": "MarinHealth's Workday, Indeed's job pages and Chinese Hospital's site refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
    }
   ]
  }
