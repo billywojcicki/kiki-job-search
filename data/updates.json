@@ -5798,5 +5798,108 @@
     "url": "https://www.mymarinhealth.org/careers"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "ranAt": "2026-12-14T14:14:26+00:00",
+  "summary": "5 new openings, 1 of them strong or worth applying. 6 closed. Two Stanford Tri-Valley pre-op/PACU jobs (part-time days and full-time) are back on live Indeed lists. UCSF Birth Center nights and MarinHealth pre-op were confirmed again. CPMC ASU/PACU, Fremont periop and Collab aged off.",
+  "addedCount": 5,
+  "closedCount": 6,
+  "added": [
+   {
+    "id": "BASM-1010204884306",
+    "title": "Registered Nurse Pre-Op/Post-Op PACU - Multi-Specialty (Soar Surgery Center)",
+    "facilityName": "Soar Surgery Center",
+    "fit": "possible"
+   },
+   {
+    "id": "SURGPART-SH-56l32q9c8kJ_6LkdfAzI",
+    "title": "OR Circulator RN FT - Eye Surgical Center of San Francisco (Surgery Partners)",
+    "facilityName": "Eye Surgery Center of San Francisco",
+    "fit": "stretch"
+   },
+   {
+    "id": "ucsf-cz169963001",
+    "title": "Registered Nurse - Neonatal/Pediatric Critical Care Transport Team (San Francisco)",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)",
+    "fit": "stretch"
+   },
+   {
+    "id": "ucsf-FH-26paiuih",
+    "title": "Registered Nurse - OR (MB, FT, 10 hr, day shift)",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)",
+    "fit": "stretch"
+   },
+   {
+    "id": "MSSC-SH-MKTSZV_66d2L76zQCwk",
+    "title": "Registered Nurse - OR Temporary (Marin Specialty Surgery Center)",
+    "facilityName": "Marin Specialty Surgery Center",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "COLLAB-GD1010231225710",
+    "title": "Registered Nurse (RN) Fertility",
+    "facilityName": "Collab Fertility Walnut Creek"
+   },
+   {
+    "id": "sutter-IND-8335fb64d15a9f11",
+    "title": "Ambulatory Services RN II, Periop",
+    "facilityName": "Sutter Fremont ambulatory surgery"
+   },
+   {
+    "id": "sutter-R-138990",
+    "title": "Staff Nurse II, ASU/PACU",
+    "facilityName": "CPMC Van Ness"
+   },
+   {
+    "id": "sutter-RNJ-300227480",
+    "title": "Ambulatory Services RN II, Preop/PACU Per Diem",
+    "facilityName": "Sutter PAMF Los Altos (outpatient pre-op/PACU)"
+   },
+   {
+    "id": "ucsf-cz169761299",
+    "title": "Registered Nurse - OR (MB, FT, 12hr/8 hr, eve shift)",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)"
+   },
+   {
+    "id": "ucsf-cz169850641",
+    "title": "Registered Nurse - Operating Room",
+    "facilityName": "UCSF Stanyan (former St. Mary's)"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Sutter Health",
+    "covers": "16 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby and Alta Bates Family Care Center postpartum (strong), Alta Bates NICU and the PAMF pre-op/PACU jobs; CPMC ASU/PACU and Fremont periop aged off today",
+    "why": "Sutter's job site refused the check, and the registerednurse.jobs mirror has never carried these jobs",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Stanford Health Care",
+    "covers": "Tri-Valley L&D full time and 300P Pre/Post (strong), Tri-Valley NICU days and 500P Pre-Post couldn't be checked; L&D full time is missing from Indeed's live Pleasanton list, so it may have closed",
+    "why": "Stanford's Workday refused the check; only Indeed lists and the CVOR job page loaded live",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "UCSF and Highland",
+    "covers": "11 jobs couldn't be confirmed, incl. both Highland K6 OB clinic jobs, the Oakland NICU jobs and SF General's per diem list",
+    "why": "Highland's job sources, SF General's SmartRecruiters and UCSF's typed pages refused the check or served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "6 fertility jobs couldn't be checked, incl. Nova and US Fertility's San Ramon IVF RN Case Manager (strong); Collab's RN aged off today",
+    "why": "UltiPro, ADP, Credenza and the clinics' own boards refused the check; Indeed and Glassdoor errored",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "MarinHealth, Contra Costa, San Mateo",
+    "covers": "MarinHealth's LDRP night (strong) and older NICU nights jobs, the three Contra Costa county jobs and San Mateo perioperative relief couldn't be checked",
+    "why": "MarinHealth's Workday and the county job sites refused the check; Credenza's MarinHealth list was an October copy",
+    "url": "https://www.mymarinhealth.org/careers"
+   }
+  ]
  }
 ]
