@@ -5636,5 +5636,98 @@
     "url": "https://www.mymarinhealth.org/careers"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "ranAt": "2026-12-16T14:14:16+00:00",
+  "summary": "5 new openings, 3 of them strong or worth applying. 4 closed. Packard posted a full-time Intermediate Care Nursery night job; UCSF posted a Fetal Treatment Center nurse navigator. A fourth Stanford Tri-Valley pre-op/PACU job and CPMC L&D nights (unconfirmed, Indeed only) are back. Washington L&D nights closes to applications Dec 19.",
+  "addedCount": 5,
+  "closedCount": 4,
+  "added": [
+   {
+    "id": "LPCH-LP_00015568-2661664",
+    "title": "Clinical Nurse II, Intermediate Care Nursery",
+    "facilityName": "Lucile Packard Children's Stanford",
+    "fit": "strong"
+   },
+   {
+    "id": "ucsf-cz169968086",
+    "title": "Registered Nurse - Fetal Treatment Center",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)",
+    "fit": "possible"
+   },
+   {
+    "id": "MSSC-GD1010177442888",
+    "title": "Registered Nurse, preOP/PACU (Full-Time) - RN04 (Marin Specialty Surgery Center)",
+    "facilityName": "Marin Specialty Surgery Center",
+    "fit": "possible"
+   },
+   {
+    "id": "kp-1456347",
+    "title": "Staff Nurse II - Main Operating Room Per Diem",
+    "facilityName": "Kaiser South San Francisco",
+    "fit": "stretch"
+   },
+   {
+    "id": "MSSC-GD1010177443937",
+    "title": "Registered Nurse - OR Full Time (Marin Specialty Surgery Center)",
+    "facilityName": "Marin Specialty Surgery Center",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "MSSC-SH-MKTSZV_66d2L76zQCwk",
+    "title": "Registered Nurse - OR Temporary (Marin Specialty Surgery Center)",
+    "facilityName": "Marin Specialty Surgery Center"
+   },
+   {
+    "id": "PFC-CZ-169916876",
+    "title": "PRN RN Registered Nurse, Women's Health",
+    "facilityName": "Pacific Fertility Center SF"
+   },
+   {
+    "id": "USF-7b5f321a",
+    "title": "OR/PACU RN Part-Time",
+    "facilityName": "Reproductive Science Center Menlo Park"
+   },
+   {
+    "id": "sutter-R-143940",
+    "title": "Staff Nurse II, Surgery",
+    "facilityName": "CPMC Van Ness"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Sutter Health",
+    "covers": "12 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby and Alta Bates Family Care Center postpartum (strong; they age off Dec 18-19), Alta Bates NICU and the PAMF pre-op/PACU jobs",
+    "why": "Sutter's job site refused the check, Indeed's Sutter lists errored and its job pages were refused",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Stanford Health Care",
+    "covers": "Tri-Valley L&D full time and 300P Pre/Post (strong), Tri-Valley NICU days and two OR jobs couldn't be checked; L&D full time has been missing from every live list for three days",
+    "why": "Stanford's Workday refused the check and pages 2-5 of Indeed's Tri-Valley list didn't load",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "UCSF and Highland",
+    "covers": "11 jobs couldn't be confirmed, incl. both Highland K6 OB clinic jobs (not on the live Alameda Health mirror list; they age off Dec 19) and four UCSF NICU/ICN jobs",
+    "why": "Credenza's full UCSF list served an October copy, and UCSF's feeds and Alameda Health's site refused the check",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "All four CCRM jobs, Nova (strong; ages off around Dec 19), US Fertility's San Ramon IVF RN Case Manager (strong) and UCSF CRH's RN job couldn't be checked; a Stanford Children's REI clinic RN lead couldn't be opened",
+    "why": "CCRM's ADP board, Greenhouse, In Women's Health, Dreamwork and Packard's lists refused the check or served old copies",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "MarinHealth, Sequoia, Chinese Hospital, counties",
+    "covers": "One MarinHealth LDRP night job, its pre-op and older NICU nights jobs, both Sequoia jobs, Chinese Hospital GI, the three Contra Costa jobs and San Mateo couldn't be checked",
+    "why": "Indeed, MarinHealth's Workday, CommonSpirit, Chinese Hospital's site and careersingovernment refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
+   }
+  ]
  }
 ]
