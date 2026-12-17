@@ -5729,5 +5729,125 @@
     "url": "https://www.mymarinhealth.org/careers"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "ranAt": "2026-12-17T14:13:34+00:00",
+  "summary": "6 new openings, 2 of them strong or worth applying. 7 closed. UCSF posted a Prenatal Diagnostic Center / OB clinic RN job; CPMC Van Ness re-posted L&D nights on Dec 16. UCSF Birth Center nights, both Highland OB clinic jobs and Alta Bates postpartum dropped off their live lists. Washington Hospital moves to a new careers site Dec 20.",
+  "addedCount": 6,
+  "closedCount": 7,
+  "added": [
+   {
+    "id": "ucsf-cz169971420",
+    "title": "Registered Nurse- OB (Prenatal Diagnostic Center / OB clinic nurse, CN2)",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)",
+    "fit": "possible"
+   },
+   {
+    "id": "UHA-IN-72902086cdcea617",
+    "title": "Registered Nurse II (OBGYN)",
+    "facilityName": "University HealthCare Alliance Pleasanton OB/GYN",
+    "fit": "possible"
+   },
+   {
+    "id": "ucsf-cz169971418",
+    "title": "Registered Nurse (Perianesthesia: PACU / Pre-op / Procedural Annex)",
+    "facilityName": "UCSF Parnassus",
+    "fit": "stretch"
+   },
+   {
+    "id": "MH-GD1010356848800",
+    "title": "Clinical RN II, Surgery, Full-Time, Nights",
+    "facilityName": "MarinHealth Medical Center",
+    "fit": "stretch"
+   },
+   {
+    "id": "SHC-R2662670",
+    "title": "Clinical Nurse/Scrub Nurse - Neuro/Ortho (0.90 FTE/Full-Time, 12-Hour Rotating Shifts, On-Call Required)",
+    "facilityName": "Stanford Hospital",
+    "fit": "stretch"
+   },
+   {
+    "id": "SHC-R2662668",
+    "title": "Clinical Nurse/Scrub Nurse (RN) - Neuro/Ortho (1.0 FTE/Full-Time, 10-Hour Rotating Shifts, On-Call Required)",
+    "facilityName": "Stanford Hospital",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "AHS-GD1009899129583",
+    "title": "CN II - Ambulatory Procedural Nurse (MCH/OB Clinic K6)",
+    "facilityName": "Highland Hospital"
+   },
+   {
+    "id": "AHS-GD1009945710895",
+    "title": "CN II - Ambulatory Procedural Nurse (MCH/OB Clinic K6, Per Diem)",
+    "facilityName": "Highland Hospital"
+   },
+   {
+    "id": "SHCTV-R2660812",
+    "title": "Registered Nurse (RN) Labor and Delivery Full Time Nights",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "sutter-RNJ-782449155",
+    "title": "ALS/Neonatal Transport Nurse Specialist",
+    "facilityName": "Alta Bates (Berkeley campus)"
+   },
+   {
+    "id": "sutter-RNJ-787083223",
+    "title": "Staff Nurse II, Family Care Center Postpartum Limited Term Position",
+    "facilityName": "Alta Bates (Berkeley campus)"
+   },
+   {
+    "id": "ucsf-4691",
+    "title": "Registered Nurse - Birth Center (FT, night shift)",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)"
+   },
+   {
+    "id": "ucsf-cz169861784",
+    "title": "Registered Nurse - Pediatric OR (BCH-Mission Bay)",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Sutter Health",
+    "covers": "24 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby (strong; ages off tomorrow), Alta Bates NICU and the four PAMF pre-op/PACU jobs",
+    "why": "Sutter's job site refused the check, registerednurse.jobs refused its job pages and most list pages after page 1, and Indeed and ZipRecruiter failed",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Stanford Health Care and Packard",
+    "covers": "300P Pre/Post (strong), Tri-Valley L&D nights and NICU days and four OR jobs couldn't be checked; Packard's new Intermediate Care Nursery job is on Dreamwork but no longer on Packard's own lists",
+    "why": "Stanford's Workday and Packard's SmartRecruiters board refused the check; only Indeed's Tri-Valley list and Dreamwork loaded live",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "UCSF",
+    "covers": "9 UCSF jobs couldn't be confirmed, incl. four NICU/ICN jobs and two PACU jobs",
+    "why": "UCSF's job pages and feeds refused the check; freehire served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "Nova (strong; ages off around Dec 19), US Fertility's San Ramon IVF RN Case Manager (strong), one CCRM job and UCSF CRH's RN job couldn't be checked; Bay IVF and Fertility Physicians of Northern California weren't reached",
+    "why": "CCRM's ADP board, UltiPro, Indeed and Dreamwork refused the check and Greenhouse rate-limited",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "Surgery centers",
+    "covers": "Fremont Surgery Center's three jobs, Mission Surgery Center's per diem PACU job, Eye Surgical Center SF's circulator and the Hayes Valley circulator couldn't be checked",
+    "why": "Fremont Surgery Center's page, Tenet's lists and most SimplyHired and Indeed job pages refused the check",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "MarinHealth, Sequoia, El Camino",
+    "covers": "Sequoia RN Surgery, El Camino's three OR jobs and one L&D evening job couldn't be checked; MarinHealth's older NICU nights job rests on an old copy",
+    "why": "MarinHealth's Workday, Credenza's MarinHealth list (October copy) and CommonSpirit refused the check; Washington Hospital moves to a new careers site on Dec 20",
+    "url": "https://www.mymarinhealth.org/careers"
+   }
+  ]
  }
 ]
