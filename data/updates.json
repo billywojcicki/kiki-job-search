@@ -5849,5 +5849,148 @@
     "url": "https://www.mymarinhealth.org/careers"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "ranAt": "2026-12-18T14:17:03+00:00",
+  "summary": "4 new openings, 1 of them strong or worth applying. 14 closed. PAMF Palo Alto posted a per diem pre-op/PACU job and PAMF Los Altos's per diem pre-op/PACU is live again. Sutter's Davies ASU/PACU per diem and SF OB/GYN clinic jobs dropped off its list; two El Camino jobs expired; CPMC Mom and Baby and Alta Bates NICU aged off.",
+  "addedCount": 4,
+  "closedCount": 14,
+  "added": [
+   {
+    "id": "sutter-RNJ-301547937",
+    "title": "Ambulatory Services Nurse II, PreOp PACU Per Diem",
+    "facilityName": "Sutter PAMF Palo Alto (ambulatory surgery)",
+    "fit": "possible"
+   },
+   {
+    "id": "kp-1456526",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser San Rafael",
+    "fit": "stretch"
+   },
+   {
+    "id": "kp-1446914",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser Walnut Creek",
+    "fit": "stretch"
+   },
+   {
+    "id": "kp-1463466",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser Walnut Creek",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "ECH-CZ-169955465",
+    "title": "Clinical Nurse II - 0.8 - Days - Nursery - Intensive Care @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "ECH-CZ-169955498",
+    "title": "Clinical Nurse II - PD - Eves - Labor & Delivery @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "SHC-R2661077",
+    "title": "Clinical Nurse (RN) - Operating Room (1.0 FTE/Full-Time, 10-Hour Rotating Shifts, Scrub & Circulate/Call Required)",
+    "facilityName": "Stanford Hospital"
+   },
+   {
+    "id": "SHC-R2661394",
+    "title": "Clinical Nurse (RN) - 300P Pre/Post (0.9 FTE, 12-Hour Rotating Shifts, On-Call Required)",
+    "facilityName": "Stanford Hospital"
+   },
+   {
+    "id": "sutter-R-141188",
+    "title": "Staff Nurse II, Mom and Baby",
+    "facilityName": "CPMC Van Ness"
+   },
+   {
+    "id": "sutter-R-142484",
+    "title": "Staff Nurse II, NICU",
+    "facilityName": "Alta Bates (Berkeley campus)"
+   },
+   {
+    "id": "sutter-R-145571",
+    "title": "Staff Nurse II, OR",
+    "facilityName": "CPMC Mission Bernal"
+   },
+   {
+    "id": "sutter-R-145842",
+    "title": "Ambulatory Services Nurse II, Operating Room, Gastroenterology",
+    "facilityName": "Sutter Outpatient Services Novato (GI procedures)"
+   },
+   {
+    "id": "sutter-R-146362",
+    "title": "Ambulatory Services Nurse II",
+    "facilityName": "Sutter Outpatient Surgery SF (1635 Divisadero)"
+   },
+   {
+    "id": "sutter-RNJ-301371349",
+    "title": "Registered Nurse II, ASU PACU",
+    "facilityName": "CPMC Davies"
+   },
+   {
+    "id": "sutter-RNJ-790770620",
+    "title": "Registered Nurse II, Surgery",
+    "facilityName": "CPMC Davies"
+   },
+   {
+    "id": "sutter-RNJ-795180313",
+    "title": "Clinical Nurse II, OBGYN",
+    "facilityName": "Sutter Pacific Medical Foundation OB/GYN (SF)"
+   },
+   {
+    "id": "ucsf-ora11080",
+    "title": "Registered Nurse - NICU (BCH-Oakland)",
+    "facilityName": "UCSF Benioff Children's Oakland"
+   },
+   {
+    "id": "ucsf-ora11089",
+    "title": "Registered Nurse - NICU (BCH-Oakland)",
+    "facilityName": "UCSF Benioff Children's Oakland"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Sutter Health",
+    "covers": "10 Sutter jobs couldn't be checked, incl. CPMC Mom and Baby (strong) and Alta Bates NICU, which aged off today, and four PAMF Mountain View/Palo Alto pre-op/PACU jobs",
+    "why": "Sutter's job site refused the check; Indeed, freehire and Credenza served old copies or refused, and part of the registerednurse.jobs list didn't load",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Stanford Health Care and Packard",
+    "covers": "300P Pre/Post (strong), Tri-Valley NICU days and three OR jobs couldn't be checked; Packard's Intermediate Care Nursery job rests on Dreamwork only",
+    "why": "Stanford's Workday is off the fetch allowlist, Packard's lists and SmartRecruiters served stored copies, and Glassdoor failed",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "Nova and US Fertility's San Ramon IVF RN Case Manager (both strong; they age off tomorrow) and UCSF CRH's RN job couldn't be checked; Bay IVF and Fertility Physicians of Northern California weren't reached",
+    "why": "CCRM's ADP and US Fertility's UltiPro boards were unreachable, Greenhouse rate-limited, and the search budget ran out",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "Surgery centers",
+    "covers": "10 surgery-center jobs couldn't be checked, incl. San Ramon Regional L&D req 2603028493, both MedBridge Pacific Heights per diem jobs, both Marin Specialty jobs and Hayes Valley's circulator",
+    "why": "Tenet's and Greenhouse job pages were refused, Glassdoor and ZipRecruiter errored, and the search budget ran out",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "UCSF",
+    "covers": "8 UCSF jobs couldn't be confirmed, incl. four NICU/ICN jobs, the float pool and an OR job",
+    "why": "Credenza's UCSF list served an October copy and freehire served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "MarinHealth, Sequoia, El Camino",
+    "covers": "Sequoia RN Surgery and El Camino's older OR and second 0.8 evening L&D couldn't be checked; MarinHealth's pre-op and older NICU nights rest on month-old Glassdoor cards",
+    "why": "CommonSpirit is robots-blocked and MarinHealth's Workday, Credenza and Indeed refused or served old copies; Washington's new careers site isn't linked yet",
+    "url": "https://www.mymarinhealth.org/careers"
+   }
+  ]
  }
 ]
