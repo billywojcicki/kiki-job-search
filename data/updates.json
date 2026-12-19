@@ -1,208 +1,5 @@
 [
  {
-  "date": "2026-10-19",
-  "ranAt": "2026-10-19T19:46:22+00:00",
-  "summary": "22 new openings, 6 of them strong or worth applying. 12 closed. Washington Hospital's new Birthing Center job was left off because it is open only to current Washington staff. A few small surgery centers and county jobs could only be checked through job boards.",
-  "addedCount": 22,
-  "closedCount": 12,
-  "added": [
-   {
-    "id": "sutter-R-141188",
-    "title": "Staff Nurse II, Mom and Baby",
-    "facilityName": "CPMC Van Ness",
-    "fit": "strong"
-   },
-   {
-    "id": "sutter-R-143296",
-    "title": "Clinic Nurse II, Maternal Fetal Medicine",
-    "facilityName": "Sutter Maternal-Fetal Medicine clinic (Oakland)",
-    "fit": "strong"
-   },
-   {
-    "id": "kp-1451117",
-    "title": "Staff Nurse II (Obstetrics/Gynecology Clinic, On-Call)",
-    "facilityName": "Kaiser Pleasanton Medical Offices",
-    "fit": "strong"
-   },
-   {
-    "id": "USPI-94805",
-    "title": "Pre-Anesthesia Testing RN - San Ramon Endoscopy Center",
-    "facilityName": "San Ramon Endoscopy Center",
-    "fit": "possible"
-   },
-   {
-    "id": "WOSC-IN-2192a23d2e7384b2",
-    "title": "Registered Nurse - Endoscopy (Washington Outpatient Surgery Center)",
-    "facilityName": "Washington Outpatient Surgery Center",
-    "fit": "possible"
-   },
-   {
-    "id": "LPCH-P146644-3304",
-    "title": "Clinical Nurse II, Sedation Program",
-    "facilityName": "Lucile Packard Children's Stanford",
-    "fit": "possible"
-   },
-   {
-    "id": "MEDBRIDGE-1010102027603",
-    "title": "MBV/PHSC OR Circulator RN - Per Diem (Pacific Heights Surgery Center)",
-    "facilityName": "Pacific Heights Surgery Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "ucsf-4974",
-    "title": "Registered Nurse - Operating Room",
-    "facilityName": "UCSF Stanyan (former St. Mary's)",
-    "fit": "stretch"
-   },
-   {
-    "id": "BASM-1010211257834",
-    "title": "OR Registered Nurse - Multispecialty (Soar Surgery Center)",
-    "facilityName": "Soar Surgery Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "MEDBRIDGE-1010277326930",
-    "title": "OAK FT OR Circulator RN - The Surgery Center of Oakland",
-    "facilityName": "The Surgery Center of Oakland",
-    "fit": "stretch"
-   },
-   {
-    "id": "MSSC-GD1010177443937",
-    "title": "Registered Nurse - OR Full Time (Marin Specialty Surgery Center)",
-    "facilityName": "Marin Specialty Surgery Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "sutter-R-143226",
-    "title": "Charge Nurse, Surgery",
-    "facilityName": "Sutter Eden Medical Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "TENET-2603025251",
-    "title": "Registered Nurse (RN) - Ambulatory Surgery (per diem, days)",
-    "facilityName": "San Ramon Regional Medical Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "TENET-2603016285",
-    "title": "Ambulatory OR RN",
-    "facilityName": "San Ramon Regional Medical Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "PREMIERPS-GD1010244764931",
-    "title": "Registered Nurse - Pre-op/PACU/OR (Blackhawk Plastic Surgery & MedSpa)",
-    "facilityName": "Blackhawk Plastic Surgery & MedSpa",
-    "fit": "stretch"
-   },
-   {
-    "id": "sutter-R-141081",
-    "title": "Ambulatory Services Nurse II, Operating Nurse",
-    "facilityName": "Sutter Health Pleasanton (PAMF ambulatory surgery)",
-    "fit": "stretch"
-   },
-   {
-    "id": "WOSC-IN-f3a80095c29c8279",
-    "title": "Registered Nurse Circulator (Washington Outpatient Surgery Center)",
-    "facilityName": "Washington Outpatient Surgery Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "SHC-R2661056",
-    "title": "Clinical Nurse/Scrub Nurse (RN) - CVOR (0.90 FTE, 12-Hour Rotating Shifts, On-Call Required) - 300P Activation",
-    "facilityName": "Stanford Hospital",
-    "fit": "stretch"
-   },
-   {
-    "id": "WOSC-GD1010297313064",
-    "title": "Endoscopy Charge Nurse (Washington Outpatient Surgery Center)",
-    "facilityName": "Washington Outpatient Surgery Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "FSC-IN-f18b03ba79b3a57b",
-    "title": "PREOP and PACU Nurses (Fremont Surgery Center)",
-    "facilityName": "Fremont Surgery Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "FSC-IN-6434c051e5a66c44",
-    "title": "Moderate Sedation Nurse for Pain Management (Fremont Surgery Center)",
-    "facilityName": "Fremont Surgery Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "FSC-IN-fad1cc288d0eed7b",
-    "title": "Circulating Nurse/Operating Room Nurse (Fremont Surgery Center)",
-    "facilityName": "Fremont Surgery Center",
-    "fit": "stretch"
-   }
-  ],
-  "closed": [
-   {
-    "id": "EVERLEAP-ZR8aabf7a137a5a562",
-    "title": "Registered Nurse",
-    "facilityName": "Everleap Fertility SF (formerly RMA)"
-   },
-   {
-    "id": "SHC-R2660482",
-    "title": "Clinical Nurse (RN) - 500P Procedure Room (0.9 FTE, 12-Hour Rotating Shifts, On-Call Required)",
-    "facilityName": "Stanford Hospital"
-   },
-   {
-    "id": "SHCTV-R2659231",
-    "title": "PD PACU RN",
-    "facilityName": "Stanford Tri-Valley Livermore Surgery Center"
-   },
-   {
-    "id": "SPRING-4742101005",
-    "title": "Registered Nurse (RN)",
-    "facilityName": "Spring Fertility Danville"
-   },
-   {
-    "id": "USF-fdf04bff",
-    "title": "Registered Nurse - Third Party Case Manager",
-    "facilityName": "Reproductive Science Center San Ramon"
-   },
-   {
-    "id": "USPI-70639-147",
-    "title": "Registered Nurse (RN) - Atherton Endoscopy Center (PRN)",
-    "facilityName": "Atherton Endoscopy Center"
-   },
-   {
-    "id": "USPI-78146-147",
-    "title": "Charge Nurse RN - Endoscopy (Atherton Endoscopy Center)",
-    "facilityName": "Atherton Endoscopy Center"
-   },
-   {
-    "id": "sutter-R-137019",
-    "title": "Ambulatory Services Nurse II, Operating Room",
-    "facilityName": "Sutter Outpatient Surgery SF (1635 Divisadero)"
-   },
-   {
-    "id": "sutter-R-140975",
-    "title": "Staff Nurse II, PACU",
-    "facilityName": "Mills-Peninsula Medical Center"
-   },
-   {
-    "id": "sutter-R-141174",
-    "title": "Staff Nurse II, Gastrointestinal",
-    "facilityName": "CPMC Van Ness"
-   },
-   {
-    "id": "sutter-R-141230",
-    "title": "Ambulatory Services Nurse II, Pre-Admission & Pre-Operative Phone Calls",
-    "facilityName": "Sutter Outpatient Surgery SF (1635 Divisadero)"
-   },
-   {
-    "id": "sutter-R-141495",
-    "title": "Ambulatory Services Charge Nurse, Operating Room",
-    "facilityName": "Sutter Outpatient Surgery SF (1635 Divisadero)"
-   }
-  ]
- },
- {
   "date": "2026-10-20",
   "ranAt": "2026-10-20T15:47:21+00:00",
   "summary": "8 new openings, 3 of them strong or worth applying. 4 closed. Mills-Peninsula's part-time PACU job was reposted and is open again. NorthBay in Fairfield is new and sits at the edge of the drive limit.",
@@ -5989,6 +5786,171 @@
     "name": "MarinHealth, Sequoia, El Camino",
     "covers": "Sequoia RN Surgery and El Camino's older OR and second 0.8 evening L&D couldn't be checked; MarinHealth's pre-op and older NICU nights rest on month-old Glassdoor cards",
     "why": "CommonSpirit is robots-blocked and MarinHealth's Workday, Credenza and Indeed refused or served old copies; Washington's new careers site isn't linked yet",
+    "url": "https://www.mymarinhealth.org/careers"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "ranAt": "2026-12-19T14:13:42+00:00",
+  "summary": "1 new openings, 1 of them strong or worth applying. 22 closed. UHA Pleasanton re-posted its OB/GYN RN II as part-time. Packard's Intermediate Care Nursery nights and one Tri-Valley pre-op/PACU job closed; Nova and the San Ramon IVF case manager aged off. Washington moves to a new careers site Dec 20.",
+  "addedCount": 1,
+  "closedCount": 22,
+  "added": [
+   {
+    "id": "UHA-IN-9f379b6c7b779aed",
+    "title": "Registered Nurse II (OBGYN)",
+    "facilityName": "University HealthCare Alliance Pleasanton OB/GYN",
+    "fit": "strong"
+   }
+  ],
+  "closed": [
+   {
+    "id": "ECH-CZ-169920729",
+    "title": "Clinical Nurse II - FT - Days - Operating Room - 2A East @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "ECH-CZ-169955499",
+    "title": "Clinical Nurse II - 0.8 - Eves - Labor & Delivery @ MV",
+    "facilityName": "El Camino Hospital"
+   },
+   {
+    "id": "LPCH-LP_00015568-2661664",
+    "title": "Clinical Nurse II, Intermediate Care Nursery",
+    "facilityName": "Lucile Packard Children's Stanford"
+   },
+   {
+    "id": "MSSC-GD1010177442888",
+    "title": "Registered Nurse, preOP/PACU (Full-Time) - RN04 (Marin Specialty Surgery Center)",
+    "facilityName": "Marin Specialty Surgery Center"
+   },
+   {
+    "id": "NOVA-GD1010167411893",
+    "title": "Patient Care Coordinator-RN",
+    "facilityName": "Nova IVF Mountain View"
+   },
+   {
+    "id": "SHC-R2662668",
+    "title": "Clinical Nurse/Scrub Nurse (RN) - Neuro/Ortho (1.0 FTE/Full-Time, 10-Hour Rotating Shifts, On-Call Required)",
+    "facilityName": "Stanford Hospital"
+   },
+   {
+    "id": "SHC-R2662670",
+    "title": "Clinical Nurse/Scrub Nurse - Neuro/Ortho (0.90 FTE/Full-Time, 12-Hour Rotating Shifts, On-Call Required)",
+    "facilityName": "Stanford Hospital"
+   },
+   {
+    "id": "SHCTV-FH-64uovbb7",
+    "title": "FT Operating Room Nurse",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "SHCTV-R2659831",
+    "title": "Registered Nurse (RN) Pre-Op/PACU Full Time",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "SHCTV-R2660970",
+    "title": "Registered Nurse II, NICU FT Days",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "UHA-IN-72902086cdcea617",
+    "title": "Registered Nurse II (OBGYN)",
+    "facilityName": "University HealthCare Alliance Pleasanton OB/GYN"
+   },
+   {
+    "id": "USF-GD1010295466341",
+    "title": "IVF RN Case Manager",
+    "facilityName": "Reproductive Science Center San Ramon"
+   },
+   {
+    "id": "kp-1464331",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser Fremont"
+   },
+   {
+    "id": "kp-1464354",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser Fremont"
+   },
+   {
+    "id": "sutter-IND-2114454afd8a9c01",
+    "title": "Ambulatory Services Nurse II, PreOp PACU",
+    "facilityName": "Sutter PAMF Palo Alto (ambulatory surgery)"
+   },
+   {
+    "id": "sutter-R-138205",
+    "title": "Staff Nurse II, OR Circulator",
+    "facilityName": "Novato Community Hospital"
+   },
+   {
+    "id": "sutter-R-145127",
+    "title": "Ambulatory Services Nurse II, PACU",
+    "facilityName": "Sutter PAMF Mountain View (ambulatory surgery)"
+   },
+   {
+    "id": "sutter-R-146943",
+    "title": "Ambulatory Services Nurse I, PreOp & PACU",
+    "facilityName": "Sutter PAMF Mountain View (ambulatory surgery)"
+   },
+   {
+    "id": "ucsf-4656",
+    "title": "Registered Nurse - Pediatric Critical Care Float Pool (BCH-Oakland)",
+    "facilityName": "UCSF Benioff Children's Oakland"
+   },
+   {
+    "id": "ucsf-4888",
+    "title": "RN - Operating Room ML Spine Pod",
+    "facilityName": "UCSF Parnassus"
+   },
+   {
+    "id": "ucsf-ora11079",
+    "title": "Registered Nurse - NICU (BCH-Oakland)",
+    "facilityName": "UCSF Benioff Children's Oakland"
+   },
+   {
+    "id": "ucsf-ora11295",
+    "title": "Registered Nurse - Intensive Care Nursery (BCH-Mission Bay)",
+    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Sutter Health",
+    "covers": "15 Sutter jobs couldn't be checked, incl. three PAMF pre-op/PACU jobs that aged off today and the Eden day nursery job",
+    "why": "Sutter's job site and Built In refused the check, most registerednurse.jobs pages were stored copies, and Glassdoor and Indeed were partly blocked",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "UCSF",
+    "covers": "13 UCSF jobs couldn't be confirmed, incl. the Oracle NICU/ICN jobs, the float pool and an OR job",
+    "why": "UCSF's feeds and Oracle site weren't reachable, Credenza's list pages and freehire refused or served old copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Surgery centers",
+    "covers": "San Ramon Regional L&D 2603028493, both Surgery Partners Walnut Creek jobs, Hayes Valley's circulator and two Fremont Surgery Center jobs couldn't be checked; Soar's pre-op/PACU is still undated",
+    "why": "Tenet, Greenhouse, Dreamwork, USPI and ZipRecruiter refused the check or errored",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "Stanford Health Care",
+    "covers": "Stanford CVOR and Ortho/Neuro OR jobs couldn't be checked; Tri-Valley NICU days and FT OR aged off today",
+    "why": "Stanford's Workday and SmartRecruiters refused the check, Dreamwork's SHC list couldn't be reached, and Indeed and Glassdoor served old copies",
+    "url": "https://careers.stanfordhealthcare.org"
+   },
+   {
+    "name": "Fertility clinic boards",
+    "covers": "Nova and US Fertility's San Ramon IVF RN Case Manager (strong) aged off today with no live copy; UCSF CRH's RN job couldn't be checked; Bay IVF, Fertility Physicians of Northern California, Kindbody and Laurel had no reachable careers page",
+    "why": "Typed links were refused and Indeed, SimplyHired and Glassdoor errored",
+    "url": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f"
+   },
+   {
+    "name": "MarinHealth, Sequoia, Chinese Hospital, Washington",
+    "covers": "Sequoia RN Surgery and Chinese Hospital GI couldn't be checked; MarinHealth's pre-op and older NICU nights rest on board copies only; Washington's new careers site (from Dec 20) isn't linked yet",
+    "why": "MarinHealth's Workday, CommonSpirit, Chinese Hospital's site and John Muir's careers site refused the check",
     "url": "https://www.mymarinhealth.org/careers"
    }
   ]
