@@ -1,130 +1,5 @@
 [
  {
-  "date": "2026-10-21",
-  "ranAt": "2026-10-21T13:17:28+00:00",
-  "summary": "10 new openings, 9 of them strong or worth applying. 2 closed. Many employer sites (Sutter, MarinHealth, Stanford and El Camino Workday, UCSF feeds, Seton iCIMS, Kaiser reqid checks) were refused today, so most statuses rest on job boards; 21 UCSF jobs could not be rechecked. New leads seen only on Indeed (Tri-Valley postpartum, Chinese Hospital endoscopy) are marked unconfirmed.",
-  "addedCount": 10,
-  "closedCount": 2,
-  "added": [
-   {
-    "id": "SHCTV-IN-1b14800c996bcf91",
-    "title": "Registered Nurse II Postpartum Full Time Days",
-    "facilityName": "Stanford Health Care Tri-Valley",
-    "fit": "strong"
-   },
-   {
-    "id": "SHCTV-IN-98312518a575432e",
-    "title": "Registered Nurse Postpartum Full Time Nights",
-    "facilityName": "Stanford Health Care Tri-Valley",
-    "fit": "strong"
-   },
-   {
-    "id": "CHINESE-IN-f9703cc0a0f92fd3",
-    "title": "Registered Nurse - Gastroenterology/Endoscopy",
-    "facilityName": "Chinese Hospital",
-    "fit": "possible"
-   },
-   {
-    "id": "NBASC-IN-cef4b82500dc6f97",
-    "title": "Registered Nurses - Pre-Op, PACU & Circulating (North Bay Ambulatory Surgery Center)",
-    "facilityName": "North Bay Ambulatory Surgery Center",
-    "fit": "possible"
-   },
-   {
-    "id": "EBES-GD1010301650194",
-    "title": "Registered Nurse - Per Diem, Pre, Intra and Post Procedure Care Endoscopy (East Bay Endosurgery Center)",
-    "facilityName": "East Bay Endosurgery Center",
-    "fit": "possible"
-   },
-   {
-    "id": "SPRING-4745714005",
-    "title": "IVF Nurse Coordinator/ ASC Nurse (RN)",
-    "facilityName": "Spring Fertility Oakland",
-    "fit": "possible"
-   },
-   {
-    "id": "KINDBODY-GD1010163757293",
-    "title": "Lead Clinical Nurse",
-    "facilityName": "Kindbody Walnut Creek",
-    "fit": "possible"
-   },
-   {
-    "id": "WHHS-oq8MzfwD",
-    "title": "OR/Endo Staff RN II - Operating Room/Endoscopy - Full Time 8 hr - Variable",
-    "facilityName": "Washington Hospital",
-    "fit": "possible"
-   },
-   {
-    "id": "SPRING-4736090005",
-    "title": "Registered Nurse (Outpatient Surgery Center)",
-    "facilityName": "Spring Fertility Silicon Valley",
-    "fit": "possible"
-   },
-   {
-    "id": "HVSC-VAIA-90362026",
-    "title": "Perioperative RN Circulator (Part-Time/Per Diem) (Hayes Valley Surgery Center)",
-    "facilityName": "Hayes Valley Surgery Center",
-    "fit": "stretch"
-   }
-  ],
-  "closed": [
-   {
-    "id": "LPCH-P146644-3304",
-    "title": "Clinical Nurse II, Sedation Program",
-    "facilityName": "Lucile Packard Children's Stanford"
-   },
-   {
-    "id": "TENET-2603013680",
-    "title": "RN Recovery (per diem, rotating)",
-    "facilityName": "San Ramon Regional Medical Center"
-   }
-  ],
-  "issues": [
-   {
-    "name": "UCSF Health",
-    "covers": "21 UCSF jobs could not be re-checked; they stay listed as of Oct 20",
-    "why": "UCSF's job feeds refused the overnight check",
-    "url": "https://careers.ucsf.edu"
-   },
-   {
-    "name": "Sutter Health",
-    "covers": "Sutter open/closed checks",
-    "why": "Sutter's job site refused the overnight check; statuses came from job boards",
-    "url": "https://jobs.sutterhealth.org"
-   },
-   {
-    "name": "MarinHealth",
-    "covers": "MarinHealth open/closed checks",
-    "why": "Its job site refused the overnight check",
-    "url": "https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers"
-   },
-   {
-    "name": "Stanford Health Care",
-    "covers": "Stanford open/closed checks",
-    "why": "Its job site refused the overnight check",
-    "url": "https://careers.stanfordhealthcare.org"
-   },
-   {
-    "name": "El Camino Health",
-    "covers": "El Camino NICU jobs",
-    "why": "Its job site refused the overnight check",
-    "url": "https://www.elcaminohealth.org/careers"
-   },
-   {
-    "name": "Seton Medical Center",
-    "covers": "Seton PACU and OR jobs",
-    "why": "Its job site refused the overnight check",
-    "url": "https://careers-ahmchealth.icims.com"
-   },
-   {
-    "name": "Kaiser Permanente",
-    "covers": "Kaiser open/closed checks",
-    "why": "Kaiser's job-number check was refused; statuses came from its job lists",
-    "url": "https://www.kaiserpermanentejobs.org"
-   }
-  ]
- },
- {
   "date": "2026-10-22",
   "ranAt": "2026-10-22T16:23:25+00:00",
   "summary": "5 new openings, 3 of them strong or worth applying. 8 closed. A second full refresh ran mid-morning. Many employer sites still couldn't be read because permission requests timed out, so several statuses rest on job boards; see the Gaps tab.",
@@ -5943,6 +5818,47 @@
     "covers": "Stanford's Ortho/Neuro OR, PAMF pre-op/PACU sutter-FH-6edad3yj and UCSF CRH's fertility RN job couldn't be checked",
     "why": "Stanford's Workday and Packard's sitemap are off the fetch allowlist, Sutter's Workday refused, and UCSF's feeds weren't reached",
     "url": "https://careers.stanfordhealthcare.org"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "ranAt": "2026-12-21T14:11:00+00:00",
+  "summary": "0 new openings, 0 of them strong or worth applying. 0 closed. A quiet day: nothing new in her units. Sutter's OB/GYN advice nurse job turns out to be based on-site in Roseville per Sutter's own feed, so it's marked possible. Washington's new careers site still hasn't appeared.",
+  "addedCount": 0,
+  "closedCount": 0,
+  "added": [],
+  "closed": [],
+  "issues": [
+   {
+    "name": "Washington Hospital",
+    "covers": "Washington's L&D nights job still shows Apply on its old Jobvite page, but Jobvite says applications there ended Dec 19 and the new careers site hasn't turned up",
+    "why": "Washington's new careers site isn't linked anywhere yet",
+    "url": "https://www.whhs.com/careers"
+   },
+   {
+    "name": "UCSF",
+    "covers": "11 UCSF jobs couldn't be confirmed, incl. Mount Zion OB/GYN clinic (page refused today), NICU 2976, two PACU jobs and the transport-team jobs",
+    "why": "UCSF job pages served October copies, Credenza and freehire refused, and Indeed rate-limited",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Sutter Health",
+    "covers": "10 Sutter jobs couldn't be checked, incl. both Eden nursery jobs, CPMC PACU, PAMF pre-op/PACU sutter-FH-6edad3yj and six OR jobs",
+    "why": "Only pages 1-3 of the registerednurse.jobs Sutter list loaded live; Workday, ZipRecruiter and most Glassdoor and Indeed pages refused or errored",
+    "url": "https://jobs.sutterhealth.org"
+   },
+   {
+    "name": "Surgery centers",
+    "covers": "San Ramon Regional L&D 2603028493 (no copy since Dec 17; ages off Dec 31), Surgery Partners' PRN OR, Hayes Valley's circulator and Washington Outpatient's circulator couldn't be checked",
+    "why": "Tenet's and Surgery Partners' job pages were refused; Glassdoor and ZipRecruiter disagree on Washington Outpatient",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "Sequoia, Contra Costa, San Mateo, MarinHealth",
+    "covers": "Both Sequoia jobs, the three Contra Costa jobs and San Mateo relief couldn't be checked; MarinHealth's pre-op and older NICU nights rest on board copies",
+    "why": "CommonSpirit is blocked and the county job sites and MarinHealth's Workday refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
    }
   ]
  }
