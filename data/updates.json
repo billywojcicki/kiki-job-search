@@ -1,130 +1,5 @@
 [
  {
-  "date": "2026-10-22",
-  "ranAt": "2026-10-22T16:23:25+00:00",
-  "summary": "5 new openings, 3 of them strong or worth applying. 8 closed. A second full refresh ran mid-morning. Many employer sites still couldn't be read because permission requests timed out, so several statuses rest on job boards; see the Gaps tab.",
-  "addedCount": 5,
-  "closedCount": 8,
-  "added": [
-   {
-    "id": "SHCTV-GD1010265338984",
-    "title": "PD PACU RN",
-    "facilityName": "Stanford Tri-Valley Livermore Surgery Center",
-    "fit": "strong"
-   },
-   {
-    "id": "SHCTV-IN-40f3c9912c781d3d",
-    "title": "Registered Nurse II, NICU- Per Diem Days",
-    "facilityName": "Stanford Health Care Tri-Valley",
-    "fit": "possible"
-   },
-   {
-    "id": "SHCTV-IN-656ff437b7e8900b",
-    "title": "Registered Nurse II (RN) Labor & Delivery Full Time Days",
-    "facilityName": "Stanford Health Care Tri-Valley",
-    "fit": "possible"
-   },
-   {
-    "id": "LPCH-LP_00024890-2660697",
-    "title": "Clinical Nurse II, Neonatal ICU",
-    "facilityName": "Lucile Packard Children's Stanford",
-    "fit": "stretch"
-   },
-   {
-    "id": "GSD-GD1010265665956",
-    "title": "PACU / OR Circulating Nurse (RN) (Callista Surgery Center)",
-    "facilityName": "Callista Surgery Center (Golden State Dermatology)",
-    "fit": "stretch"
-   }
-  ],
-  "closed": [
-   {
-    "id": "HVSC-VAIA-90362026",
-    "title": "Perioperative RN Circulator (Part-Time/Per Diem) (Hayes Valley Surgery Center)",
-    "facilityName": "Hayes Valley Surgery Center"
-   },
-   {
-    "id": "KINDBODY-GD1010163757293",
-    "title": "Lead Clinical Nurse",
-    "facilityName": "Kindbody Walnut Creek"
-   },
-   {
-    "id": "ucsf-4710",
-    "title": "Registered Nurse - OR (MB, FT, 12hr/8 hr, eve shift)",
-    "facilityName": "UCSF Mission Bay (Betty Irene Moore Women's + Benioff Children's)"
-   },
-   {
-    "id": "SHCTV-GD1010265338984",
-    "title": "PD PACU RN",
-    "facilityName": "Stanford Tri-Valley Livermore Surgery Center"
-   },
-   {
-    "id": "SHCTV-IN-40f3c9912c781d3d",
-    "title": "Registered Nurse II, NICU- Per Diem Days",
-    "facilityName": "Stanford Health Care Tri-Valley"
-   },
-   {
-    "id": "SHCTV-IN-656ff437b7e8900b",
-    "title": "Registered Nurse II (RN) Labor & Delivery Full Time Days",
-    "facilityName": "Stanford Health Care Tri-Valley"
-   },
-   {
-    "id": "SPRING-4736090005",
-    "title": "Registered Nurse (Outpatient Surgery Center)",
-    "facilityName": "Spring Fertility Silicon Valley"
-   },
-   {
-    "id": "ucsf-3500",
-    "title": "Registered Nurse - PACU",
-    "facilityName": "UCSF Bayfront Outpatient Surgery"
-   }
-  ],
-  "issues": [
-   {
-    "name": "Sutter Health",
-    "covers": "CPMC, Mills-Peninsula, Eden, Sutter clinics: 10 jobs couldn't be re-checked; the rest came from job boards",
-    "why": "Sutter's job site needed a permission that timed out",
-    "url": "https://jobs.sutterhealth.org"
-   },
-   {
-    "name": "UCSF Health",
-    "covers": "15 UCSF jobs couldn't be re-checked",
-    "why": "UCSF's job feeds needed a permission that timed out",
-    "url": "https://careers.ucsf.edu"
-   },
-   {
-    "name": "Highland Hospital",
-    "covers": "All 5 Highland jobs couldn't be re-checked",
-    "why": "Glassdoor, the only readable source, was refused",
-    "url": "https://www.alamedahealthsystem.org/careers/"
-   },
-   {
-    "name": "MarinHealth, John Muir, Seton, Washington, Chinese Hospital, El Camino",
-    "covers": "Their own job sites; MarinHealth's 3 jobs were confirmed through job boards",
-    "why": "Permission requests timed out",
-    "url": "https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers"
-   },
-   {
-    "name": "Stanford Health Care / Tri-Valley",
-    "covers": "Both Tri-Valley postpartum jobs and a CVOR job couldn't be confirmed",
-    "why": "Stanford's job site lists couldn't be read",
-    "url": "https://careers.stanfordhealthcare.org"
-   },
-   {
-    "name": "Fertility clinics",
-    "covers": "CCRM, Everleap, Kindbody, HRC, Laurel, Marin Fertility, Bay IVF, Spring",
-    "why": "Permission requests timed out; existing jobs were checked through job boards",
-    "url": "https://www.glassdoor.com/Job/san-francisco-fertility-nurse-jobs-SRCH_IL.0,13_IC1147401_KO14,29.htm"
-   },
-   {
-    "name": "Surgery and endoscopy centers",
-    "covers": "About 11 centers in SF, Walnut Creek, San Ramon, Fremont and Castro Valley went unchecked for new jobs",
-    "why": "Permission requests timed out and the day's web-search allowance ran out",
-    "url": "https://www.indeed.com/jobs?q=pre-op+rn&l=San+Francisco+Bay+Area%2C+CA"
-   }
-  ]
- },
- {
   "date": "2026-10-23",
   "ranAt": "2026-10-23T13:55:47+00:00",
   "summary": "6 new openings, 6 of them strong or worth applying. 4 closed. Most employer sites refused today's checks, so many statuses come from job boards and some jobs show May be closed; see the Gaps tab.",
@@ -5859,6 +5734,72 @@
     "covers": "Both Sequoia jobs, the three Contra Costa jobs and San Mateo relief couldn't be checked; MarinHealth's pre-op and older NICU nights rest on board copies",
     "why": "CommonSpirit is blocked and the county job sites and MarinHealth's Workday refused the check",
     "url": "https://www.mymarinhealth.org/careers"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "ranAt": "2026-12-22T14:12:28+00:00",
+  "summary": "3 new openings, 2 of them strong or worth applying. 1 closed. Lucile Packard posted a full-time night Maternity (antepartum/postpartum) job, and Eye Surgical Center of SF posted a full-time pre-op/PACU job. UCSF's Mount Zion OB/GYN clinic job expired. Washington Hospital's new careers site is on Workday.",
+  "addedCount": 3,
+  "closedCount": 1,
+  "added": [
+   {
+    "id": "LPCH-LP_00023135-2662249",
+    "title": "Clinical Nurse II, Maternity",
+    "facilityName": "Lucile Packard Children's Stanford",
+    "fit": "strong"
+   },
+   {
+    "id": "SURGPART-4562607009",
+    "title": "Registered Nurse - Preop/PACU/Circulator FT - Eye Surgical Center of SF (Surgery Partners)",
+    "facilityName": "Eye Surgery Center of San Francisco",
+    "fit": "possible"
+   },
+   {
+    "id": "kp-1456504",
+    "title": "Staff Nurse II",
+    "facilityName": "Kaiser San Rafael",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "ucsf-cz169958117",
+    "title": "Registered Nurse - Womens Health - OB/GYN, MIGS and UROGYN",
+    "facilityName": "UCSF Mount Zion"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Surgery centers",
+    "covers": "16 surgery-center jobs couldn't be checked, incl. San Ramon Regional L&D 2603028493 (ages off Dec 31), UHA Pleasanton part-time OB/GYN, both Surgery Partners Walnut Creek jobs, Soar, Hayes Valley and Fremont Surgery Center",
+    "why": "Tenet's site, Greenhouse, USPI, Fremont Surgery Center's page and Indeed job pages refused the check",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "Washington Hospital",
+    "covers": "Washington's L&D nights job couldn't be checked on its new careers site",
+    "why": "Washington's new Workday site (whhs.wd108.myworkdayjobs.com/WashingtonHealth) refused the fetch, and its old Jobvite board stopped taking applications Dec 19",
+    "url": "https://whhs.wd108.myworkdayjobs.com/WashingtonHealth"
+   },
+   {
+    "name": "UCSF",
+    "covers": "8 UCSF jobs couldn't be confirmed, incl. PACU 3901, Mission Bay ICN, Ortho ASC and the Oakland transport jobs",
+    "why": "Credenza's UCSF list, freehire and SmartRecruiters served old copies or refused",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Sequoia",
+    "covers": "Sequoia L&D and RN Surgery couldn't be checked (RN Surgery ages off Dec 28)",
+    "why": "CommonSpirit's careers site is blocked",
+    "url": "https://www.commonspirit.careers"
+   },
+   {
+    "name": "Fertility and Stanford",
+    "covers": "Spring Sunnyvale's surgery-center RN, UCSF CRH's RN job (aged off) and Tri-Valley pre-op/PACU R2659854 couldn't be checked",
+    "why": "Spring's Greenhouse pages, UCSF's feeds and Tri-Valley's Workday refused the check",
+    "url": "https://job-boards.greenhouse.io/springfertility"
    }
   ]
  }

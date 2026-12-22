@@ -107,7 +107,7 @@ D) MARIN, DIGNITY, SETON, OTHERS
 - Seton (Daly City; no maternity; OR and PACU): https://careers-ahmchealth.icims.com/jobs/search?searchKeyword=seton+nurse&in_iframe=1 and &pr=1 for page 2. The list shows department, shift and pay. Jobs drop off when closed.
 - Chinese Hospital: https://chinesehospital-sf.org/job-opportunities/ (no maternity; only PACU/OR would fit).
 - John Muir Walnut Creek: https://careers.johnmuirhealth.com/employment/walnut-creek-nursing-jobs/14695/8581824/6252001-5332921-5339268-5406990/4 , https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/siteMap.xml (lists jobs the first one misses), https://careers.johnmuirhealth.com/sitemap.xml . Employer detail pages show Apply when open.
-- Washington Hospital Fremont: https://jobs.jobvite.com/washingtonhospital/jobs (Washington said it moves to a new careers site on Dec 20, 2026, and its Jobvite postings close to applications Dec 19; after that, find the new site from whw.org's careers page or a search, and carry tracked jobs over by title)
+- Washington Hospital Fremont: since Dec 20, 2026 its careers site is Workday, https://whhs.wd108.myworkdayjobs.com/WashingtonHealth (typed fetches were refused on Dec 22; try it via a search result). The old Jobvite board (jobs.jobvite.com/washingtonhospital/jobs) stopped taking applications Dec 19; carry tracked jobs over by title, and treat a job that the new site lists elsewhere but not this one as closed.
 - Contra Costa Regional (Martinez): governmentjobs.com is blocked; use WebSearch for "Contra Costa Registered Nurse Labor Delivery Nursery Postpartum" and Indeed viewjob pages for expired status.
 - El Camino (Mountain View): Indeed search/viewjob pages, e.g. https://www.indeed.com/q-nicu-rn-l-mountain-view,-ca-jobs.html
 
