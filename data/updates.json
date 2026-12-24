@@ -1,123 +1,5 @@
 [
  {
-  "date": "2026-10-24",
-  "ranAt": "2026-10-24T13:30:09+00:00",
-  "summary": "8 new openings, 6 of them strong or worth applying. 3 closed. Most employer sites refused today's checks again, so many statuses come from job boards; see the Gaps tab.",
-  "addedCount": 8,
-  "closedCount": 3,
-  "added": [
-   {
-    "id": "VISTA-IN-a2f83059d04e8b04",
-    "title": "Registered Nurse - Post-Anesthesia Care Unit (PACU) (Vista Surgery Center)",
-    "facilityName": "Vista Surgery Center",
-    "fit": "possible"
-   },
-   {
-    "id": "DIG-2026-484089",
-    "title": "RN Labor and Delivery EXPERIENCED",
-    "facilityName": "Sequoia Hospital",
-    "fit": "possible"
-   },
-   {
-    "id": "NCOSC-IN-0b9edba025e89023",
-    "title": "Pre-Op/PACU RN - Part Time (NorCal Orthopedic Surgery Center)",
-    "facilityName": "NorCal Orthopedic Surgery Center",
-    "fit": "possible"
-   },
-   {
-    "id": "WHHS-oJqYAfwr",
-    "title": "Staff Nurse II - Birthing Center, Labor and Delivery - Full-Time Night Shift",
-    "facilityName": "Washington Hospital",
-    "fit": "possible"
-   },
-   {
-    "id": "WHHS-oIqYAfwq",
-    "title": "Staff Nurse II - Birthing Center, Labor and Delivery - Full-Time Night Shift",
-    "facilityName": "Washington Hospital",
-    "fit": "possible"
-   },
-   {
-    "id": "LPCH-LP_00019799-2660218",
-    "title": "Clinical Nurse II, Labor and Delivery",
-    "facilityName": "Lucile Packard Children's Stanford",
-    "fit": "possible"
-   },
-   {
-    "id": "kp-1448948",
-    "title": "Staff Nurse II - Main Operating Room",
-    "facilityName": "Kaiser Redwood City",
-    "fit": "stretch"
-   },
-   {
-    "id": "BASS-IN-e90692167fe6c463",
-    "title": "PRE-OP/PACU RN (per diem) (BASS Surgery Center)",
-    "facilityName": "BASS Surgery Center",
-    "fit": "stretch"
-   }
-  ],
-  "closed": [
-   {
-    "id": "LPCH-LP_00024890-2660697",
-    "title": "Clinical Nurse II, Neonatal ICU",
-    "facilityName": "Lucile Packard Children's Stanford"
-   },
-   {
-    "id": "LPCH-P146335-3237",
-    "title": "Clinical Nurse II, Labor and Delivery",
-    "facilityName": "Lucile Packard Children's Stanford"
-   },
-   {
-    "id": "kp-1451103",
-    "title": "Staff Nurse II (Temporary) - General Surgery Outpatient",
-    "facilityName": "Kaiser San Rafael"
-   }
-  ],
-  "issues": [
-   {
-    "name": "UCSF Health",
-    "covers": "17 UCSF jobs couldn't be re-checked; most others only through undated job-board copies",
-    "why": "UCSF's job feeds and job pages refused the check again",
-    "url": "https://careers.ucsf.edu"
-   },
-   {
-    "name": "Sutter Health",
-    "covers": "8 Sutter jobs couldn't be re-checked; 15 others only through job-board copies from Oct 15-22",
-    "why": "Sutter's job site refused the check (third day running)",
-    "url": "https://jobs.sutterhealth.org"
-   },
-   {
-    "name": "Highland Hospital",
-    "covers": "Highland jobs only through older Glassdoor copies",
-    "why": "Its careers portal blocks automated reading and Glassdoor pages were refused",
-    "url": "https://www.alamedahealthsystem.org/careers/"
-   },
-   {
-    "name": "MarinHealth, John Muir, Seton, El Camino, Chinese Hospital",
-    "covers": "MarinHealth PACU, Pre-op and one LDRP job, plus El Camino's 3 NICU jobs, couldn't be re-checked",
-    "why": "Their job sites refused the check",
-    "url": "https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers"
-   },
-   {
-    "name": "Stanford Health Care",
-    "covers": "Tri-Valley postpartum nights and a CVOR job couldn't be confirmed",
-    "why": "Stanford's job sites refused the check",
-    "url": "https://careers.stanfordhealthcare.org"
-   },
-   {
-    "name": "Fertility clinics",
-    "covers": "Spring, UCSF, Stanford and Kaiser fertility pages; existing jobs checked through job boards",
-    "why": "Their job pages refused the check",
-    "url": "https://www.glassdoor.com/Job/san-francisco-fertility-nurse-jobs-SRCH_IL.0,13_IC1147401_KO14,29.htm"
-   },
-   {
-    "name": "County hospitals",
-    "covers": "Contra Costa Regional and San Mateo Medical Center jobs couldn't be re-checked",
-    "why": "The county job site blocks automated reading",
-    "url": "https://www.governmentjobs.com/careers/contracosta"
-   }
-  ]
- },
- {
   "date": "2026-10-25",
   "ranAt": "2026-10-25T13:13:21+00:00",
   "summary": "3 new openings, 1 of them strong or worth applying. 0 closed. Most employer sites refused today's checks again, so many statuses come from job boards; see the Gaps tab for leads to check by hand.",
@@ -5810,6 +5692,117 @@
     "name": "Stanford, UCSF and fertility",
     "covers": "Tri-Valley pre-op/PACU part-time, UCSF NICU 2976 and two UCSF OR/PACU jobs, and RSC Menlo Park's IVF RN Case Manager couldn't be confirmed",
     "why": "Stanford's Workday, UCSF's feeds and the In Women's Health job page refused the check; other copies were stale",
+    "url": "https://careers.stanfordhealthcare.org"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "ranAt": "2026-12-24T14:15:20+00:00",
+  "summary": "3 new openings, 2 of them strong or worth applying. 10 closed. Stanford posted a full-time endoscopy job in Redwood City and an interventional pre/post care job; one Tri-Valley pre-op/PACU job expired. Sutter closed two CPMC NICU jobs and SF outpatient pre-op/PACU, and one MarinHealth LDRP day job came down. Washington, USPI/Tenet and Sequoia sites stayed unreadable.",
+  "addedCount": 3,
+  "closedCount": 10,
+  "added": [
+   {
+    "id": "SHC-R2662375",
+    "title": "Clinical Nurse - RWC OP Endoscopy (Full-Time, 10-Hour Day Shifts)",
+    "facilityName": "Stanford Redwood City Outpatient Center",
+    "fit": "strong"
+   },
+   {
+    "id": "SHC-R2662729",
+    "title": "Clinical Nurse (RN) - Pre-Post Care Interventional Platform 500P Pre/Post (0.9 FTE/Full-Time, 12-Hour Rotating Shifts, Call Required)",
+    "facilityName": "Stanford Hospital",
+    "fit": "possible"
+   },
+   {
+    "id": "MSSC-GD1010177442888",
+    "title": "Registered Nurse, preOP/PACU (Full-Time) - RN04 (Marin Specialty Surgery Center)",
+    "facilityName": "Marin Specialty Surgery Center",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "MH-CZ-169929022",
+    "title": "Clinical RN II, LDRP, Part Time (36hr week), Day",
+    "facilityName": "MarinHealth Medical Center"
+   },
+   {
+    "id": "PENSC-IN-89afd0090b07b061",
+    "title": "Registered Nurse - Preop/Post Anesthesia (PACU) (Peninsula Surgery Center)",
+    "facilityName": "Peninsula Surgery Center"
+   },
+   {
+    "id": "SHCTV-R2659853",
+    "title": "Registered Nurse (RN) Pre-Op/PACU Full Time Days",
+    "facilityName": "Stanford Health Care Tri-Valley"
+   },
+   {
+    "id": "sutter-CRZ-169897623",
+    "title": "Ambulatory Services Nurse II, PreOp & PACU",
+    "facilityName": "Sutter Outpatient Surgery SF (1635 Divisadero)"
+   },
+   {
+    "id": "sutter-R-135641",
+    "title": "Staff Nurse II, Operating Room Float Pool",
+    "facilityName": "CPMC Mission Bernal"
+   },
+   {
+    "id": "sutter-R-140312",
+    "title": "Staff Nurse II, Surgery/Operating Room",
+    "facilityName": "Alta Bates Summit (Summit campus)"
+   },
+   {
+    "id": "sutter-R-141529",
+    "title": "Staff Nurse II, Neonatal ICU",
+    "facilityName": "CPMC Van Ness"
+   },
+   {
+    "id": "sutter-R-143319",
+    "title": "Staff Nurse II, Neonatal ICU",
+    "facilityName": "CPMC Van Ness"
+   },
+   {
+    "id": "sutter-R-145384",
+    "title": "Staff Nurse II, Surgery",
+    "facilityName": "CPMC Van Ness"
+   },
+   {
+    "id": "sutter-RNJ-300227480",
+    "title": "Ambulatory Services RN II, Preop/PACU Per Diem",
+    "facilityName": "Sutter PAMF Los Altos (outpatient pre-op/PACU)"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Surgery centers",
+    "covers": "11 surgery-center jobs couldn't be checked, incl. San Ramon Regional L&D 2603028493 (ages off Dec 31), Surgery Partners Shadelands, Soar and Hayes Valley",
+    "why": "USPI's and Tenet's job pages are robots-blocked, and Surgery Partners' Greenhouse board was rate-limited",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "Washington Hospital",
+    "covers": "Washington's L&D nights job couldn't be checked",
+    "why": "Its new Workday careers site doesn't appear in search results and refuses typed fetches",
+    "url": "https://whhs.wd108.myworkdayjobs.com/WashingtonHealth"
+   },
+   {
+    "name": "Sequoia and MarinHealth",
+    "covers": "Sequoia's RN Surgery (ages off Dec 28) and L&D jobs, and MarinHealth's pre-op (strong) and October NICU nights jobs, rest only on job-board copies",
+    "why": "CommonSpirit's careers site and MarinHealth's Workday refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "Sutter",
+    "covers": "Sutter Mountain View admissions pre-op and endoscopy, and Novato OR, couldn't be confirmed",
+    "why": "Sutter's Workday refused the check and the registerednurse.jobs pages that carry them came back only as old copies",
+    "url": "https://sutterhealth.wd1.myworkdayjobs.com/SH"
+   },
+   {
+    "name": "Stanford and UCSF",
+    "covers": "Tri-Valley pre-op/PACU part-time and three UCSF jobs couldn't be confirmed",
+    "why": "Stanford's Workday and UCSF's job feeds refused the check; other copies were stale",
     "url": "https://careers.stanfordhealthcare.org"
    }
   ]
