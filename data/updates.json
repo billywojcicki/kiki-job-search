@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-26",
-  "ranAt": "2026-10-26T13:24:05+00:00",
-  "summary": "3 new openings, 2 of them strong or worth applying. 0 closed. Most employer job sites refused checks again, so many jobs couldn't be re-confirmed.",
-  "addedCount": 3,
-  "closedCount": 0,
-  "added": [
-   {
-    "id": "VASCSL-IN-PACU-RN-PD",
-    "title": "PACU RN (per diem)",
-    "facilityName": "Vascular surgery center (San Leandro)",
-    "fit": "possible"
-   },
-   {
-    "id": "ATHERTON-IN-RN-PRN",
-    "title": "Registered Nurse (PRN)",
-    "facilityName": "Atherton Endoscopy Center",
-    "fit": "possible"
-   },
-   {
-    "id": "sutter-RNJ-782449155",
-    "title": "ALS/Neonatal Transport Nurse Specialist",
-    "facilityName": "Alta Bates (Berkeley campus)",
-    "fit": "stretch"
-   }
-  ],
-  "closed": [],
-  "issues": [
-   {
-    "name": "Sutter Health",
-    "covers": "20 Sutter jobs couldn't be re-checked. Leads to check: Alta Bates 'Staff Nurse II, NICU' (about Oct 25) and SF 'Staff Nurse II, Gastrointestinal' (part-time)",
-    "why": "Sutter's job site refused the check for the 6th day; job boards only had copies from Oct 21-22",
-    "url": "https://jobs.sutterhealth.org"
-   },
-   {
-    "name": "UCSF Health",
-    "covers": "21 UCSF jobs couldn't be re-checked",
-    "why": "UCSF's job feeds and job pages refused the check again",
-    "url": "https://careers.ucsf.edu"
-   },
-   {
-    "name": "Highland Hospital (Alameda Health System)",
-    "covers": "4 Highland jobs couldn't be re-checked",
-    "why": "The careers site and Glassdoor copies refused the check",
-    "url": "https://www.alamedahealthsystem.org/careers/"
-   },
-   {
-    "name": "El Camino, MarinHealth, Seton, John Muir",
-    "covers": "9 jobs couldn't be re-checked (El Camino NICU, MarinHealth LDRP part-time, Seton, John Muir Orinda). Leads: El Camino per diem NICU, John Muir pre-op part-time",
-    "why": "Their job sites refused the check",
-    "url": "https://www.elcaminohealth.org/careers"
-   },
-   {
-    "name": "Stanford Health Care",
-    "covers": "Tri-Valley postpartum nights and 2 CVOR jobs couldn't be confirmed. Lead: 'Clinical Nurse (RN) - Pre-Post Care 500P'",
-    "why": "Stanford's job site refused the check",
-    "url": "https://careers.stanfordhealthcare.org"
-   },
-   {
-    "name": "Fertility clinic job boards",
-    "covers": "Spring, US Fertility, CCRM, Prelude, Kindbody, Collab and Ivy boards. US Fertility Menlo Park OR/PACU couldn't be confirmed",
-    "why": "Their job boards refused the check; jobs were checked through Indeed and ZipRecruiter",
-    "url": "https://www.usfertility.com/careers"
-   },
-   {
-    "name": "Surgery centers on Indeed",
-    "covers": "7 surgery-center jobs couldn't be re-checked (BASS, Callista, NorCal Ortho, Peninsula, Vista, NorthBay). New Atherton Endoscopy and San Leandro PACU jobs are Indeed-only",
-    "why": "Indeed limited how many pages could be read",
-    "url": "https://www.indeed.com/jobs?q=endoscopy+nurse&l=San+Francisco+Bay+Area%2C+CA"
-   }
-  ]
- },
- {
   "date": "2026-10-27",
   "ranAt": "2026-10-27T13:11:11+00:00",
   "summary": "4 new openings, 2 of them strong or worth applying. 2 closed. 2 closed Kaiser jobs were re-posted and count as new. Most employer job sites still refused checks.",
@@ -5830,6 +5758,58 @@
     "covers": "Tri-Valley pre-op/PACU part-time and two UCSF jobs couldn't be confirmed",
     "why": "Stanford's Workday and UCSF's job feeds refused the check; other copies were stale",
     "url": "https://careers.stanfordhealthcare.org"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "ranAt": "2026-12-26T14:16:27+00:00",
+  "summary": "0 new openings, 0 of them strong or worth applying. 2 closed. Packard's full-time Maternity job closed: it is off Packard's own list for a second day and the ZipRecruiter copy fed from its posting now says expired. No new openings; Sutter, UCSF, surgery-center and Washington sites mostly served old copies or refused.",
+  "addedCount": 0,
+  "closedCount": 2,
+  "added": [],
+  "closed": [
+   {
+    "id": "LPCH-LP_00023135-2662249",
+    "title": "Clinical Nurse II, Maternity",
+    "facilityName": "Lucile Packard Children's Stanford"
+   },
+   {
+    "id": "USPI-94805",
+    "title": "Pre-Anesthesia Testing RN - San Ramon Endoscopy Center",
+    "facilityName": "San Ramon Endoscopy Center"
+   }
+  ],
+  "issues": [
+   {
+    "name": "Surgery centers",
+    "covers": "12 surgery-center jobs couldn't be checked, incl. Fremont Surgery Center x3, Marin Specialty x2, Soar x2, Surgery Partners x3 and UHA Pleasanton",
+    "why": "Surgery Partners' Greenhouse board, Fremont Surgery Center's page and USPI's and Tenet's job pages refused the check",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "Sutter",
+    "covers": "CPMC PACU, GI and pre-registration jobs and both Eden nursery jobs couldn't be re-checked",
+    "why": "Sutter's Workday refused the check, and registerednurse.jobs served only old copies of its Sutter lists",
+    "url": "https://sutterhealth.wd1.myworkdayjobs.com/SH"
+   },
+   {
+    "name": "UCSF",
+    "covers": "5 UCSF jobs couldn't be confirmed",
+    "why": "UCSF's job feeds refused the check, and Credenza and freehire served stale copies",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Washington, Sequoia and MarinHealth",
+    "covers": "Washington's L&D nights job, Sequoia's RN Surgery (ages off Dec 28) and MarinHealth's pre-op and October NICU nights jobs couldn't be checked",
+    "why": "Washington's and MarinHealth's Workday sites and CommonSpirit's careers site refused the check",
+    "url": "https://whhs.wd108.myworkdayjobs.com/WashingtonHealth"
+   },
+   {
+    "name": "NorthBay Health",
+    "covers": "A possible NorthBay NICU full-time nights job (seen only as a CareerBuilder search result) couldn't be verified",
+    "why": "NorthBay's Oracle job board can't be read, and CareerBuilder, ZipRecruiter and Glassdoor failed",
+    "url": "https://www.careerbuilder.com/job/J3M3R977QZ28HW6JMMX"
    }
   ]
  }
