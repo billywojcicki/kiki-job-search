@@ -1,99 +1,5 @@
 [
  {
-  "date": "2026-10-30",
-  "ranAt": "2026-10-30T13:14:00+00:00",
-  "summary": "4 new openings, 2 of them strong or worth applying. 3 closed. CPMC Van Ness posted a part-time L&D nights job (needs ACLS); Kaiser re-posted its Pleasanton OB/GYN clinic job.",
-  "addedCount": 4,
-  "closedCount": 3,
-  "added": [
-   {
-    "id": "kp-1451117",
-    "title": "Staff Nurse II (Obstetrics/Gynecology Clinic, On-Call)",
-    "facilityName": "Kaiser Pleasanton Medical Offices",
-    "fit": "strong"
-   },
-   {
-    "id": "sutter-RNJ-785880714",
-    "title": "Staff Nurse II, Labor and Delivery",
-    "facilityName": "CPMC Van Ness",
-    "fit": "possible"
-   },
-   {
-    "id": "JMH-CZ-169840310",
-    "title": "RN - CMC Endoscopy - Per Diem - 8 Hour - Days - CNA",
-    "facilityName": "John Muir Concord Medical Center",
-    "fit": "stretch"
-   },
-   {
-    "id": "LPCH-LP_00025726-2661198",
-    "title": "Clinical Nurse II, Neonatal Float Team (Nights)",
-    "facilityName": "Lucile Packard Children's Stanford",
-    "fit": "stretch"
-   }
-  ],
-  "closed": [
-   {
-    "id": "AHS-GD1009945710895",
-    "title": "CN II - Ambulatory Procedural Nurse (MCH/OB Clinic K6, Per Diem)",
-    "facilityName": "Highland Hospital"
-   },
-   {
-    "id": "SHCTV-IN-98312518a575432e",
-    "title": "Registered Nurse Postpartum Full Time Nights",
-    "facilityName": "Stanford Health Care Tri-Valley"
-   },
-   {
-    "id": "WHHS-ofAmAfwv",
-    "title": "Staff Nurse II - PACU - Full-Time, 8 hour - AM Variable",
-    "facilityName": "Washington Hospital"
-   }
-  ],
-  "issues": [
-   {
-    "name": "Sutter Health",
-    "covers": "23 Sutter jobs couldn't be re-checked; some will drop off soon after 14 days unseen",
-    "why": "Sutter's job site refused the check for the 10th day; job boards only had copies from Oct 21 or older",
-    "url": "https://jobs.sutterhealth.org"
-   },
-   {
-    "name": "UCSF Health",
-    "covers": "18 UCSF jobs couldn't be re-checked",
-    "why": "UCSF's job feed and job pages refused the check",
-    "url": "https://careers.ucsf.edu"
-   },
-   {
-    "name": "Highland Hospital (Alameda Health System)",
-    "covers": "3 Highland jobs couldn't be re-checked (L&D part-time nights, OB per diem, pre/post cath)",
-    "why": "The careers site blocks automated reading",
-    "url": "https://www.alamedahealthsystem.org/careers/"
-   },
-   {
-    "name": "MarinHealth and Contra Costa",
-    "covers": "4 MarinHealth LDRP part-time jobs (only on Credenza) and Contra Costa L&D/Nursery/Postpartum couldn't be confirmed",
-    "why": "Their job sites refused the check",
-    "url": "https://www.mymarinhealth.org/careers"
-   },
-   {
-    "name": "Stanford Health Care",
-    "covers": "Stanford Health Care and Tri-Valley jobs only confirmed through job boards",
-    "why": "Stanford's job site refused the check",
-    "url": "https://careers.stanfordhealthcare.org"
-   },
-   {
-    "name": "Kaiser (smaller sites)",
-    "covers": "Oakland list page 2 and the Daly City, Berkeley, Martinez, Petaluma, Mountain View, San Bruno and Novato lists couldn't be read",
-    "why": "Those Kaiser list pages refused the check",
-    "url": "https://www.kaiserpermanentejobs.org"
-   },
-   {
-    "name": "Fertility clinic job boards",
-    "covers": "US Fertility Menlo Park OR/PACU couldn't be confirmed",
-    "why": "Their job boards refused the check",
-    "url": "https://www.usfertility.com/careers"
-   }
-  ]
- },
- {
   "date": "2026-10-31",
   "ranAt": "2026-10-31T13:15:52+00:00",
   "summary": "7 new openings, 4 of them strong or worth applying. 2 closed. Alta Bates posted a part-time postpartum job that fits well; Kaiser Oakland posted a part-time L&D job.",
@@ -5667,6 +5573,87 @@
     "name": "Stanford",
     "covers": "Tri-Valley's part-time pre-op/PACU job couldn't be confirmed, and the reopened ObGyn Pelvic Health job rests only on SimplyHired",
     "why": "Stanford's Workday and Packard's sitemap refused the check",
+    "url": "https://careers.stanfordhealthcare.org"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "ranAt": "2026-12-30T14:17:20+00:00",
+  "summary": "4 new openings, 3 of them strong or worth applying. 4 closed. Kaiser Redwood City re-posted an on-call OB/GYN clinic RN job (strong). San Ramon Regional posted another part-time recovery job and Tresanti Surgical Center a per diem endoscopy job. Stanford's Redwood City endoscopy job and Packard's NICU days job closed.",
+  "addedCount": 4,
+  "closedCount": 4,
+  "added": [
+   {
+    "id": "kp-1459537",
+    "title": "Staff Nurse II SH (OB/GYN Clinic, On-Call)",
+    "facilityName": "Kaiser Redwood City",
+    "fit": "strong"
+   },
+   {
+    "id": "TENET-2603030835",
+    "title": "Registered Nurse (RN) - Recovery",
+    "facilityName": "San Ramon Regional Medical Center",
+    "fit": "possible"
+   },
+   {
+    "id": "USPI-99478",
+    "title": "Registered Nurse Endoscopy - Per Diem (Tresanti Surgical Center)",
+    "facilityName": "Tresanti Surgical Center",
+    "fit": "possible"
+   },
+   {
+    "id": "kp-1468073",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser San Rafael",
+    "fit": "stretch"
+   }
+  ],
+  "closed": [
+   {
+    "id": "LPCH-LP_00024045-2662565",
+    "title": "Clinical Nurse II, Neonatal ICU",
+    "facilityName": "Lucile Packard Children's Stanford"
+   },
+   {
+    "id": "SHC-R2662375",
+    "title": "Clinical Nurse - RWC OP Endoscopy (Full-Time, 10-Hour Day Shifts)",
+    "facilityName": "Stanford Redwood City Outpatient Center"
+   },
+   {
+    "id": "kp-1456550",
+    "title": "Staff Nurse II - CVOR Circulator",
+    "facilityName": "Kaiser San Francisco (Geary)"
+   },
+   {
+    "id": "kp-1464331",
+    "title": "Staff Nurse II - Operating Room",
+    "facilityName": "Kaiser Fremont"
+   }
+  ],
+  "issues": [
+   {
+    "name": "UCSF and SF General",
+    "covers": "8 jobs couldn't be confirmed, incl. UCSF NICU Oakland 2976, 3 UCSF PACU/OR jobs, the Bayfront ortho ASC and both SF General lists",
+    "why": "UCSF's job feeds, SF's SmartRecruiters pages and most Credenza pages refused the check; other copies were stale",
+    "url": "https://careers.ucsf.edu"
+   },
+   {
+    "name": "Surgery centers",
+    "covers": "Marin Specialty pre-op/PACU, Pacific Heights OR, San Ramon Regional L&D 2603028493 and UHA's part-time OB/GYN job couldn't be checked",
+    "why": "Tenet's and USPI's career sites are robots-blocked, Greenhouse refused the check, and the UHA job rests on board copies",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "Washington, Sequoia and MarinHealth",
+    "covers": "Washington's L&D nights job, Sequoia's RN Surgery and one of MarinHealth's two LDRP night posts couldn't be checked",
+    "why": "Washington's Workday shows no postings, MarinHealth's Workday was rate-limited and CommonSpirit blocks automated reading",
+    "url": "https://whhs.wd108.myworkdayjobs.com/WashingtonHealth"
+   },
+   {
+    "name": "Stanford",
+    "covers": "The ObGyn Pelvic Health job rests only on SimplyHired with no date, and Tri-Valley's part-time pre-op/PACU job couldn't be confirmed",
+    "why": "Stanford's Workday, Packard's sitemap and SmartRecruiters refused the check",
     "url": "https://careers.stanfordhealthcare.org"
    }
   ]
