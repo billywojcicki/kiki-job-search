@@ -1,81 +1,5 @@
 [
  {
-  "date": "2026-11-01",
-  "ranAt": "2026-11-01T14:13:51+00:00",
-  "summary": "1 new openings, 0 of them strong or worth applying. 3 closed. Quiet day; most employer job sites still refused checks.",
-  "addedCount": 1,
-  "closedCount": 3,
-  "added": [
-   {
-    "id": "SHC-R2661077",
-    "title": "Clinical Nurse (RN) - Operating Room (1.0 FTE/Full-Time, 10-Hour Rotating Shifts, Scrub & Circulate/Call Required)",
-    "facilityName": "Stanford Hospital",
-    "fit": "stretch"
-   }
-  ],
-  "closed": [
-   {
-    "id": "NORTHBAY-IN-045245f40cada945",
-    "title": "Clinical Nurse II - Endoscopy (Part Time, Day)",
-    "facilityName": "NorthBay Medical Center"
-   },
-   {
-    "id": "NORTHBAY-IN-377c16884a043e30",
-    "title": "Clinical Nurse II - NBMC Operating Room (Part Time, Day)",
-    "facilityName": "NorthBay Medical Center"
-   },
-   {
-    "id": "kp-1453188",
-    "title": "Staff Nurse II - OB/GYN Clinic (On-Call)",
-    "facilityName": "Kaiser San Mateo Medical Offices"
-   }
-  ],
-  "issues": [
-   {
-    "name": "Sutter Health",
-    "covers": "21 Sutter jobs couldn't be re-checked; the oldest will drop off after 14 days unseen. Leads: Summit PrePost FLEX, Fremont Periop, Palo Alto PreOp PACU",
-    "why": "Sutter's job site refused the check for the 12th day, and the job board that found new Sutter jobs was refused today",
-    "url": "https://jobs.sutterhealth.org"
-   },
-   {
-    "name": "UCSF Health",
-    "covers": "20 UCSF jobs couldn't be re-checked, incl. UCSF Ambulatory OB",
-    "why": "UCSF's job pages refused the check",
-    "url": "https://careers.ucsf.edu"
-   },
-   {
-    "name": "Highland Hospital (Alameda Health System)",
-    "covers": "3 Highland jobs couldn't be re-checked, incl. part-time L&D nights and per diem OB",
-    "why": "The careers site blocks automated reading",
-    "url": "https://www.alamedahealthsystem.org/careers/"
-   },
-   {
-    "name": "MarinHealth, Seton, county hospitals",
-    "covers": "7 MarinHealth jobs (LDRP and NICU) only seen on Credenza or old copies; Seton, Contra Costa and San Mateo jobs couldn't be checked",
-    "why": "Their job sites refused the check",
-    "url": "https://www.mymarinhealth.org/careers"
-   },
-   {
-    "name": "Stanford Health Care",
-    "covers": "5 Stanford jobs only confirmed through job boards",
-    "why": "Stanford's job site refused the check",
-    "url": "https://careers.stanfordhealthcare.org"
-   },
-   {
-    "name": "Kaiser Oakland",
-    "covers": "Oakland list page 2 couldn't be read; L&D float pool job page wouldn't open",
-    "why": "Those Kaiser pages refused the check",
-    "url": "https://www.kaiserpermanentejobs.org"
-   },
-   {
-    "name": "Fertility clinic job boards",
-    "covers": "US Fertility Menlo Park OR/PACU couldn't be confirmed",
-    "why": "Their job boards refused the check",
-    "url": "https://www.usfertility.com/careers"
-   }
-  ]
- },
- {
   "date": "2026-11-02",
   "ranAt": "2026-11-02T14:49:09+00:00",
   "summary": "3 new openings, 2 of them strong or worth applying. 2 closed. Quiet day; Sutter posted pre-op/PACU jobs at Summit and Palo Alto (unconfirmed).",
@@ -5640,6 +5564,64 @@
     "name": "Stanford",
     "covers": "Tri-Valley's part-time pre-op/PACU job couldn't be confirmed (last seen Dec 22)",
     "why": "Stanford's Workday sitemaps refused the check",
+    "url": "https://careers.stanfordhealthcare.org"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "ranAt": "2027-01-01T14:17:16+00:00",
+  "summary": "1 new openings, 1 of them strong or worth applying. 3 closed. No new openings. CPMC Van Ness's L&D nights job came down (CPMC has re-posted it before), as did PAMF Palo Alto's per diem pre-op/PACU job. UCSF's fertility RN job and Soar Surgery Center's two jobs are back.",
+  "addedCount": 1,
+  "closedCount": 3,
+  "added": [
+   {
+    "id": "BASM-1010204884306",
+    "title": "Registered Nurse Pre-Op/Post-Op PACU - Multi-Specialty (Soar Surgery Center)",
+    "facilityName": "Soar Surgery Center",
+    "fit": "possible"
+   }
+  ],
+  "closed": [
+   {
+    "id": "sutter-RNJ-301547937",
+    "title": "Ambulatory Services Nurse II, PreOp PACU Per Diem",
+    "facilityName": "Sutter PAMF Palo Alto (ambulatory surgery)"
+   },
+   {
+    "id": "sutter-RNJ-785880714",
+    "title": "Staff Nurse II, Labor and Delivery",
+    "facilityName": "CPMC Van Ness"
+   },
+   {
+    "id": "ucsf-IN-645d9b073a3668f9",
+    "title": "Registered Nurse - OR",
+    "facilityName": "UCSF Parnassus"
+   }
+  ],
+  "issues": [
+   {
+    "name": "SF General and UCSF",
+    "covers": "9 jobs couldn't be confirmed, incl. both SF General lists (H00083 and P103, which age off around Jan 10), UCSF NICU Oakland 2976, UCSF PACU jobs and the SF transport job",
+    "why": "UCSF's job feeds and most job pages and SF's SmartRecruiters pages refused the check",
+    "url": "https://careers.sf.gov"
+   },
+   {
+    "name": "Surgery centers",
+    "covers": "Marin Specialty pre-op/PACU, Pacific Heights OR, San Ramon Regional L&D 2603028493, UHA Pleasanton OB/GYN and Washington Outpatient's circulator couldn't be checked",
+    "why": "USPI's portal is robots-blocked, and Tenet, Vivian, USPI SilkRoad and several SimplyHired job pages were refused",
+    "url": "https://www.uspi.com/careers"
+   },
+   {
+    "name": "Washington, Sequoia, MarinHealth and El Camino",
+    "covers": "8 jobs rest only on old board cards (incl. MarinHealth's LDRP, pre-op and NICU jobs); Sequoia RN Surgery and El Camino's per diem night L&D couldn't be found",
+    "why": "MarinHealth's, Washington's and El Camino's Workday sites, CommonSpirit's careers site and Seton's iCIMS refused the check",
+    "url": "https://www.mymarinhealth.org/careers"
+   },
+   {
+    "name": "Stanford",
+    "covers": "Stanford's part-time neuro/ortho scrub job and Tri-Valley's part-time pre-op/PACU job couldn't be confirmed",
+    "why": "Stanford's Workday sitemaps and job pages and Packard's sitemap refused the check",
     "url": "https://careers.stanfordhealthcare.org"
    }
   ]
